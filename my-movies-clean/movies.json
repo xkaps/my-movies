@@ -141227,34 +141227,6 @@
   },
   {
     "id": 5129,
-    "title": "Μυστική Οργάνωση \"Σαλαμάνδρα\"",
-    "year": 1981,
-    "type": "Movie",
-    "quality": "HD",
-    "actors": "Franco Nero, Anthony Quinn, Martin Balsam, Claudia Cardinale, Sybil Danning",
-    "link": "https://1024terabox.com/s/113i1Ykt52rc-aQ7KCkgFNA Extraction Code:0000",
-    "dateAdded": "2026-07-12",
-    "studio": "Opera Film Produzione",
-    "rating": 5.5,
-    "country": "Italy",
-    "genre": "Θρίλερ, Μυστηρίου",
-    "director": "Peter Zinner",
-    "writer": "Robert Katz",
-    "imdb": "https://www.imdb.com/title/tt0083024",
-    "tmdb": "https://www.themoviedb.org/movie/157286",
-    "desc": "Δεν υπάρχει περιγραφή.",
-    "poster_url": "https://image.tmdb.org/t/p/w500/8EF8FzjXCAFZWugLWaXmvuUb5xV.jpg",
-    "original_title": "The Salamander",
-    "createdBy": "Δημ",
-    "status": "active",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/7D4vmAWFHrc2Wnjel7rNhcrvfGK.jpg",
-    "runtime": "1h 43min",
-    "source": "link",
-    "seriesStatus": "",
-    "dubbed": "unknown"
-  },
-  {
-    "id": 5130,
     "title": "Μυστική Οργάνωση: The East",
     "year": 2013,
     "type": "Movie",
@@ -141282,7 +141254,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5131,
+    "id": 5130,
     "title": "Μπλε Βελούδο",
     "year": 1986,
     "type": "Movie",
@@ -141310,7 +141282,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5132,
+    "id": 5131,
     "title": "Μια Τρελλή Τρελλή Οικογένεια",
     "year": 1965,
     "type": "Movie",
@@ -141338,7 +141310,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5133,
+    "id": 5132,
     "title": "Μια Μορφή στο Παράθυρο",
     "year": 1961,
     "type": "Movie",
@@ -141366,7 +141338,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5134,
+    "id": 5133,
     "title": "Μια Ιταλίδα στην Ελλάδα",
     "year": 1958,
     "type": "Movie",
@@ -141394,7 +141366,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5135,
+    "id": 5134,
     "title": "Μια Ζωή",
     "year": 2023,
     "type": "Movie",
@@ -141422,7 +141394,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5136,
+    "id": 5135,
     "title": "Μήτρα",
     "year": 2010,
     "type": "Movie",
@@ -141450,7 +141422,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5137,
+    "id": 5136,
     "title": "Μην σε Αγγίξει το Κακό",
     "year": 2024,
     "type": "Movie",
@@ -141478,7 +141450,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5138,
+    "id": 5137,
     "title": "Μην Ερωτεύεσαι Το Σάββατο...",
     "year": 1962,
     "type": "Movie",
@@ -141505,7 +141477,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5139,
+    "id": 5138,
     "title": "Μη  Μ' Αφήσεις Ποτέ",
     "year": 2010,
     "type": "Movie",
@@ -141533,7 +141505,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5140,
+    "id": 5139,
     "title": "Ματωμένος Δεσμός",
     "year": 2024,
     "type": "Movie",
@@ -141561,7 +141533,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5141,
+    "id": 5140,
     "title": "Μακρυκωσταίοι και Κοντογιώργηδες",
     "year": 1960,
     "type": "Movie",
@@ -141589,7 +141561,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5142,
+    "id": 5141,
     "title": "Μαγική Πόλις",
     "year": 1955,
     "type": "Movie",
@@ -141617,7 +141589,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5143,
+    "id": 5142,
     "title": "Κληρονομώ την... Κόρη μου!",
     "year": 2001,
     "type": "Movie",
@@ -141645,7 +141617,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5144,
+    "id": 5143,
     "title": "Κηλίδες στο Πεζοδρόμιο",
     "year": 1950,
     "type": "Movie",
@@ -141673,7 +141645,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5145,
+    "id": 5144,
     "title": "Καλλίπολη 1915",
     "year": 1981,
     "type": "Movie",
@@ -141701,7 +141673,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5146,
+    "id": 5145,
     "title": "Θανασάκης ο Πολιτευόμενος",
     "year": 1954,
     "type": "Movie",
@@ -141729,7 +141701,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5147,
+    "id": 5146,
     "title": "Ηρωική επέλαση",
     "year": 1949,
     "type": "Movie",
@@ -141757,7 +141729,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5148,
+    "id": 5147,
     "title": "Η υπόσχεση",
     "year": 2001,
     "type": "Movie",
@@ -141785,7 +141757,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5149,
+    "id": 5148,
     "title": "Η πρώτη σελίδα",
     "year": 1974,
     "type": "Movie",
@@ -141813,7 +141785,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5150,
+    "id": 5149,
     "title": "Η Νύχτα των Δικαστών",
     "year": 1983,
     "type": "Movie",
@@ -141841,7 +141813,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5151,
+    "id": 5150,
     "title": "Η Νύχτα των Βρικολάκων",
     "year": 1967,
     "type": "Movie",
@@ -141869,7 +141841,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5152,
+    "id": 5151,
     "title": "Η Νύχτα Μας Ανήκει",
     "year": 2007,
     "type": "Movie",
@@ -141897,7 +141869,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5153,
+    "id": 5152,
     "title": "Η Μεγάλη Διάσωση",
     "year": 2016,
     "type": "Movie",
@@ -141925,7 +141897,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5154,
+    "id": 5153,
     "title": "Η μάχη για τη Σεβαστούπολη",
     "year": 2015,
     "type": "Movie",
@@ -141953,7 +141925,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5155,
+    "id": 5154,
     "title": "Η Κατάσταση των Πραγμάτων",
     "year": 2009,
     "type": "Movie",
@@ -141981,7 +141953,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5156,
+    "id": 5155,
     "title": "Η θύελλα μέσα της",
     "year": 2014,
     "type": "Movie",
@@ -142009,7 +141981,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5157,
+    "id": 5156,
     "title": "Η Θηλιά",
     "year": 1948,
     "type": "Movie",
@@ -142037,7 +142009,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5158,
+    "id": 5157,
     "title": "Η Ερωμένη του Γάλλου Λοχαγού",
     "year": 1981,
     "type": "Movie",
@@ -142065,7 +142037,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5159,
+    "id": 5158,
     "title": "Η Γυνή Να Φοβήται Τον Άνδρα",
     "year": 1965,
     "type": "Movie",
@@ -142093,7 +142065,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5160,
+    "id": 5159,
     "title": "Η Βοηθός",
     "year": 2016,
     "type": "Movie",
@@ -142121,7 +142093,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5161,
+    "id": 5160,
     "title": "Η Άλλη Όψη του Θυμού",
     "year": 2005,
     "type": "Movie",
@@ -142149,7 +142121,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5162,
+    "id": 5161,
     "title": "Η Αιχμάλωτη",
     "year": 2014,
     "type": "Movie",
@@ -142177,7 +142149,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5163,
+    "id": 5162,
     "title": "Εννέα μήνες",
     "year": 1995,
     "type": "Movie",
@@ -142205,7 +142177,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5164,
+    "id": 5163,
     "title": "Ελεύθερος Σκοπευτής",
     "year": 1993,
     "type": "Movie",
@@ -142233,7 +142205,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5165,
+    "id": 5164,
     "title": "Εκτός Νόμου και Χρόνου",
     "year": 2011,
     "type": "Movie",
@@ -142261,7 +142233,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5166,
+    "id": 5165,
     "title": "Εκτός Εαυτού",
     "year": 2007,
     "type": "Movie",
@@ -142289,7 +142261,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5167,
+    "id": 5166,
     "title": "Εγκληματίας Πολέμου",
     "year": 2007,
     "type": "Movie",
@@ -142317,7 +142289,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5168,
+    "id": 5167,
     "title": "Δυτικά του κόκκινου βράχου",
     "year": 1993,
     "type": "Movie",
@@ -142345,7 +142317,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5169,
+    "id": 5168,
     "title": "Δουλειές με φούντες",
     "year": 1936,
     "type": "Movie",
@@ -142373,7 +142345,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5170,
+    "id": 5169,
     "title": "Δόλωμα Γένους Θηλυκού",
     "year": 2010,
     "type": "Movie",
@@ -142401,7 +142373,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5171,
+    "id": 5170,
     "title": "Δόκτωρ Ζι-Βέγγος",
     "year": 1968,
     "type": "Movie",
@@ -142429,7 +142401,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5172,
+    "id": 5171,
     "title": "Δικαιοσύνη για Όλους!",
     "year": 1979,
     "type": "Movie",
@@ -142457,7 +142429,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5173,
+    "id": 5172,
     "title": "Δίδυμοι Πύργοι",
     "year": 2006,
     "type": "Movie",
@@ -142485,7 +142457,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5174,
+    "id": 5173,
     "title": "Διασχίζοντας την Έρημο",
     "year": 2013,
     "type": "Movie",
@@ -142513,7 +142485,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5175,
+    "id": 5174,
     "title": "Δεν Μπορώ να σε Ξεχάσω",
     "year": 1996,
     "type": "Movie",
@@ -142541,7 +142513,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5176,
+    "id": 5175,
     "title": "Γροθιές Στους Τοίχους",
     "year": 2014,
     "type": "Movie",
@@ -142569,7 +142541,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5177,
+    "id": 5176,
     "title": "Γουίλοου, η οργή των θρύλων",
     "year": 1988,
     "type": "Movie",
@@ -142597,7 +142569,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5178,
+    "id": 5177,
     "title": "Γιάλντα, η νύχτα της συγχώρεσης",
     "year": 2020,
     "type": "Movie",
@@ -142625,7 +142597,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5179,
+    "id": 5178,
     "title": "Βαθιά Νερά",
     "year": 2026,
     "type": "Movie",
@@ -142653,7 +142625,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5180,
+    "id": 5179,
     "title": "Αστυνόμος Σαΐνης",
     "year": 1999,
     "type": "Movie",
@@ -142681,7 +142653,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5181,
+    "id": 5180,
     "title": "Αρκεί μια Στιγμή",
     "year": 2006,
     "type": "Movie",
@@ -142709,7 +142681,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5182,
+    "id": 5181,
     "title": "Απόκληρος της Κοινωνίας",
     "year": 1947,
     "type": "Movie",
@@ -142737,7 +142709,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5183,
+    "id": 5182,
     "title": "Απόδραση στη Νορμανδία",
     "year": 2023,
     "type": "Movie",
@@ -142765,7 +142737,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5184,
+    "id": 5183,
     "title": "Απόδραση Από το Sobibor",
     "year": 1987,
     "type": "Movie",
@@ -142793,7 +142765,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5185,
+    "id": 5184,
     "title": "Ανθισμένες μανόλιες",
     "year": 1989,
     "type": "Movie",
@@ -142821,7 +142793,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5186,
+    "id": 5185,
     "title": "Ανεμοδαρμένα Ύψη",
     "year": 1992,
     "type": "Movie",
@@ -142849,7 +142821,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5187,
+    "id": 5186,
     "title": "Ανδρομέδα: Αποστολή Άκρως Απόρρητος",
     "year": 1971,
     "type": "Movie",
@@ -142877,7 +142849,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5188,
+    "id": 5187,
     "title": "Ανάλυσέ το",
     "year": 1999,
     "type": "Movie",
@@ -142905,7 +142877,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5189,
+    "id": 5188,
     "title": "Αληθινά Εγκλήματα",
     "year": 1999,
     "type": "Movie",
@@ -142933,7 +142905,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5190,
+    "id": 5189,
     "title": "Αγωνία και έκστασις",
     "year": 1965,
     "type": "Movie",
@@ -142961,7 +142933,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5191,
+    "id": 5190,
     "title": "Αγριος Στόχος",
     "year": 2010,
     "type": "Movie",
@@ -142989,7 +142961,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5192,
+    "id": 5191,
     "title": "War",
     "year": 2007,
     "type": "Movie",
@@ -143017,7 +142989,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5193,
+    "id": 5192,
     "title": "Unleashed",
     "year": 2005,
     "type": "Movie",
@@ -143045,7 +143017,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5194,
+    "id": 5193,
     "title": "Underground",
     "year": 1995,
     "type": "Movie",
@@ -143073,7 +143045,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5195,
+    "id": 5194,
     "title": "Undercover Blues",
     "year": 1993,
     "type": "Movie",
@@ -143101,7 +143073,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5196,
+    "id": 5195,
     "title": "Trade",
     "year": 2007,
     "type": "Movie",
@@ -143129,7 +143101,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5197,
+    "id": 5196,
     "title": "Time Trap",
     "year": 2017,
     "type": "Movie",
@@ -143157,7 +143129,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5198,
+    "id": 5197,
     "title": "The White Countess",
     "year": 2005,
     "type": "Movie",
@@ -143185,7 +143157,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5199,
+    "id": 5198,
     "title": "The Two Jakes",
     "year": 1990,
     "type": "Movie",
@@ -143213,7 +143185,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5200,
+    "id": 5199,
     "title": "The Six Triple Eight",
     "year": 2024,
     "type": "Movie",
@@ -143241,7 +143213,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5201,
+    "id": 5200,
     "title": "The Shepherd of the Hills",
     "year": 1941,
     "type": "Movie",
@@ -143269,7 +143241,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5202,
+    "id": 5201,
     "title": "The Rose Tattoo",
     "year": 1955,
     "type": "Movie",
@@ -143297,7 +143269,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5203,
+    "id": 5202,
     "title": "The Retrieval",
     "year": 2013,
     "type": "Movie",
@@ -143325,7 +143297,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5204,
+    "id": 5203,
     "title": "The Reluctant Fundamentalist",
     "year": 2013,
     "type": "Movie",
@@ -143353,7 +143325,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5205,
+    "id": 5204,
     "title": "The Portable Door",
     "year": 2023,
     "type": "Movie",
@@ -143381,7 +143353,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5206,
+    "id": 5205,
     "title": "The Panic in Needle Park",
     "year": 1971,
     "type": "Movie",
@@ -143409,7 +143381,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5207,
+    "id": 5206,
     "title": "The One I Love",
     "year": 2014,
     "type": "Movie",
@@ -143437,7 +143409,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5208,
+    "id": 5207,
     "title": "The Octagon",
     "year": 1980,
     "type": "Movie",
@@ -143465,7 +143437,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5209,
+    "id": 5208,
     "title": "The Normal Heart",
     "year": 2014,
     "type": "Movie",
@@ -143493,7 +143465,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5210,
+    "id": 5209,
     "title": "Neglected",
     "year": 2026,
     "type": "Movie",
@@ -143521,7 +143493,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5211,
+    "id": 5210,
     "title": "The Nanny",
     "year": 1965,
     "type": "Movie",
@@ -143549,7 +143521,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5212,
+    "id": 5211,
     "title": "The Money Trap",
     "year": 1965,
     "type": "Movie",
@@ -143577,7 +143549,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5213,
+    "id": 5212,
     "title": "The Midnight Meat Train",
     "year": 2008,
     "type": "Movie",
@@ -143605,7 +143577,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5214,
+    "id": 5213,
     "title": "The Man with One Red Shoe",
     "year": 1985,
     "type": "Movie",
@@ -143633,7 +143605,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5215,
+    "id": 5214,
     "title": "The MacKintosh Man",
     "year": 1973,
     "type": "Movie",
@@ -143661,7 +143633,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5216,
+    "id": 5215,
     "title": "The Life Before Her Eyes",
     "year": 2007,
     "type": "Movie",
@@ -143689,7 +143661,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5217,
+    "id": 5216,
     "title": "The Lemon Drop Kid",
     "year": 1951,
     "type": "Movie",
@@ -143717,7 +143689,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5218,
+    "id": 5217,
     "title": "The Last Frontier",
     "year": 1955,
     "type": "Movie",
@@ -143745,7 +143717,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5219,
+    "id": 5218,
     "title": "The Lair of the White Worm",
     "year": 1988,
     "type": "Movie",
@@ -143773,7 +143745,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5220,
+    "id": 5219,
     "title": "The January Man",
     "year": 1989,
     "type": "Movie",
@@ -143801,7 +143773,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5221,
+    "id": 5220,
     "title": "The Hot Spot",
     "year": 1990,
     "type": "Movie",
@@ -143829,7 +143801,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5222,
+    "id": 5221,
     "title": "The High Sign",
     "year": 1921,
     "type": "Movie",
@@ -143857,7 +143829,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5223,
+    "id": 5222,
     "title": "The Haunted House",
     "year": 1921,
     "type": "Movie",
@@ -143885,7 +143857,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5224,
+    "id": 5223,
     "title": "The Game of Their Lives",
     "year": 2005,
     "type": "Movie",
@@ -143913,7 +143885,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5225,
+    "id": 5224,
     "title": "The Field",
     "year": 1990,
     "type": "Movie",
@@ -143941,7 +143913,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5226,
+    "id": 5225,
     "title": "The Ex-Mrs. Bradford",
     "year": 1936,
     "type": "Movie",
@@ -143969,7 +143941,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5227,
+    "id": 5226,
     "title": "The Devil's Brother",
     "year": 1933,
     "type": "Movie",
@@ -143997,7 +143969,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5228,
+    "id": 5227,
     "title": "The Dead Don't Hurt",
     "year": 2024,
     "type": "Movie",
@@ -144025,7 +143997,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5229,
+    "id": 5228,
     "title": "The Craft",
     "year": 1996,
     "type": "Movie",
@@ -144053,7 +144025,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5230,
+    "id": 5229,
     "title": "The Cowboy Way",
     "year": 1994,
     "type": "Movie",
@@ -144081,7 +144053,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5231,
+    "id": 5230,
     "title": "The Convert",
     "year": 2024,
     "type": "Movie",
@@ -144109,7 +144081,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5232,
+    "id": 5231,
     "title": "The Carpetbaggers",
     "year": 1964,
     "type": "Movie",
@@ -144137,7 +144109,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5233,
+    "id": 5232,
     "title": "The Boys in the Boat",
     "year": 2023,
     "type": "Movie",
@@ -144165,7 +144137,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5234,
+    "id": 5233,
     "title": "The Black Box",
     "year": 2010,
     "type": "Movie",
@@ -144192,7 +144164,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5235,
+    "id": 5234,
     "title": "The Big Mouth",
     "year": 1967,
     "type": "Movie",
@@ -144220,7 +144192,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5236,
+    "id": 5235,
     "title": "The Addiction",
     "year": 1995,
     "type": "Movie",
@@ -144248,7 +144220,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5237,
+    "id": 5236,
     "title": "Tai-Pan",
     "year": 1986,
     "type": "Movie",
@@ -144276,7 +144248,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5238,
+    "id": 5237,
     "title": "Sweeney Todd: Ο Φονικός Κουρέας της Οδού Φλιτ",
     "year": 2007,
     "type": "Movie",
@@ -144304,7 +144276,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5239,
+    "id": 5238,
     "title": "Sunshine",
     "year": 1999,
     "type": "Movie",
@@ -144332,7 +144304,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5240,
+    "id": 5239,
     "title": "Suddenly",
     "year": 1954,
     "type": "Movie",
@@ -144360,7 +144332,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5241,
+    "id": 5240,
     "title": "Stonehearst Asylum",
     "year": 2014,
     "type": "Movie",
@@ -144388,7 +144360,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5242,
+    "id": 5241,
     "title": "Soulmate",
     "year": 2023,
     "type": "Movie",
@@ -144418,7 +144390,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5243,
+    "id": 5242,
     "title": "Someone's Watching Me!",
     "year": 1978,
     "type": "Movie",
@@ -144446,7 +144418,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5244,
+    "id": 5243,
     "title": "Soldier Blue",
     "year": 1970,
     "type": "Movie",
@@ -144474,7 +144446,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5245,
+    "id": 5244,
     "title": "Skipped Parts",
     "year": 2000,
     "type": "Movie",
@@ -144502,7 +144474,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5246,
+    "id": 5245,
     "title": "Shoot to Kill",
     "year": 1988,
     "type": "Movie",
@@ -144530,7 +144502,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5247,
+    "id": 5246,
     "title": "Shayda",
     "year": 2023,
     "type": "Movie",
@@ -144558,7 +144530,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5248,
+    "id": 5247,
     "title": "Self Reliance",
     "year": 2024,
     "type": "Movie",
@@ -144586,7 +144558,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5249,
+    "id": 5248,
     "title": "Salvador",
     "year": 1986,
     "type": "Movie",
@@ -144614,7 +144586,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5250,
+    "id": 5249,
     "title": "S.O.S.: Το Καλοκαίρι του Σαμ",
     "year": 1999,
     "type": "Movie",
@@ -144642,7 +144614,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5251,
+    "id": 5250,
     "title": "Revenge",
     "year": 2017,
     "type": "Movie",
@@ -144670,7 +144642,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5252,
+    "id": 5251,
     "title": "Revenge",
     "year": 1964,
     "type": "Movie",
@@ -144698,7 +144670,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5253,
+    "id": 5252,
     "title": "Repossessed",
     "year": 1990,
     "type": "Movie",
@@ -144726,7 +144698,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5254,
+    "id": 5253,
     "title": "Red One",
     "year": 2024,
     "type": "Movie",
@@ -144754,7 +144726,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5255,
+    "id": 5254,
     "title": "Red Mountain",
     "year": 1951,
     "type": "Movie",
@@ -144782,7 +144754,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5256,
+    "id": 5255,
     "title": "Project X",
     "year": 1987,
     "type": "Movie",
@@ -144810,7 +144782,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5257,
+    "id": 5256,
     "title": "Prisoner's Daughter",
     "year": 2023,
     "type": "Movie",
@@ -144838,7 +144810,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5258,
+    "id": 5257,
     "title": "Posse from Hell",
     "year": 1961,
     "type": "Movie",
@@ -144866,7 +144838,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5259,
+    "id": 5258,
     "title": "Pork Chop Hill",
     "year": 1959,
     "type": "Movie",
@@ -144894,7 +144866,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5260,
+    "id": 5259,
     "title": "Play It to the Bone",
     "year": 1999,
     "type": "Movie",
@@ -144922,7 +144894,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5261,
+    "id": 5260,
     "title": "Perfect Strangers",
     "year": 1945,
     "type": "Movie",
@@ -144950,7 +144922,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5262,
+    "id": 5261,
     "title": "Parkland: Η Δολοφονία Του JFK",
     "year": 2013,
     "type": "Movie",
@@ -144978,7 +144950,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5263,
+    "id": 5262,
     "title": "Pain & Gain",
     "year": 2013,
     "type": "Movie",
@@ -145006,7 +144978,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5264,
+    "id": 5263,
     "title": "Our Wife",
     "year": 1931,
     "type": "Movie",
@@ -145034,7 +145006,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5265,
+    "id": 5264,
     "title": "One Day",
     "year": 2017,
     "type": "Movie",
@@ -145062,7 +145034,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5266,
+    "id": 5265,
     "title": "Oklahoma Crude",
     "year": 1973,
     "type": "Movie",
@@ -145090,7 +145062,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5267,
+    "id": 5266,
     "title": "Of Unknown Origin",
     "year": 1983,
     "type": "Movie",
@@ -145118,7 +145090,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5268,
+    "id": 5267,
     "title": "Of Human Bondage",
     "year": 1934,
     "type": "Movie",
@@ -145146,7 +145118,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5269,
+    "id": 5268,
     "title": "Objective, Burma!",
     "year": 1945,
     "type": "Movie",
@@ -145174,7 +145146,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5270,
+    "id": 5269,
     "title": "Nowhere to Go",
     "year": 1958,
     "type": "Movie",
@@ -145202,7 +145174,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5271,
+    "id": 5270,
     "title": "Not Wanted",
     "year": 1949,
     "type": "Movie",
@@ -145230,7 +145202,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5272,
+    "id": 5271,
     "title": "North of the Great Divide",
     "year": 1950,
     "type": "Movie",
@@ -145258,7 +145230,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5273,
+    "id": 5272,
     "title": "Nine to Five",
     "year": 1980,
     "type": "Movie",
@@ -145286,7 +145258,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5274,
+    "id": 5273,
     "title": "Never Say Die",
     "year": 1939,
     "type": "Movie",
@@ -145314,7 +145286,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5275,
+    "id": 5274,
     "title": "Mikey and Nicky",
     "year": 1976,
     "type": "Movie",
@@ -145342,7 +145314,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5276,
+    "id": 5275,
     "title": "M. Butterfly",
     "year": 1993,
     "type": "Movie",
@@ -145370,7 +145342,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5277,
+    "id": 5276,
     "title": "Listen to Your Heart",
     "year": 2010,
     "type": "Movie",
@@ -145398,7 +145370,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5278,
+    "id": 5277,
     "title": "Les Félins",
     "year": 1964,
     "type": "Movie",
@@ -145426,7 +145398,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5279,
+    "id": 5278,
     "title": "Lee",
     "year": 2024,
     "type": "Movie",
@@ -145454,7 +145426,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5280,
+    "id": 5279,
     "title": "La Horse",
     "year": 1970,
     "type": "Movie",
@@ -145482,7 +145454,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5281,
+    "id": 5280,
     "title": "Hornets' Nest",
     "year": 1970,
     "type": "Movie",
@@ -145510,7 +145482,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5282,
+    "id": 5281,
     "title": "Horizons West",
     "year": 1952,
     "type": "Movie",
@@ -145538,7 +145510,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5283,
+    "id": 5282,
     "title": "Hi, Mom!",
     "year": 1970,
     "type": "Movie",
@@ -145566,7 +145538,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5284,
+    "id": 5283,
     "title": "Gösta Berlings saga",
     "year": 1924,
     "type": "Movie",
@@ -145594,7 +145566,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5285,
+    "id": 5284,
     "title": "Gift Horse",
     "year": 1952,
     "type": "Movie",
@@ -145622,7 +145594,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5286,
+    "id": 5285,
     "title": "Don Juan",
     "year": 1956,
     "type": "Movie",
@@ -145650,7 +145622,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5287,
+    "id": 5286,
     "title": "Comme un boomerang",
     "year": 1976,
     "type": "Movie",
@@ -145678,7 +145650,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5288,
+    "id": 5287,
     "title": "Citizen Vigilante",
     "year": 2026,
     "type": "Movie",
@@ -145706,7 +145678,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5289,
+    "id": 5288,
     "title": "Casanova",
     "year": 2005,
     "type": "Movie",
@@ -145734,7 +145706,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5290,
+    "id": 5289,
     "title": "Camp X-Ray",
     "year": 2014,
     "type": "Movie",
@@ -145762,7 +145734,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5291,
+    "id": 5290,
     "title": "Bobby Z",
     "year": 2007,
     "type": "Movie",
@@ -145790,7 +145762,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5292,
+    "id": 5291,
     "title": "Bee Season",
     "year": 2005,
     "type": "Movie",
@@ -145818,7 +145790,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5293,
+    "id": 5292,
     "title": "Aces High",
     "year": 1976,
     "type": "Movie",
@@ -145846,7 +145818,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5294,
+    "id": 5293,
     "title": "A Slight Case of Murder",
     "year": 1938,
     "type": "Movie",
@@ -145874,7 +145846,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5295,
+    "id": 5294,
     "title": "A Patch of Blue",
     "year": 1965,
     "type": "Movie",
@@ -145902,7 +145874,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5296,
+    "id": 5295,
     "title": "84 Charing Cross Road",
     "year": 1987,
     "type": "Movie",
@@ -145930,7 +145902,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5297,
+    "id": 5296,
     "title": "16 Τετράγωνα",
     "year": 2006,
     "type": "Movie",
@@ -145958,7 +145930,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5298,
+    "id": 5297,
     "title": "13 Sins",
     "year": 2014,
     "type": "Movie",
@@ -145986,7 +145958,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5299,
+    "id": 5298,
     "title": "Τρελές Σφαίρες 2½",
     "year": 1991,
     "type": "Movie",
@@ -146014,7 +145986,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5300,
+    "id": 5299,
     "title": "Τρελές Σφαίρες",
     "year": 1988,
     "type": "Movie",
@@ -146042,7 +146014,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5301,
+    "id": 5300,
     "title": "Στραβοί Πιλότοι σε F-16",
     "year": 1991,
     "type": "Movie",
@@ -146070,7 +146042,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5302,
+    "id": 5301,
     "title": "Μια Τρελή Απίθανη Πτήση Νο 2: Το Θεότρελο Ταξίδι",
     "year": 1982,
     "type": "Movie",
@@ -146098,7 +146070,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5303,
+    "id": 5302,
     "title": "Μια απίθανη... απίθανη πτήση",
     "year": 1980,
     "type": "Movie",
@@ -146126,7 +146098,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5304,
+    "id": 5303,
     "title": "Μια Αμερικανίδα στο Τόκιο",
     "year": 2008,
     "type": "Movie",
@@ -146154,7 +146126,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5305,
+    "id": 5304,
     "title": "Another You",
     "year": 1991,
     "type": "Movie",
@@ -146182,7 +146154,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5306,
+    "id": 5305,
     "title": "Αστυνομική ιστορία: Η επιστροφή του Κινέζου",
     "year": 1985,
     "type": "Movie",
@@ -146212,7 +146184,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5307,
+    "id": 5306,
     "title": "Filing for Love",
     "year": 2026,
     "type": "Series",
@@ -146242,7 +146214,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5308,
+    "id": 5307,
     "title": "Low Life",
     "year": 2025,
     "type": "Series",
@@ -146270,7 +146242,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5309,
+    "id": 5308,
     "title": "Show Window: Queen's House",
     "year": 2021,
     "type": "Series",
@@ -146298,7 +146270,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5310,
+    "id": 5309,
     "title": "Stranger Kim",
     "year": 2019,
     "type": "Series",
@@ -146325,7 +146297,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5311,
+    "id": 5310,
     "title": "The East Palace",
     "year": 2026,
     "type": "Series",
@@ -146353,7 +146325,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5312,
+    "id": 5311,
     "title": "Agent Kim Reactivated",
     "year": 2026,
     "type": "Series",
@@ -146381,7 +146353,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5313,
+    "id": 5312,
     "title": "Notes from the Last Row",
     "year": 2026,
     "type": "Series",
@@ -146409,7 +146381,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5314,
+    "id": 5313,
     "title": "See You at Work Tomorrow!",
     "year": 2026,
     "type": "Series",
@@ -146437,7 +146409,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5315,
+    "id": 5314,
     "title": "The Price of Confession",
     "year": 2025,
     "type": "Series",
@@ -146465,7 +146437,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5316,
+    "id": 5315,
     "title": "2 Guns",
     "year": 2013,
     "type": "Movie",
@@ -146493,7 +146465,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5317,
+    "id": 5316,
     "title": "Άκρως... Τρελό Και Απόρρητο",
     "year": 1984,
     "type": "Movie",
@@ -146521,7 +146493,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5318,
+    "id": 5317,
     "title": "Ένα Όμορφο Αγόρι",
     "year": 2018,
     "type": "Movie",
@@ -146549,7 +146521,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5319,
+    "id": 5318,
     "title": "Ένα αγόρι αλλιώτικο από τ' άλλα",
     "year": 1971,
     "type": "Movie",
@@ -146577,7 +146549,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5320,
+    "id": 5319,
     "title": "Ένας Μάγκας στα Σαλόνια",
     "year": 1969,
     "type": "Movie",
@@ -146605,7 +146577,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5321,
+    "id": 5320,
     "title": "Ένοχος σαν Αμαρτία",
     "year": 1993,
     "type": "Movie",
@@ -146633,7 +146605,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5322,
+    "id": 5321,
     "title": "Backrooms",
     "year": 2026,
     "type": "Movie",
@@ -146661,7 +146633,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5323,
+    "id": 5322,
     "title": "Big Nothing",
     "year": 2006,
     "type": "Movie",
@@ -146689,7 +146661,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5324,
+    "id": 5323,
     "title": "Buchanan Rides Alone",
     "year": 1958,
     "type": "Movie",
@@ -146717,7 +146689,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5325,
+    "id": 5324,
     "title": "Οι ατέλειωτοι αρραβώνες",
     "year": 2004,
     "type": "Movie",
@@ -146747,7 +146719,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5326,
+    "id": 5325,
     "title": "Chaos Walking",
     "year": 2021,
     "type": "Movie",
@@ -146775,7 +146747,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5327,
+    "id": 5326,
     "title": "Fatman",
     "year": 2020,
     "type": "Movie",
@@ -146803,7 +146775,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5328,
+    "id": 5327,
     "title": "GOAT: Ο Δρόμος Προς Την Κορυφή",
     "year": 2026,
     "type": "Movie",
@@ -146831,7 +146803,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5329,
+    "id": 5328,
     "title": "If These Walls Could Talk",
     "year": 1996,
     "type": "Movie",
@@ -146859,7 +146831,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5330,
+    "id": 5329,
     "title": "Irezumi",
     "year": 1966,
     "type": "Movie",
@@ -146889,7 +146861,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5331,
+    "id": 5330,
     "title": "Animal",
     "year": 1977,
     "type": "Movie",
@@ -146919,7 +146891,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5332,
+    "id": 5331,
     "title": "La Camarista",
     "year": 2019,
     "type": "Movie",
@@ -146947,7 +146919,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5333,
+    "id": 5332,
     "title": "Man's Castle",
     "year": 1933,
     "type": "Movie",
@@ -146975,7 +146947,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5334,
+    "id": 5333,
     "title": "Maudie: Το χρώμα της ζωής",
     "year": 2016,
     "type": "Movie",
@@ -147003,7 +146975,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5335,
+    "id": 5334,
     "title": "Mortal Kombat II",
     "year": 2026,
     "type": "Movie",
@@ -147031,7 +147003,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5336,
+    "id": 5335,
     "title": "Never Let Go",
     "year": 1960,
     "type": "Movie",
@@ -147059,7 +147031,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5337,
+    "id": 5336,
     "title": "Εμμονή",
     "year": 2026,
     "type": "Movie",
@@ -147087,7 +147059,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5338,
+    "id": 5337,
     "title": "Old Gringo",
     "year": 1989,
     "type": "Movie",
@@ -147115,7 +147087,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5339,
+    "id": 5338,
     "title": "Out to Sea",
     "year": 1997,
     "type": "Movie",
@@ -147143,7 +147115,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5340,
+    "id": 5339,
     "title": "Pony Express",
     "year": 1953,
     "type": "Movie",
@@ -147173,7 +147145,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5341,
+    "id": 5340,
     "title": "Queen Christina",
     "year": 1934,
     "type": "Movie",
@@ -147201,7 +147173,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5342,
+    "id": 5341,
     "title": "Rapid Fire",
     "year": 1992,
     "type": "Movie",
@@ -147229,7 +147201,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5343,
+    "id": 5342,
     "title": "Red Peony Gambler",
     "year": 1968,
     "type": "Movie",
@@ -147257,7 +147229,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5344,
+    "id": 5343,
     "title": "Saw X",
     "year": 2023,
     "type": "Movie",
@@ -147285,7 +147257,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5345,
+    "id": 5344,
     "title": "Shattered Glass",
     "year": 2003,
     "type": "Movie",
@@ -147313,7 +147285,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5346,
+    "id": 5345,
     "title": "Storm Warning",
     "year": 1951,
     "type": "Movie",
@@ -147341,7 +147313,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5347,
+    "id": 5346,
     "title": "Straight Time",
     "year": 1978,
     "type": "Movie",
@@ -147369,7 +147341,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5348,
+    "id": 5347,
     "title": "Το Θάψιμο",
     "year": 2023,
     "type": "Movie",
@@ -147397,7 +147369,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5349,
+    "id": 5348,
     "title": "The Day of the Jackal",
     "year": 1973,
     "type": "Movie",
@@ -147425,7 +147397,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5350,
+    "id": 5349,
     "title": "The Dead Zone",
     "year": 1983,
     "type": "Movie",
@@ -147453,7 +147425,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5351,
+    "id": 5350,
     "title": "The Grandmaster",
     "year": 2013,
     "type": "Movie",
@@ -147481,7 +147453,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5352,
+    "id": 5351,
     "title": "The Hitler Gang",
     "year": 1944,
     "type": "Movie",
@@ -147509,7 +147481,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5353,
+    "id": 5352,
     "title": "The House on Carroll Street",
     "year": 1988,
     "type": "Movie",
@@ -147537,7 +147509,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5354,
+    "id": 5353,
     "title": "The Killer",
     "year": 2023,
     "type": "Movie",
@@ -147565,7 +147537,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5355,
+    "id": 5354,
     "title": "The Left Hand of God",
     "year": 1955,
     "type": "Movie",
@@ -147595,7 +147567,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5356,
+    "id": 5355,
     "title": "The Proposition",
     "year": 1998,
     "type": "Movie",
@@ -147623,7 +147595,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5357,
+    "id": 5356,
     "title": "The Savages",
     "year": 2007,
     "type": "Movie",
@@ -147651,7 +147623,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5358,
+    "id": 5357,
     "title": "The Sheriff",
     "year": 2026,
     "type": "Movie",
@@ -147679,7 +147651,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5359,
+    "id": 5358,
     "title": "The Sunset Limited",
     "year": 2011,
     "type": "Movie",
@@ -147707,7 +147679,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5360,
+    "id": 5359,
     "title": "The Swan",
     "year": 1956,
     "type": "Movie",
@@ -147735,7 +147707,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5361,
+    "id": 5360,
     "title": "The Theory of Flight",
     "year": 1999,
     "type": "Movie",
@@ -147763,7 +147735,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5362,
+    "id": 5361,
     "title": "The Thing Called Love",
     "year": 1993,
     "type": "Movie",
@@ -147791,7 +147763,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5363,
+    "id": 5362,
     "title": "The Wild Angels",
     "year": 1966,
     "type": "Movie",
@@ -147819,7 +147791,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5364,
+    "id": 5363,
     "title": "The Yellow Sea",
     "year": 2010,
     "type": "Movie",
@@ -147847,7 +147819,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5365,
+    "id": 5364,
     "title": "The Young Philadelphians",
     "year": 1959,
     "type": "Movie",
@@ -147875,7 +147847,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5366,
+    "id": 5365,
     "title": "Thinner",
     "year": 1996,
     "type": "Movie",
@@ -147903,7 +147875,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5367,
+    "id": 5366,
     "title": "Traders",
     "year": 2016,
     "type": "Movie",
@@ -147931,7 +147903,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5368,
+    "id": 5367,
     "title": "TRON: Legacy",
     "year": 2010,
     "type": "Movie",
@@ -147959,7 +147931,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5369,
+    "id": 5368,
     "title": "True Believer",
     "year": 1989,
     "type": "Movie",
@@ -147987,7 +147959,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5370,
+    "id": 5369,
     "title": "Twin Dragons",
     "year": 1992,
     "type": "Movie",
@@ -148015,7 +147987,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5371,
+    "id": 5370,
     "title": "Uptown Girls",
     "year": 2003,
     "type": "Movie",
@@ -148043,7 +148015,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5372,
+    "id": 5371,
     "title": "What You Wish For",
     "year": 2024,
     "type": "Movie",
@@ -148071,7 +148043,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5373,
+    "id": 5372,
     "title": "Where the Truth Lies",
     "year": 2005,
     "type": "Movie",
@@ -148099,7 +148071,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5374,
+    "id": 5373,
     "title": "Young Guns",
     "year": 1988,
     "type": "Movie",
@@ -148127,7 +148099,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5375,
+    "id": 5374,
     "title": "Αόρατη ζωή",
     "year": 2010,
     "type": "Movie",
@@ -148155,7 +148127,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5376,
+    "id": 5375,
     "title": "Αγώνας για τη νίκη",
     "year": 2003,
     "type": "Movie",
@@ -148183,7 +148155,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5377,
+    "id": 5376,
     "title": "Αντίπαλοι Μέχρι Θανάτου",
     "year": 1956,
     "type": "Movie",
@@ -148211,7 +148183,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5378,
+    "id": 5377,
     "title": "Ασταμάτητος",
     "year": 2024,
     "type": "Movie",
@@ -148239,7 +148211,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5379,
+    "id": 5378,
     "title": "Αυτό που θέλει το κορίτσι",
     "year": 2003,
     "type": "Movie",
@@ -148267,7 +148239,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5380,
+    "id": 5379,
     "title": "Βαγόνι Αριθμός 6",
     "year": 2021,
     "type": "Movie",
@@ -148295,7 +148267,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5381,
+    "id": 5380,
     "title": "Βατερλό",
     "year": 1970,
     "type": "Movie",
@@ -148323,7 +148295,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5382,
+    "id": 5381,
     "title": "Γεννημένοι Ξανά",
     "year": 2012,
     "type": "Movie",
@@ -148351,7 +148323,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5383,
+    "id": 5382,
     "title": "Γιανγκ Γκανς 2",
     "year": 1990,
     "type": "Movie",
@@ -148379,7 +148351,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5384,
+    "id": 5383,
     "title": "Δύο Για Το Δρόμο",
     "year": 1967,
     "type": "Movie",
@@ -148407,7 +148379,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5385,
+    "id": 5384,
     "title": "Διωγμός",
     "year": 1964,
     "type": "Movie",
@@ -148435,7 +148407,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5386,
+    "id": 5385,
     "title": "Ενόλα Χολμς 3",
     "year": 2026,
     "type": "Movie",
@@ -148463,7 +148435,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5387,
+    "id": 5386,
     "title": "Επικίνδυνος αντικαταστάτης",
     "year": 1996,
     "type": "Movie",
@@ -148491,7 +148463,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5388,
+    "id": 5387,
     "title": "Η Mαύρη Nτάλια",
     "year": 2006,
     "type": "Movie",
@@ -148519,7 +148491,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5389,
+    "id": 5388,
     "title": "Η Απειλή του 4ου Ράιχ",
     "year": 1985,
     "type": "Movie",
@@ -148547,7 +148519,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5390,
+    "id": 5389,
     "title": "Η Γη των Πατέρων μας",
     "year": 1994,
     "type": "Movie",
@@ -148575,7 +148547,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5391,
+    "id": 5390,
     "title": "Η Εκδίκηση του Νίντζα",
     "year": 1983,
     "type": "Movie",
@@ -148603,7 +148575,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5392,
+    "id": 5391,
     "title": "Η Εξαφάνιση της Κάρεν Σίλκγουντ",
     "year": 1983,
     "type": "Movie",
@@ -148631,7 +148603,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5393,
+    "id": 5392,
     "title": "Η Κόρη του Ράιαν",
     "year": 1970,
     "type": "Movie",
@@ -148659,7 +148631,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5394,
+    "id": 5393,
     "title": "Η Κλέφτρα",
     "year": 1966,
     "type": "Movie",
@@ -148687,7 +148659,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5395,
+    "id": 5394,
     "title": "Η Νεραϊδονονά",
     "year": 2020,
     "type": "Movie",
@@ -148715,7 +148687,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5396,
+    "id": 5395,
     "title": "Η Σειρήνα του Μισισιπή",
     "year": 1969,
     "type": "Movie",
@@ -148743,7 +148715,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5397,
+    "id": 5396,
     "title": "Η Χρηματαποστολή",
     "year": 1995,
     "type": "Movie",
@@ -148771,7 +148743,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5398,
+    "id": 5397,
     "title": "Ημέρα Αποκάλυψης",
     "year": 2026,
     "type": "Movie",
@@ -148799,7 +148771,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5399,
+    "id": 5398,
     "title": "Ιlluminati: Οι Πεφωτισμένοι",
     "year": 2009,
     "type": "Movie",
@@ -148827,7 +148799,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5400,
+    "id": 5399,
     "title": "Κόκκινος σκορπιός",
     "year": 1988,
     "type": "Movie",
@@ -148855,7 +148827,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5401,
+    "id": 5400,
     "title": "Κάλλιντορ: Ο Μονομάχος",
     "year": 1985,
     "type": "Movie",
@@ -148883,7 +148855,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5402,
+    "id": 5401,
     "title": "Κόναν ο Βάρβαρος",
     "year": 1982,
     "type": "Movie",
@@ -148911,7 +148883,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5403,
+    "id": 5402,
     "title": "Κόναν ο Εξολοθρευτής",
     "year": 1984,
     "type": "Movie",
@@ -148939,7 +148911,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5404,
+    "id": 5403,
     "title": "Καταραμένη σπορά",
     "year": 1956,
     "type": "Movie",
@@ -148967,7 +148939,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5405,
+    "id": 5404,
     "title": "Μάθημα Πιάνου",
     "year": 2024,
     "type": "Movie",
@@ -148995,7 +148967,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5406,
+    "id": 5405,
     "title": "Με Διπλή Ταυτότητα",
     "year": 1991,
     "type": "Movie",
@@ -149023,7 +148995,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5407,
+    "id": 5406,
     "title": "Μια Θάλασσα Από Δέντρα",
     "year": 2016,
     "type": "Movie",
@@ -149051,7 +149023,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5408,
+    "id": 5407,
     "title": "Να ζη κανείς ή να μη ζη;",
     "year": 1966,
     "type": "Movie",
@@ -149080,7 +149052,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5409,
+    "id": 5408,
     "title": "Ο Αόρατος Βιαστής",
     "year": 1982,
     "type": "Movie",
@@ -149108,7 +149080,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5410,
+    "id": 5409,
     "title": "Ο γιος του χλωμου προσώπου",
     "year": 1952,
     "type": "Movie",
@@ -149136,7 +149108,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5411,
+    "id": 5410,
     "title": "Ο Διάβολος Φοράει Prada 2",
     "year": 2026,
     "type": "Movie",
@@ -149164,7 +149136,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5412,
+    "id": 5411,
     "title": "Ο εκδικητής φάντασμα",
     "year": 1986,
     "type": "Movie",
@@ -149192,7 +149164,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5413,
+    "id": 5412,
     "title": "Ο Θάνατος του Robin Hood",
     "year": 2026,
     "type": "Movie",
@@ -149220,7 +149192,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5414,
+    "id": 5413,
     "title": "Ο Μαύρος Κύκλος",
     "year": 1973,
     "type": "Movie",
@@ -149248,7 +149220,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5415,
+    "id": 5414,
     "title": "Ο νόμος είμαι εγώ",
     "year": 1977,
     "type": "Movie",
@@ -149276,7 +149248,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5416,
+    "id": 5415,
     "title": "Ο Σύμβουλος",
     "year": 2016,
     "type": "Movie",
@@ -149304,7 +149276,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5417,
+    "id": 5416,
     "title": "Ο Τελευταίος Πειρασμός",
     "year": 1988,
     "type": "Movie",
@@ -149332,7 +149304,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5418,
+    "id": 5417,
     "title": "Ο ταυρομάχος προχωρεί!..",
     "year": 1963,
     "type": "Movie",
@@ -149360,7 +149332,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5419,
+    "id": 5418,
     "title": "Ο Φαροφύλακας",
     "year": 2019,
     "type": "Movie",
@@ -149388,7 +149360,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5420,
+    "id": 5419,
     "title": "Ο φαντασμένος",
     "year": 1973,
     "type": "Movie",
@@ -149416,7 +149388,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5421,
+    "id": 5420,
     "title": "Οι Άλλοι",
     "year": 2001,
     "type": "Movie",
@@ -149444,7 +149416,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5422,
+    "id": 5421,
     "title": "Οι Δέκα Πληγές",
     "year": 2007,
     "type": "Movie",
@@ -149472,7 +149444,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5423,
+    "id": 5422,
     "title": "Οι Περιπέτειες του Rocketeer",
     "year": 1991,
     "type": "Movie",
@@ -149500,7 +149472,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5424,
+    "id": 5423,
     "title": "Πορεία προς το Όνειρο",
     "year": 2023,
     "type": "Movie",
@@ -149528,7 +149500,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5425,
+    "id": 5424,
     "title": "Προσωπική Υπόθεση",
     "year": 2009,
     "type": "Movie",
@@ -149556,7 +149528,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5426,
+    "id": 5425,
     "title": "Ριψοκίνδυνα Παιχνίδια",
     "year": 2000,
     "type": "Movie",
@@ -149584,7 +149556,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5427,
+    "id": 5426,
     "title": "Σολάρις",
     "year": 1972,
     "type": "Movie",
@@ -149612,7 +149584,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5428,
+    "id": 5427,
     "title": "Στάσου στο Ύψος σου",
     "year": 2016,
     "type": "Movie",
@@ -149640,7 +149612,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5429,
+    "id": 5428,
     "title": "Στον Κόσμο των Ζώων",
     "year": 2026,
     "type": "Movie",
@@ -149668,7 +149640,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5430,
+    "id": 5429,
     "title": "Σχέση Ζωής",
     "year": 1993,
     "type": "Movie",
@@ -149696,7 +149668,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5431,
+    "id": 5430,
     "title": "Τα Χριστούγεννα Του Αλήτη",
     "year": 1962,
     "type": "Movie",
@@ -149723,7 +149695,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5432,
+    "id": 5431,
     "title": "Τα χρόνια της φωτιάς",
     "year": 1995,
     "type": "Movie",
@@ -149751,7 +149723,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5433,
+    "id": 5432,
     "title": "Τζάμπο 747 εν Κινδύνω",
     "year": 1974,
     "type": "Movie",
@@ -149779,7 +149751,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5434,
+    "id": 5433,
     "title": "Το Επόμενο Πρωινό",
     "year": 1986,
     "type": "Movie",
@@ -149807,7 +149779,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5435,
+    "id": 5434,
     "title": "Το Κάταγμα",
     "year": 2019,
     "type": "Movie",
@@ -149835,7 +149807,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5436,
+    "id": 5435,
     "title": "Το Κλειδί του Μυστηρίου",
     "year": 1958,
     "type": "Movie",
@@ -149863,7 +149835,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5437,
+    "id": 5436,
     "title": "Το κορίτσι της γειτονιάς",
     "year": 1954,
     "type": "Movie",
@@ -149891,7 +149863,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5438,
+    "id": 5437,
     "title": "Το Μεγάλο Μυστικό της",
     "year": 1968,
     "type": "Movie",
@@ -149919,7 +149891,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5439,
+    "id": 5438,
     "title": "Το μεγάλο καραβάνι",
     "year": 1965,
     "type": "Movie",
@@ -149947,7 +149919,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5440,
+    "id": 5439,
     "title": "Το Πιο Λαμπρό Αστέρι",
     "year": 1967,
     "type": "Movie",
@@ -149975,7 +149947,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5441,
+    "id": 5440,
     "title": "Το πλοίο της χαράς",
     "year": 1967,
     "type": "Movie",
@@ -150002,7 +149974,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5442,
+    "id": 5441,
     "title": "Το Σώμα",
     "year": 2001,
     "type": "Movie",
@@ -150032,7 +150004,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5443,
+    "id": 5442,
     "title": "Το Σπίτι των Πνευμάτων",
     "year": 1993,
     "type": "Movie",
@@ -150060,7 +150032,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5444,
+    "id": 5443,
     "title": "Το Ταξίδι των Καταραμένων",
     "year": 1976,
     "type": "Movie",
@@ -150088,7 +150060,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5445,
+    "id": 5444,
     "title": "Το Τελευταίο Ρίσκο",
     "year": 2026,
     "type": "Movie",
@@ -150116,7 +150088,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5446,
+    "id": 5445,
     "title": "Το Τελευταίο Ριφιφί",
     "year": 2000,
     "type": "Movie",
@@ -150144,7 +150116,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5447,
+    "id": 5446,
     "title": "Το Χρονικό μιας Χυλόπιτας",
     "year": 2005,
     "type": "Movie",
@@ -150172,7 +150144,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5448,
+    "id": 5447,
     "title": "Τρελό Γουίκεντ στου Μπέρνι",
     "year": 1989,
     "type": "Movie",
@@ -150200,7 +150172,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5449,
+    "id": 5448,
     "title": "Τρομερά παιδιά",
     "year": 2000,
     "type": "Movie",
@@ -150228,7 +150200,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5450,
+    "id": 5449,
     "title": "Υπόθεση Πολύ Προσωπική",
     "year": 1996,
     "type": "Movie",
@@ -150256,7 +150228,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5451,
+    "id": 5450,
     "title": "Φύλακας Αγγέλων",
     "year": 2011,
     "type": "Movie",
@@ -150284,7 +150256,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5452,
+    "id": 5451,
     "title": "Φαινόμενα",
     "year": 1985,
     "type": "Movie",
@@ -150312,7 +150284,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5453,
+    "id": 5452,
     "title": "Air: Κυνηγώντας Ένα Θρύλο",
     "year": 2023,
     "type": "Movie",
@@ -150340,7 +150312,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5454,
+    "id": 5453,
     "title": "Città violenta",
     "year": 1970,
     "type": "Movie",
@@ -150368,7 +150340,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5455,
+    "id": 5454,
     "title": "Lady by Choice",
     "year": 1934,
     "type": "Movie",
@@ -150396,7 +150368,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5456,
+    "id": 5455,
     "title": "Life Stinks",
     "year": 1991,
     "type": "Movie",
@@ -150424,7 +150396,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5457,
+    "id": 5456,
     "title": "On a Clear Day You Can See Forever",
     "year": 1970,
     "type": "Movie",
@@ -150452,7 +150424,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5458,
+    "id": 5457,
     "title": "Picnic",
     "year": 1955,
     "type": "Movie",
@@ -150480,7 +150452,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5459,
+    "id": 5458,
     "title": "Sam & Kate",
     "year": 2022,
     "type": "Movie",
@@ -150508,7 +150480,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5460,
+    "id": 5459,
     "title": "Scream VI",
     "year": 2023,
     "type": "Movie",
@@ -150536,7 +150508,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5461,
+    "id": 5460,
     "title": "Supergirl",
     "year": 2026,
     "type": "Movie",
@@ -150564,7 +150536,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5462,
+    "id": 5461,
     "title": "The Bird Can't Fly",
     "year": 2008,
     "type": "Movie",
@@ -150591,7 +150563,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5463,
+    "id": 5462,
     "title": "The Man from Snowy River",
     "year": 1982,
     "type": "Movie",
@@ -150619,7 +150591,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5464,
+    "id": 5463,
     "title": "Un nommé La Rocca",
     "year": 1961,
     "type": "Movie",
@@ -150647,7 +150619,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5465,
+    "id": 5464,
     "title": "Veronica Guerin",
     "year": 2003,
     "type": "Movie",
@@ -150675,7 +150647,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5466,
+    "id": 5465,
     "title": "Επιστροφή στη Σεούλ",
     "year": 2022,
     "type": "Movie",
@@ -150703,7 +150675,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5467,
+    "id": 5466,
     "title": "Μια Απροσδόκητη Σχέση",
     "year": 2023,
     "type": "Movie",
@@ -150731,7 +150703,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5468,
+    "id": 5467,
     "title": "Ο Εξορκιστής Του Βατικανού",
     "year": 2023,
     "type": "Movie",
@@ -150759,7 +150731,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5469,
+    "id": 5468,
     "title": "Ο Κόκκινος Κουρσάρος",
     "year": 1952,
     "type": "Movie",
@@ -150789,7 +150761,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5470,
+    "id": 5469,
     "title": "Οι Λευκοί Δεν Μπορούν Να Πηδήξουν",
     "year": 2023,
     "type": "Movie",
@@ -150817,7 +150789,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5471,
+    "id": 5470,
     "title": "Το Ροζ Λαγωνικό",
     "year": 1966,
     "type": "Movie",
@@ -150845,7 +150817,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5472,
+    "id": 5471,
     "title": "Gold Land",
     "year": 2026,
     "type": "Series",
@@ -150873,7 +150845,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5473,
+    "id": 5472,
     "title": "The Glory",
     "year": 2022,
     "type": "Series",
@@ -150901,7 +150873,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5474,
+    "id": 5473,
     "title": "My Royal Nemesis",
     "year": 2026,
     "type": "Series",
@@ -150929,7 +150901,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5475,
+    "id": 5474,
     "title": "Teach You a Lesson",
     "year": 2026,
     "type": "Series",
@@ -150957,7 +150929,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5476,
+    "id": 5475,
     "title": "No Tail to Tell",
     "year": 2026,
     "type": "Series",
@@ -150985,7 +150957,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5477,
+    "id": 5476,
     "title": "Bloodhounds",
     "year": 2023,
     "type": "Series",
@@ -151013,7 +150985,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5478,
+    "id": 5477,
     "title": "We Are All Trying Here",
     "year": 2026,
     "type": "Series",
@@ -151041,7 +151013,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5479,
+    "id": 5478,
     "title": "The Lost Man",
     "year": 1969,
     "type": "Movie",
@@ -151069,7 +151041,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5480,
+    "id": 5479,
     "title": "Ξύπνα Βασίλη",
     "year": 1969,
     "type": "Movie",
@@ -151097,7 +151069,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5481,
+    "id": 5480,
     "title": "Το Δίκιο σου το παίρνεις με Αίμα",
     "year": 2011,
     "type": "Movie",
@@ -151125,7 +151097,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5482,
+    "id": 5481,
     "title": "Ένας Τέλειος Φόνος",
     "year": 1998,
     "type": "Movie",
@@ -151153,7 +151125,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5483,
+    "id": 5482,
     "title": "All Quiet on the Western Front",
     "year": 1979,
     "type": "Movie",
@@ -151181,7 +151153,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5484,
+    "id": 5483,
     "title": "Blackadder's Christmas Carol",
     "year": 1988,
     "type": "Movie",
@@ -151209,7 +151181,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5485,
+    "id": 5484,
     "title": "Colony",
     "year": 2026,
     "type": "Movie",
@@ -151237,7 +151209,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5486,
+    "id": 5485,
     "title": "Operation Fortune: Η Μεγάλη Απάτη",
     "year": 2023,
     "type": "Movie",
@@ -151265,7 +151237,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5487,
+    "id": 5486,
     "title": "Plaza Suite",
     "year": 1971,
     "type": "Movie",
@@ -151293,7 +151265,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5488,
+    "id": 5487,
     "title": "Rose of Nevada",
     "year": 2026,
     "type": "Movie",
@@ -151321,7 +151293,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5489,
+    "id": 5488,
     "title": "Song Sung Blue",
     "year": 2025,
     "type": "Movie",
@@ -151349,7 +151321,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5490,
+    "id": 5489,
     "title": "Soul Man",
     "year": 1986,
     "type": "Movie",
@@ -151377,7 +151349,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5491,
+    "id": 5490,
     "title": "The Criminal Code",
     "year": 1931,
     "type": "Movie",
@@ -151405,7 +151377,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5492,
+    "id": 5491,
     "title": "The Men",
     "year": 1950,
     "type": "Movie",
@@ -151433,7 +151405,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5493,
+    "id": 5492,
     "title": "The Only Son",
     "year": 1936,
     "type": "Movie",
@@ -151461,7 +151433,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5494,
+    "id": 5493,
     "title": "The Silencers",
     "year": 1966,
     "type": "Movie",
@@ -151489,7 +151461,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5495,
+    "id": 5494,
     "title": "The X-Files: Η Ταινία – Πολεμώντας το Αύριο",
     "year": 1998,
     "type": "Movie",
@@ -151517,7 +151489,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5496,
+    "id": 5495,
     "title": "Threads",
     "year": 1984,
     "type": "Movie",
@@ -151545,7 +151517,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5497,
+    "id": 5496,
     "title": "Tři oříšky pro Popelku",
     "year": 1973,
     "type": "Movie",
@@ -151573,7 +151545,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5498,
+    "id": 5497,
     "title": "Who's Got the Action?",
     "year": 1962,
     "type": "Movie",
@@ -151601,7 +151573,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5499,
+    "id": 5498,
     "title": "Yield to the Night",
     "year": 1956,
     "type": "Movie",
@@ -151629,7 +151601,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5500,
+    "id": 5499,
     "title": "Η Αγάπη μου για την Γκρέις",
     "year": 2018,
     "type": "Movie",
@@ -151657,7 +151629,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5501,
+    "id": 5500,
     "title": "Η Αποπλάνηση ενός Ξένου",
     "year": 2007,
     "type": "Movie",
@@ -151685,7 +151657,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5502,
+    "id": 5501,
     "title": "Λέγε Με Τσιχίρο",
     "year": 2023,
     "type": "Movie",
@@ -151713,7 +151685,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5503,
+    "id": 5502,
     "title": "Ο Πατριώτης",
     "year": 1998,
     "type": "Movie",
@@ -151741,7 +151713,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5504,
+    "id": 5503,
     "title": "Ο Στρίγγλος Που Έγινε Αρνάκι",
     "year": 1968,
     "type": "Movie",
@@ -151771,7 +151743,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5505,
+    "id": 5504,
     "title": "Οικογενειακή συνομωσία",
     "year": 1976,
     "type": "Movie",
@@ -151799,7 +151771,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5506,
+    "id": 5505,
     "title": "Οριακές Διαπραγματεύσεις",
     "year": 1998,
     "type": "Movie",
@@ -151827,7 +151799,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5507,
+    "id": 5506,
     "title": "Πρόσκληση για Φόνο 2",
     "year": 2023,
     "type": "Movie",
@@ -151855,7 +151827,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5508,
+    "id": 5507,
     "title": "Σφαίρες Πάνω από το Μπρόντγουεϊ",
     "year": 1994,
     "type": "Movie",
@@ -151883,7 +151855,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5509,
+    "id": 5508,
     "title": "Τα Παιδιά του Δρόμου",
     "year": 1992,
     "type": "Movie",
@@ -151911,7 +151883,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5510,
+    "id": 5509,
     "title": "Τελετουργία Θανάτου",
     "year": 2023,
     "type": "Movie",
@@ -151939,7 +151911,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5511,
+    "id": 5510,
     "title": "Το Αγοροκόριτσο",
     "year": 1959,
     "type": "Movie",
@@ -151967,7 +151939,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5512,
+    "id": 5511,
     "title": "Stateless",
     "year": 2020,
     "type": "Series",
@@ -151995,7 +151967,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5513,
+    "id": 5512,
     "title": "Boston Blue",
     "year": 2025,
     "type": "Series",
@@ -152023,7 +151995,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5514,
+    "id": 5513,
     "title": "Devs",
     "year": 2020,
     "type": "Series",
@@ -152051,7 +152023,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5515,
+    "id": 5514,
     "title": "Matlock",
     "year": 2024,
     "type": "Series",
@@ -152079,7 +152051,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5516,
+    "id": 5515,
     "title": "Patriot",
     "year": 2015,
     "type": "Series",
@@ -152107,7 +152079,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5517,
+    "id": 5516,
     "title": "Star City",
     "year": 2026,
     "type": "Series",
@@ -152135,7 +152107,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5518,
+    "id": 5517,
     "title": "The House of the Spirits",
     "year": 2026,
     "type": "Series",
@@ -152163,7 +152135,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5519,
+    "id": 5518,
     "title": "The Terror",
     "year": 2018,
     "type": "Series",
@@ -152191,7 +152163,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5520,
+    "id": 5519,
     "title": "The Testaments",
     "year": 2026,
     "type": "Series",
@@ -152219,7 +152191,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5521,
+    "id": 5520,
     "title": "Little House on the Prairie",
     "year": 2026,
     "type": "Series",
@@ -152247,7 +152219,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5522,
+    "id": 5521,
     "title": "Tehran",
     "year": 2020,
     "type": "Series",
@@ -152277,7 +152249,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5523,
+    "id": 5522,
     "title": "Minx",
     "year": 2022,
     "type": "Series",
@@ -152307,7 +152279,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5524,
+    "id": 5523,
     "title": "Call the Midwife",
     "year": 2012,
     "type": "Series",
@@ -152337,7 +152309,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5525,
+    "id": 5524,
     "title": "Like Father Like Son",
     "year": 1987,
     "type": "Movie",
@@ -152365,7 +152337,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5526,
+    "id": 5525,
     "title": "Rocketman",
     "year": 2019,
     "type": "Movie",
@@ -152393,7 +152365,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5527,
+    "id": 5526,
     "title": "Genie, Make a Wish",
     "year": 2025,
     "type": "Series",
@@ -152421,7 +152393,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5528,
+    "id": 5527,
     "title": "Euphoria",
     "year": 2019,
     "type": "Series",
@@ -152449,7 +152421,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5529,
+    "id": 5528,
     "title": "The Art of Sarah",
     "year": 2026,
     "type": "Series",
@@ -152477,7 +152449,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5530,
+    "id": 5529,
     "title": "High Potential",
     "year": 2024,
     "type": "Series",
@@ -152505,7 +152477,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5531,
+    "id": 5530,
     "title": "Hijack",
     "year": 2023,
     "type": "Series",
@@ -152533,7 +152505,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5532,
+    "id": 5531,
     "title": "Hack",
     "year": 2002,
     "type": "Series",
@@ -152561,7 +152533,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5533,
+    "id": 5532,
     "title": "Code of Silence",
     "year": 2025,
     "type": "Series",
@@ -152589,7 +152561,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5534,
+    "id": 5533,
     "title": "Alien: Earth",
     "year": 2025,
     "type": "Series",
@@ -152617,7 +152589,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5535,
+    "id": 5534,
     "title": "Kabul",
     "year": 2025,
     "type": "Series",
@@ -152645,7 +152617,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5536,
+    "id": 5535,
     "title": "Man on Fire",
     "year": 2026,
     "type": "Series",
@@ -152673,7 +152645,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5537,
+    "id": 5536,
     "title": "Red Eye",
     "year": 2024,
     "type": "Series",
@@ -152701,7 +152673,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5538,
+    "id": 5537,
     "title": "Siren's Kiss",
     "year": 2026,
     "type": "Series",
@@ -152729,7 +152701,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5539,
+    "id": 5538,
     "title": "Spartacus: House of Ashur",
     "year": 2025,
     "type": "Series",
@@ -152757,7 +152729,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5540,
+    "id": 5539,
     "title": "The Last Kingdom",
     "year": 2015,
     "type": "Series",
@@ -152785,7 +152757,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5541,
+    "id": 5540,
     "title": "The Last Thing He Told Me",
     "year": 2023,
     "type": "Series",
@@ -152813,7 +152785,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5542,
+    "id": 5541,
     "title": "The Lazarus Project",
     "year": 2022,
     "type": "Series",
@@ -152841,7 +152813,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5543,
+    "id": 5542,
     "title": "The Madison",
     "year": 2026,
     "type": "Series",
@@ -152869,7 +152841,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5544,
+    "id": 5543,
     "title": "The Pitt",
     "year": 2025,
     "type": "Series",
@@ -152897,7 +152869,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5545,
+    "id": 5544,
     "title": "To My Beloved Thief",
     "year": 2026,
     "type": "Series",
@@ -152925,7 +152897,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5546,
+    "id": 5545,
     "title": "Widow's Bay",
     "year": 2026,
     "type": "Series",
@@ -152953,7 +152925,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5547,
+    "id": 5546,
     "title": "Chief of War",
     "year": 2025,
     "type": "Series",
@@ -152981,7 +152953,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5548,
+    "id": 5547,
     "title": "The Chestnut Man",
     "year": 2021,
     "type": "Series",
@@ -153009,7 +152981,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5549,
+    "id": 5548,
     "title": "The Terminal List: Dark Wolf",
     "year": 2025,
     "type": "Series",
@@ -153039,7 +153011,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5550,
+    "id": 5549,
     "title": "Μια Ζωή την Έχουμε!",
     "year": 1958,
     "type": "Movie",
@@ -153067,7 +153039,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5551,
+    "id": 5550,
     "title": "Cuba",
     "year": 1979,
     "type": "Movie",
@@ -153097,7 +153069,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5552,
+    "id": 5551,
     "title": "Descendants: Wicked Wonderland",
     "year": 2026,
     "type": "Movie",
@@ -153125,7 +153097,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg"
   },
   {
-    "id": 5553,
+    "id": 5552,
     "title": "12:01",
     "year": 1993,
     "type": "Movie",
@@ -153153,7 +153125,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jZBJfWHHGw9kbRQs2hnY1n1bQpm.jpg"
   },
   {
-    "id": 5554,
+    "id": 5553,
     "title": "Already Tomorrow in Hong Kong",
     "year": 2016,
     "type": "Movie",
@@ -153181,7 +153153,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vclvbY17o28TUSsXhdo2k1V8eLP.jpg"
   },
   {
-    "id": 5555,
+    "id": 5554,
     "title": "American Wrestler: The Wizard",
     "year": 2017,
     "type": "Movie",
@@ -153209,7 +153181,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xUX7tbtx5Ir5QREzB7XncztJI9T.jpg"
   },
   {
-    "id": 5556,
+    "id": 5555,
     "title": "Arizona junior",
     "year": 1987,
     "type": "Movie",
@@ -153237,7 +153209,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oSFshBf9Wrv5UcmZYAmy28BwSSh.jpg"
   },
   {
-    "id": 5557,
+    "id": 5556,
     "title": "Armageddon Time",
     "year": 2022,
     "type": "Movie",
@@ -153265,7 +153237,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/pqCfTRzYzojsyHvKtS6mHfC7Wc7.jpg"
   },
   {
-    "id": 5558,
+    "id": 5557,
     "title": "Attack Force Z",
     "year": 1982,
     "type": "Movie",
@@ -153293,7 +153265,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oIP4Pb0KzpACa9VJQ5JnhmQhC4b.jpg"
   },
   {
-    "id": 5559,
+    "id": 5558,
     "title": "Айка",
     "year": 2018,
     "type": "Movie",
@@ -153321,7 +153293,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1GGeJLU8Q0aL5nZ9KiznpVe1uWv.jpg"
   },
   {
-    "id": 5560,
+    "id": 5559,
     "title": "Bachelor in Paradise",
     "year": 1961,
     "type": "Movie",
@@ -153349,7 +153321,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hyy0mqJtpj1Z9AQ39k1avhNlCam.jpg"
   },
   {
-    "id": 5561,
+    "id": 5560,
     "title": "Battle Hymn",
     "year": 1957,
     "type": "Movie",
@@ -153377,7 +153349,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zRQkNILW50GAid3RKRklJOvTZGO.jpg"
   },
   {
-    "id": 5562,
+    "id": 5561,
     "title": "Before We Vanish",
     "year": 2017,
     "type": "Movie",
@@ -153405,7 +153377,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/7M2jVFQOOO6OTLpNmh2V1FZmsmp.jpg"
   },
   {
-    "id": 5563,
+    "id": 5562,
     "title": "Ben 10 Alien Swarm (2009)",
     "year": 2009,
     "type": "Movie",
@@ -153433,7 +153405,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oK190JudMVb0C5773Vab0TKcBbv.jpg"
   },
   {
-    "id": 5564,
+    "id": 5563,
     "title": "Beyond the Infinite Two Minutes",
     "year": 2020,
     "type": "Movie",
@@ -153461,7 +153433,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hiZLoo6joFeqkPZRlvG1zEw5q0.jpg"
   },
   {
-    "id": 5565,
+    "id": 5564,
     "title": "Coffy",
     "year": 1973,
     "type": "Movie",
@@ -153489,7 +153461,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jztSvvmOUEP8V85xadxMRoE5e2O.jpg"
   },
   {
-    "id": 5566,
+    "id": 5565,
     "title": "Dark Angel",
     "year": 1990,
     "type": "Movie",
@@ -153517,7 +153489,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3a3Ch56Y7n8ouiAXPdFDmVLnvWz.jpg"
   },
   {
-    "id": 5567,
+    "id": 5566,
     "title": "Doucement les basses",
     "year": 1971,
     "type": "Movie",
@@ -153545,7 +153517,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ynTRBAboOEITbA96GUJSUQDI2hm.jpg"
   },
   {
-    "id": 5568,
+    "id": 5567,
     "title": "Eaux profondes",
     "year": 1981,
     "type": "Movie",
@@ -153573,7 +153545,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jSOn1dwIo70ltHjgJnn5wL6TTWZ.jpg"
   },
   {
-    "id": 5569,
+    "id": 5568,
     "title": "Κυματιστά Σύννεφα",
     "year": 1955,
     "type": "Movie",
@@ -153601,7 +153573,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mP1nyyj9TJWPuu8gdWWwGjnDfgC.jpg"
   },
   {
-    "id": 5570,
+    "id": 5569,
     "title": "Θανατηφόρα εφέ",
     "year": 1986,
     "type": "Movie",
@@ -153629,7 +153601,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4JO4qqCWh5BAfFwphC7ZAnhsM0.jpg"
   },
   {
-    "id": 5571,
+    "id": 5570,
     "title": "Girl in the Bunker",
     "year": 2018,
     "type": "Movie",
@@ -153657,7 +153629,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1h57n9nFBNX48NMt4wL8V4VJsL6.jpg"
   },
   {
-    "id": 5572,
+    "id": 5571,
     "title": "Gorky Park",
     "year": 1983,
     "type": "Movie",
@@ -153685,7 +153657,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dO8qUkabhQwBy8lPGawtvWQkdKd.jpg"
   },
   {
-    "id": 5573,
+    "id": 5572,
     "title": "Great Balls of Fire!",
     "year": 1989,
     "type": "Movie",
@@ -153713,7 +153685,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/A4sFrTjB4JOrmCQLRqnfz91BQTK.jpg"
   },
   {
-    "id": 5574,
+    "id": 5573,
     "title": "Gross Anatomy",
     "year": 1989,
     "type": "Movie",
@@ -153741,7 +153713,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sNbcxcZnuePRVnPIupVTUo1v8ij.jpg"
   },
   {
-    "id": 5575,
+    "id": 5574,
     "title": "I Love You to Death",
     "year": 1990,
     "type": "Movie",
@@ -153769,7 +153741,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/joBJxmTxjQNN9q14UoCMkTBiIMH.jpg"
   },
   {
-    "id": 5576,
+    "id": 5575,
     "title": "Indictment: The McMartin Trial",
     "year": 1995,
     "type": "Movie",
@@ -153797,7 +153769,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/7tfMqjzSqWkWbqIZAXSSPbgMebK.jpg"
   },
   {
-    "id": 5577,
+    "id": 5576,
     "title": "Life Is Sweet",
     "year": 1991,
     "type": "Movie",
@@ -153825,7 +153797,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/kbqpkmB1hxQqxXcEnIMEWECXoOk.jpg"
   },
   {
-    "id": 5578,
+    "id": 5577,
     "title": "Little",
     "year": 2019,
     "country": "United States of America",
@@ -153853,7 +153825,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5579,
+    "id": 5578,
     "title": "Little Miss Marker",
     "year": 1980,
     "type": "Movie",
@@ -153881,7 +153853,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tzveFqGwgjytM2TVbHNaNiM9Un.jpg"
   },
   {
-    "id": 5580,
+    "id": 5579,
     "title": "Lucky Strike",
     "year": 2026,
     "type": "Movie",
@@ -153909,7 +153881,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1ebY06Gc1eUZcCoO7IoD4tWCFxm.jpg"
   },
   {
-    "id": 5581,
+    "id": 5580,
     "title": "M3GAN",
     "year": 2022,
     "type": "Movie",
@@ -153937,7 +153909,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qd4EKTuudkws9lW76Dn9C0tnuVA.jpg"
   },
   {
-    "id": 5582,
+    "id": 5581,
     "title": "Menace II Society",
     "year": 1993,
     "type": "Movie",
@@ -153965,7 +153937,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/s5PP0ryxAo12jzvPntSEybahpCw.jpg"
   },
   {
-    "id": 5583,
+    "id": 5582,
     "title": "Minions & Τέρατα",
     "year": 2026,
     "type": "Movie",
@@ -153993,7 +153965,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg"
   },
   {
-    "id": 5584,
+    "id": 5583,
     "title": "Motor City",
     "year": 2026,
     "type": "Movie",
@@ -154021,7 +153993,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/l7asYmqOad01F2u0oCMM8nQjoEP.jpg"
   },
   {
-    "id": 5585,
+    "id": 5584,
     "title": "Ανταρσία",
     "year": 2026,
     "type": "Movie",
@@ -154049,7 +154021,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qDa0fqDqIBCovRp975RvtGPcuN3.jpg"
   },
   {
-    "id": 5586,
+    "id": 5585,
     "title": "Never Too Young to Die",
     "year": 1986,
     "type": "Movie",
@@ -154077,7 +154049,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/9g6Md7R2bP92AhesUID7V1mp0wK.jpg"
   },
   {
-    "id": 5587,
+    "id": 5586,
     "title": "Night Boat to Dublin",
     "year": 1946,
     "type": "Movie",
@@ -154105,7 +154077,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8icOFwasRAvJltqU8F89xwlzfSC.jpg"
   },
   {
-    "id": 5588,
+    "id": 5587,
     "title": "No Retreat, No Surrender",
     "year": 1986,
     "type": "Movie",
@@ -154133,7 +154105,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3An1UnuPMWPkvLNSuUwYfSjyzXD.jpg"
   },
   {
-    "id": 5589,
+    "id": 5588,
     "title": "No tears for the dead",
     "year": 2014,
     "type": "Movie",
@@ -154161,7 +154133,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/c1fDKwLbInSP6AzTFUtiajJ4uGv.jpg"
   },
   {
-    "id": 5590,
+    "id": 5589,
     "title": "Numb",
     "year": 2007,
     "type": "Movie",
@@ -154189,7 +154161,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8qEykcDqSdG6LUKgDtsmBVmJVlg.jpg"
   },
   {
-    "id": 5591,
+    "id": 5590,
     "title": "Number One",
     "year": 1969,
     "type": "Movie",
@@ -154217,7 +154189,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xQpHbqT9kine5ScHej1iS5aTnNl.jpg"
   },
   {
-    "id": 5592,
+    "id": 5591,
     "title": "O Έρωτας τα Αλλάζει Όλα",
     "year": 2021,
     "type": "Movie",
@@ -154245,7 +154217,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vXpZb4IFvFff57O9Q3Ukd15eguJ.jpg"
   },
   {
-    "id": 5593,
+    "id": 5592,
     "title": "Οφσάιντ",
     "year": 2006,
     "type": "Movie",
@@ -154273,7 +154245,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/47NmEf7kEmsNK3T9hiquNYO8fU9.jpg"
   },
   {
-    "id": 5594,
+    "id": 5593,
     "title": "On the Beach at Night Alone",
     "year": 2017,
     "type": "Movie",
@@ -154301,7 +154273,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/r1mfWgKzW0Yb3zsfix8MyFB3zlU.jpg"
   },
   {
-    "id": 5595,
+    "id": 5594,
     "title": "Παν",
     "year": 2015,
     "type": "Movie",
@@ -154329,7 +154301,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fACoy2VWw9lz1UbqrgtbIcSYi5e.jpg"
   },
   {
-    "id": 5596,
+    "id": 5595,
     "title": "Parachute Jumper",
     "year": 1933,
     "type": "Movie",
@@ -154357,7 +154329,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ijnSSzDgGjI1qDj3yXRAVok9DvC.jpg"
   },
   {
-    "id": 5597,
+    "id": 5596,
     "title": "Physical Evidence",
     "year": 1989,
     "type": "Movie",
@@ -154385,7 +154357,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/gUzpYrDORlQabSnLXqdgagxPpgI.jpg"
   },
   {
-    "id": 5598,
+    "id": 5597,
     "title": "Remember",
     "year": 2022,
     "type": "Movie",
@@ -154413,7 +154385,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/pFANdnatyCAKVuZxlcFHnyazgI0.jpg"
   },
   {
-    "id": 5599,
+    "id": 5598,
     "title": "Repast",
     "year": 1951,
     "type": "Movie",
@@ -154441,7 +154413,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/h3Dy80Xh2fKePQ6zauv42ghqupA.jpg"
   },
   {
-    "id": 5600,
+    "id": 5599,
     "title": "Respect",
     "year": 2021,
     "type": "Movie",
@@ -154469,7 +154441,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/gTtr2ovxRwHyOI3XrX6h6cgG7MD.jpg"
   },
   {
-    "id": 5601,
+    "id": 5600,
     "title": "Rush",
     "year": 1991,
     "type": "Movie",
@@ -154497,7 +154469,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cEIOmkANxPKiZulLIdlbpQyt5s8.jpg"
   },
   {
-    "id": 5602,
+    "id": 5601,
     "title": "San Francisco",
     "year": 1936,
     "type": "Movie",
@@ -154525,7 +154497,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/paFUPuG8ImGQwCtR8vgwTW9iZWB.jpg"
   },
   {
-    "id": 5603,
+    "id": 5602,
     "title": "Secret Reunion",
     "year": 2010,
     "type": "Movie",
@@ -154553,7 +154525,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ae2aDT7b1WXxQ9OiyqhuANHHo7X.jpg"
   },
   {
-    "id": 5604,
+    "id": 5603,
     "title": "Seven Nights in Japan",
     "year": 1976,
     "type": "Movie",
@@ -154581,7 +154553,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/w5mMUKE2Kw2XhTwpEAjkQNWBFCK.jpg"
   },
   {
-    "id": 5605,
+    "id": 5604,
     "title": "Shy People",
     "year": 1987,
     "type": "Movie",
@@ -154609,7 +154581,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6eH6cyXGKiTrt7GsF5o1Bgjj1Sc.jpg"
   },
   {
-    "id": 5606,
+    "id": 5605,
     "title": "Snow White",
     "year": 2001,
     "type": "Movie",
@@ -154637,7 +154609,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/p1iGi77Bf5Sj9eERNA62ZQ4l48Y.jpg"
   },
   {
-    "id": 5607,
+    "id": 5606,
     "title": "Something the Lord Made",
     "year": 2004,
     "type": "Movie",
@@ -154665,7 +154637,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oT6z05HLXAfgD2CI3cPMuqG8OAW.jpg"
   },
   {
-    "id": 5608,
+    "id": 5607,
     "title": "Sometimes a Great Notion",
     "year": 1971,
     "type": "Movie",
@@ -154693,7 +154665,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/o2e4wpi2HvofShB54wVLF8EuKDW.jpg"
   },
   {
-    "id": 5609,
+    "id": 5608,
     "title": "Somewhere I'll Find You",
     "year": 1942,
     "type": "Movie",
@@ -154721,7 +154693,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jqoM8WlI5inX2XKtX8yHcPOj4J8.jpg"
   },
   {
-    "id": 5610,
+    "id": 5609,
     "title": "Sostiene Pereira",
     "year": 1995,
     "type": "Movie",
@@ -154749,7 +154721,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vosxmjlUPE2YgmsQSJGma1dnvlA.jpg"
   },
   {
-    "id": 5611,
+    "id": 5610,
     "title": "Sound of the Mountain",
     "year": 1954,
     "type": "Movie",
@@ -154777,7 +154749,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/uxjflMr0CCwmtwxvPRfwgObIYoR.jpg"
   },
   {
-    "id": 5612,
+    "id": 5611,
     "title": "Straight Talk",
     "year": 1992,
     "type": "Movie",
@@ -154805,7 +154777,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8DhJPQwYTErosyJkMGK7OpXsn4e.jpg"
   },
   {
-    "id": 5613,
+    "id": 5612,
     "title": "Stroker Ace",
     "year": 1983,
     "type": "Movie",
@@ -154833,7 +154805,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/f78w3VL3O22CHHmYSH1Z467aRI5.jpg"
   },
   {
-    "id": 5614,
+    "id": 5613,
     "title": "Τα Παιδιά του Ήλιου",
     "year": 2021,
     "type": "Movie",
@@ -154861,7 +154833,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tlNRU13h3xr7AV0uQ5Gamoh8ssx.jpg"
   },
   {
-    "id": 5615,
+    "id": 5614,
     "title": "Ταμπού",
     "year": 1999,
     "type": "Movie",
@@ -154889,7 +154861,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/48z4fEXAVwYXUnp8SVuQ94ohsRl.jpg"
   },
   {
-    "id": 5616,
+    "id": 5615,
     "title": "Takedown",
     "year": 2000,
     "type": "Movie",
@@ -154917,7 +154889,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lfyq9S7ih7liOJgR2unaCJnQ54l.jpg"
   },
   {
-    "id": 5617,
+    "id": 5616,
     "title": "Testament",
     "year": 1983,
     "type": "Movie",
@@ -154945,7 +154917,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/teBOQUIRnsSNVX7cZzb07Kvyw8F.jpg"
   },
   {
-    "id": 5618,
+    "id": 5617,
     "title": "Tex",
     "year": 1982,
     "type": "Movie",
@@ -154973,7 +154945,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/to2OiVxKjfihu7lcbSNAXtTnXsV.jpg"
   },
   {
-    "id": 5619,
+    "id": 5618,
     "title": "The 27th Day",
     "year": 1957,
     "type": "Movie",
@@ -155001,7 +154973,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/pq1y71lqFoxDJ5VAwU236ltSpqY.jpg"
   },
   {
-    "id": 5620,
+    "id": 5619,
     "title": "The Aviator",
     "year": 1985,
     "type": "Movie",
@@ -155029,7 +155001,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3RnsHenzhwPAfRXOVUknRPTB9Ki.jpg"
   },
   {
-    "id": 5621,
+    "id": 5620,
     "title": "The Baby of Mâcon",
     "year": 1993,
     "type": "Movie",
@@ -155057,7 +155029,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/iHfVnZrb6w39x1KIcgTGNY7g0l1.jpg"
   },
   {
-    "id": 5622,
+    "id": 5621,
     "title": "The Chosen One",
     "year": 2010,
     "type": "Movie",
@@ -155085,7 +155057,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/88oGZqDkrIwVLc0wDwwqcRPJa5i.jpg"
   },
   {
-    "id": 5623,
+    "id": 5622,
     "title": "The Clovehitch Killer",
     "year": 2018,
     "type": "Movie",
@@ -155113,7 +155085,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vSPUZQr6bsvFOJPsd6NPxGkDd2v.jpg"
   },
   {
-    "id": 5624,
+    "id": 5623,
     "title": "The Hand of God",
     "year": 2021,
     "type": "Movie",
@@ -155141,7 +155113,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dTvGUMFc5WCziTzXZKZ2EfW2bEM.jpg"
   },
   {
-    "id": 5625,
+    "id": 5624,
     "title": "The Independent",
     "year": 2022,
     "type": "Movie",
@@ -155169,7 +155141,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/u6WxsS44PVxbJPJw2QXvsU40yzp.jpg"
   },
   {
-    "id": 5626,
+    "id": 5625,
     "title": "The Inspectors",
     "year": 1998,
     "type": "Movie",
@@ -155197,7 +155169,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/rOXcmXwqnhumrLKzTFjUmcFPkHk.jpg"
   },
   {
-    "id": 5627,
+    "id": 5626,
     "title": "The Inspectors 2: A Shred of Evidence",
     "year": 2000,
     "type": "Movie",
@@ -155225,7 +155197,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/2PAndSBfLpm43Yhrn3dMQ1KH5Qp.jpg"
   },
   {
-    "id": 5628,
+    "id": 5627,
     "title": "Ο Εραστής",
     "year": 1992,
     "type": "Movie",
@@ -155253,7 +155225,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mygq3cQkS4v1MoLxo22KABiK90l.jpg"
   },
   {
-    "id": 5629,
+    "id": 5628,
     "title": "The Mambo Kings",
     "year": 1992,
     "type": "Movie",
@@ -155281,7 +155253,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fpnGP9d0LEpoVWO0rcgFjmcKLQz.jpg"
   },
   {
-    "id": 5630,
+    "id": 5629,
     "title": "The Man in the Sky",
     "year": 1957,
     "type": "Movie",
@@ -155309,7 +155281,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nDwrJwSht9kwI8oPjMDKSajw20Z.jpg"
   },
   {
-    "id": 5631,
+    "id": 5630,
     "title": "The Men Who Tread on the Tiger's Tail",
     "year": 1952,
     "type": "Movie",
@@ -155337,7 +155309,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/A10txDd3GMo6GqpzBfB41tEFUQI.jpg"
   },
   {
-    "id": 5632,
+    "id": 5631,
     "title": "The Miracle Woman",
     "year": 1931,
     "type": "Movie",
@@ -155365,7 +155337,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cjYyYzKtaSExuSxPLqHko2isXVP.jpg"
   },
   {
-    "id": 5633,
+    "id": 5632,
     "title": "The Mongoose",
     "year": 2026,
     "type": "Movie",
@@ -155393,7 +155365,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/iRIhPqqoUHiFBxn8oYf3gCQnaKk.jpg"
   },
   {
-    "id": 5634,
+    "id": 5633,
     "title": "The Nun's Story",
     "year": 1959,
     "type": "Movie",
@@ -155421,7 +155393,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nHcXQKWnnk7VEAg9WbGjL3OpZXG.jpg"
   },
   {
-    "id": 5635,
+    "id": 5634,
     "title": "Η Πριγκίπισσα",
     "year": 2022,
     "type": "Movie",
@@ -155449,7 +155421,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5PnypKiSj2efSPqThNjTXz8jwOg.jpg"
   },
   {
-    "id": 5636,
+    "id": 5635,
     "title": "The Red Baron",
     "year": 2008,
     "type": "Movie",
@@ -155477,7 +155449,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/A20D83vGtFGF47rYF4TjHEw06Dm.jpg"
   },
   {
-    "id": 5637,
+    "id": 5636,
     "title": "The Seventh Veil",
     "year": 1945,
     "type": "Movie",
@@ -155505,7 +155477,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6wd5Fql4vy5uyhMYTJXRuypuwXS.jpg"
   },
   {
-    "id": 5638,
+    "id": 5637,
     "title": "The Song of Songs",
     "year": 1933,
     "type": "Movie",
@@ -155533,7 +155505,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8rGktfnHfUGPuIeI0YeYEjSSXOi.jpg"
   },
   {
-    "id": 5639,
+    "id": 5638,
     "title": "The Target",
     "year": 2014,
     "type": "Movie",
@@ -155561,7 +155533,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oquMboQfqtfFMNW9SSHpm0EVGHU.jpg"
   },
   {
-    "id": 5640,
+    "id": 5639,
     "title": "The Truth About Cats & Dogs",
     "year": 1996,
     "type": "Movie",
@@ -155589,7 +155561,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/2ZWD2t48CbjxcxzaZ8tqqDiY85f.jpg"
   },
   {
-    "id": 5641,
+    "id": 5640,
     "title": "The War",
     "year": 1994,
     "type": "Movie",
@@ -155617,7 +155589,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/flsBbMFOiD7kXFs5Jmm7qR47cd4.jpg"
   },
   {
-    "id": 5642,
+    "id": 5641,
     "title": "Till Death",
     "year": 2021,
     "type": "Movie",
@@ -155645,7 +155617,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/rInMNJipAil3iIcBltPiGRkNAG7.jpg"
   },
   {
-    "id": 5643,
+    "id": 5642,
     "title": "Tout feu, tout flamme",
     "year": 1982,
     "type": "Movie",
@@ -155673,7 +155645,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sz3sdDIb0VlhdcBfknfDoHQQj1J.jpg"
   },
   {
-    "id": 5644,
+    "id": 5643,
     "title": "Triple Cross",
     "year": 1966,
     "type": "Movie",
@@ -155701,7 +155673,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dM6OzbDhcBspYCVF6do11h0uC1R.jpg"
   },
   {
-    "id": 5645,
+    "id": 5644,
     "title": "Μέχρι το τέλος του κόσμου",
     "year": 1991,
     "type": "Movie",
@@ -155729,7 +155701,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wF08MKJWgBIJqmTQXSWwXbQe0OU.jpg"
   },
   {
-    "id": 5646,
+    "id": 5645,
     "title": "Wait Until Spring, Bandini",
     "year": 1989,
     "type": "Movie",
@@ -155757,7 +155729,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vFDvBRn05m69miQHMDRIaMwWR02.jpg"
   },
   {
-    "id": 5647,
+    "id": 5646,
     "title": "Ο Χορός Της Ζωής Μου",
     "year": 2018,
     "type": "Movie",
@@ -155785,7 +155757,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cBmHr3lCEbGxxNX7gQl9HiC1enL.jpg"
   },
   {
-    "id": 5648,
+    "id": 5647,
     "title": "Αγάπη ξανά",
     "year": 2023,
     "type": "Movie",
@@ -155813,7 +155785,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jv9WTuEk7kW8JxgpjQ872CyiifP.jpg"
   },
   {
-    "id": 5649,
+    "id": 5648,
     "title": "Αθώος Μέχρι Αποδείξεως του Εναντίου",
     "year": 1990,
     "type": "Movie",
@@ -155841,7 +155813,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dxoYbFNaIBhtOUb1Q3tEOuSdwMc.jpg"
   },
   {
-    "id": 5650,
+    "id": 5649,
     "title": "Έγκλημα στο κολέγιο",
     "year": 2006,
     "type": "Movie",
@@ -155869,7 +155841,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sDr2KjWpEbJ8M1F88rEmhoczLkX.jpg"
   },
   {
-    "id": 5651,
+    "id": 5650,
     "title": "Ένα Καπρίτσιο της Μοίρας",
     "year": 1994,
     "type": "Movie",
@@ -155897,7 +155869,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wE6Vw8eInRuscQE1MPCU2qnfmeE.jpg"
   },
   {
-    "id": 5652,
+    "id": 5651,
     "title": "Ένα Σκληρό Φιλί για Καληνύχτα",
     "year": 1996,
     "type": "Movie",
@@ -155925,7 +155897,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/s4s38yygyyeVacxQimu0jbuPjYk.jpg"
   },
   {
-    "id": 5653,
+    "id": 5652,
     "title": "Έξαψη Βίας",
     "year": 1987,
     "type": "Movie",
@@ -155953,7 +155925,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dkT3zHMMEULn1o79xktvVbjWM7.jpg"
   },
   {
-    "id": 5654,
+    "id": 5653,
     "title": "Επιχείρηση Μπίρα",
     "year": 2022,
     "type": "Movie",
@@ -155981,7 +155953,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/7bjaAcbrJDVvdF2Uew6rGp9Tp05.jpg"
   },
   {
-    "id": 5655,
+    "id": 5654,
     "title": "Ζευγάρια στα βαθιά",
     "year": 2009,
     "type": "Movie",
@@ -156009,7 +155981,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/uKrfP5T5EwlR5RPGDEbFzDSaljJ.jpg"
   },
   {
-    "id": 5656,
+    "id": 5655,
     "title": "Η Αλήθεια της Τζέιν",
     "year": 2000,
     "type": "Movie",
@@ -156037,7 +156009,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zYb4eTmDQyW5dmXZz1nvmU0nyF.jpg"
   },
   {
-    "id": 5657,
+    "id": 5656,
     "title": "Η Δική μας Νύχτα",
     "year": 1986,
     "type": "Movie",
@@ -156065,7 +156037,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sRY16xQIV5lHL1yTotyqPyyjsju.jpg"
   },
   {
-    "id": 5658,
+    "id": 5657,
     "title": "Η εμμονή",
     "year": 2004,
     "type": "Movie",
@@ -156093,7 +156065,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tq5xnlYFDlfRZvSAOr3T7H8Yeko.jpg"
   },
   {
-    "id": 5659,
+    "id": 5658,
     "title": "Η Εξαφάνιση",
     "year": 1971,
     "type": "Movie",
@@ -156121,7 +156093,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bxh7ybql4p24u9WsX1GI9v9PDLg.jpg"
   },
   {
-    "id": 5660,
+    "id": 5659,
     "title": "Η Επόμενη Μέρα",
     "year": 1983,
     "type": "Movie",
@@ -156149,7 +156121,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/AfBGTLp9JtsWNUJC6rP1U1XCPCE.jpg"
   },
   {
-    "id": 5661,
+    "id": 5660,
     "title": "Η κατάρα του πράσινου σκορπιού",
     "year": 2001,
     "type": "Movie",
@@ -156177,7 +156149,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vq4vYFV0TWCCovAFLcdZLCo4Qud.jpg"
   },
   {
-    "id": 5662,
+    "id": 5661,
     "title": "Η Κίτρινη Αστραπή",
     "year": 1979,
     "type": "Movie",
@@ -156205,7 +156177,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jN1l0dIjZfH4r3NjUPl8KeZ8sd3.jpg"
   },
   {
-    "id": 5663,
+    "id": 5662,
     "title": "Η Κουκλίτσα της Νέας Ορλεάνης",
     "year": 1978,
     "type": "Movie",
@@ -156233,7 +156205,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nehq8TDd7WnwBnTLnvv8BQNekzW.jpg"
   },
   {
-    "id": 5664,
+    "id": 5663,
     "title": "Η Μάγισσα",
     "year": 2005,
     "type": "Movie",
@@ -156261,7 +156233,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vBVRgryngFoqHazyLqFca6xNTeB.jpg"
   },
   {
-    "id": 5665,
+    "id": 5664,
     "title": "Η Μεγάλη Ληστεία του Καζίνο",
     "year": 1963,
     "type": "Movie",
@@ -156289,7 +156261,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sPn3xLcCZCHkwql6ubC4fy3HJEJ.jpg"
   },
   {
-    "id": 5666,
+    "id": 5665,
     "title": "Η Πάπια με το Χρυσό Αυγό",
     "year": 1971,
     "type": "Movie",
@@ -156317,7 +156289,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/utbO9R3vPqIPEmRiQLnJt0HBgpw.jpg"
   },
   {
-    "id": 5667,
+    "id": 5666,
     "title": "Η Πρόσκληση",
     "year": 2026,
     "type": "Movie",
@@ -156345,7 +156317,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg"
   },
   {
-    "id": 5668,
+    "id": 5667,
     "title": "Η Υπηρέτρια",
     "year": 2016,
     "type": "Movie",
@@ -156373,7 +156345,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jnFmHDHmPZrQ7vyHmxXHcoxp25j.jpg"
   },
   {
-    "id": 5669,
+    "id": 5668,
     "title": "Θανάσιμες ψευδαισθήσεις",
     "year": 1991,
     "type": "Movie",
@@ -156401,7 +156373,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cWRwP7nBMI0c5JXNLxGpGdAX8O5.jpg"
   },
   {
-    "id": 5670,
+    "id": 5669,
     "title": "Κοινωνικά Σκάνδαλα",
     "year": 1940,
     "type": "Movie",
@@ -156429,7 +156401,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/iItypZVpdnxTFgA0iv345AzMUqk.jpg"
   },
   {
-    "id": 5671,
+    "id": 5670,
     "title": "Καταιγίδα",
     "year": 1965,
     "type": "Movie",
@@ -156456,7 +156428,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5672,
+    "id": 5671,
     "title": "Ακαταμάχητη Αφροδίτη",
     "year": 1995,
     "type": "Movie",
@@ -156484,7 +156456,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hSY4PYJSFW5JWeQqOs2LAzG0W8a.jpg"
   },
   {
-    "id": 5673,
+    "id": 5672,
     "title": "Αμερικάνικη Νύχτα",
     "year": 1973,
     "type": "Movie",
@@ -156512,7 +156484,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6MbFN88F27WvGC9WhAXq5KUIgTj.jpg"
   },
   {
-    "id": 5674,
+    "id": 5673,
     "title": "Απόδραση Από το Άμπσολομ",
     "year": 1994,
     "type": "Movie",
@@ -156540,7 +156512,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jVgQzfKgJ7kCvviscQXpSPD208X.jpg"
   },
   {
-    "id": 5675,
+    "id": 5674,
     "title": "Αστέρια του Κουνγκ Φου 2",
     "year": 1985,
     "type": "Movie",
@@ -156568,7 +156540,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/c09plj5Bzro6rl3FttRxcmr2oEB.jpg"
   },
   {
-    "id": 5676,
+    "id": 5675,
     "title": "Δεν Θα τα Πάρεις Μαζί σου",
     "year": 1938,
     "type": "Movie",
@@ -156596,7 +156568,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/As4GJO5V3SxbSDW8ZEWPnYtSZIg.jpg"
   },
   {
-    "id": 5677,
+    "id": 5676,
     "title": "Διαβολική Χήρα",
     "year": 1987,
     "type": "Movie",
@@ -156624,7 +156596,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xvt55bd9icHideORq3X2pVyohKn.jpg"
   },
   {
-    "id": 5678,
+    "id": 5677,
     "title": "Εβίτα",
     "year": 1996,
     "type": "Movie",
@@ -156652,7 +156624,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/aZtinn0RhlDMYQU0jlotEzJ3tJc.jpg"
   },
   {
-    "id": 5679,
+    "id": 5678,
     "title": "Κόντρα στον Πάγο",
     "year": 2022,
     "type": "Movie",
@@ -156680,7 +156652,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bnMKMhGJuvELSjRp8KpkuDsBDw2.jpg"
   },
   {
-    "id": 5680,
+    "id": 5679,
     "title": "Μακάβρια Εισβολή",
     "year": 1978,
     "type": "Movie",
@@ -156708,7 +156680,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lyHnFsWafILUlizalpCSikJT7Ui.jpg"
   },
   {
-    "id": 5681,
+    "id": 5680,
     "title": "Ματίλντα: Το Μιούζικαλ",
     "year": 2022,
     "type": "Movie",
@@ -156736,7 +156708,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jG52tsazn04F1fe8hPZfVv7ICKt.jpg"
   },
   {
-    "id": 5682,
+    "id": 5681,
     "title": "Μετά Θάνατον",
     "year": 2009,
     "type": "Movie",
@@ -156764,7 +156736,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/2Ircr5htx54lRNaCgahf7KyIgNU.jpg"
   },
   {
-    "id": 5683,
+    "id": 5682,
     "title": "Μετά τα Μεσάνυχτα",
     "year": 1973,
     "type": "Movie",
@@ -156792,7 +156764,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8qi3gplNf48uLZnne09iiL4OvFG.jpg"
   },
   {
-    "id": 5684,
+    "id": 5683,
     "title": "Μετά την Καταστροφή",
     "year": 2019,
     "type": "Movie",
@@ -156820,7 +156792,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nj15gARebe1AFDb6rRqqllNfNlr.jpg"
   },
   {
-    "id": 5685,
+    "id": 5684,
     "title": "Μετά τον Γιανγκ",
     "year": 2022,
     "type": "Movie",
@@ -156848,7 +156820,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/y8ZholsWIn4jR3JoDWOSSFY87vf.jpg"
   },
   {
-    "id": 5686,
+    "id": 5685,
     "title": "Μια Απίθανη Σχέση",
     "year": 2019,
     "type": "Movie",
@@ -156876,7 +156848,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jYnQgKYACzQ06gRf15hRbyRkQsp.jpg"
   },
   {
-    "id": 5687,
+    "id": 5686,
     "title": "Μια Σύγχρονη Σταχτοπούτα",
     "year": 2004,
     "type": "Movie",
@@ -156904,7 +156876,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cxj7Fi2r1fjE8iM2jynhx4YF1Jb.jpg"
   },
   {
-    "id": 5688,
+    "id": 5687,
     "title": "Μουμιο-μπελάδες",
     "year": 2021,
     "type": "Movie",
@@ -156932,7 +156904,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ycqMcQ1t1RPxR4aN46SM2Z1P7qd.jpg"
   },
   {
-    "id": 5689,
+    "id": 5688,
     "title": "Μουμιο-μπελάδες 2",
     "year": 2022,
     "type": "Movie",
@@ -156960,7 +156932,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1PngAR4KRkKY1dNIelMMUd2M8ti.jpg"
   },
   {
-    "id": 5690,
+    "id": 5689,
     "title": "Νεκρός την Αυγή",
     "year": 1987,
     "type": "Movie",
@@ -156988,7 +156960,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dOvEJK2u0slAGTfhdZOjnNgCQet.jpg"
   },
   {
-    "id": 5691,
+    "id": 5690,
     "title": "Νυχτερινές Ιστορίες",
     "year": 2021,
     "type": "Movie",
@@ -157016,7 +156988,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/piz0BFUJ4Bro4BFzxxkNpsGCmOd.jpg"
   },
   {
-    "id": 5692,
+    "id": 5691,
     "title": "Ξέφρενες Νύχτες",
     "year": 1997,
     "type": "Movie",
@@ -157044,7 +157016,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ArpTzQZHWh4UVsgUvV6S7WjTq1n.jpg"
   },
   {
-    "id": 5693,
+    "id": 5692,
     "title": "Ο Άνθρωπος της Μαντζουρίας",
     "year": 1962,
     "type": "Movie",
@@ -157072,7 +157044,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bbec0wDUaV8nQnQHC6Fb0fSYwNM.jpg"
   },
   {
-    "id": 5694,
+    "id": 5693,
     "title": "Ο Άνθρωπος του Θεού",
     "year": 2021,
     "type": "Movie",
@@ -157100,7 +157072,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ecGdUZveExNhLwvVdo4E0qPjjFj.jpg"
   },
   {
-    "id": 5695,
+    "id": 5694,
     "title": "Ο Ατσίδας",
     "year": 1962,
     "country": "Greece",
@@ -157128,7 +157100,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5696,
+    "id": 5695,
     "title": "Ο Γαλάζιος Άγγελος",
     "year": 1930,
     "type": "Movie",
@@ -157158,7 +157130,7 @@
     "approvedBy": "Δημ"
   },
   {
-    "id": 5697,
+    "id": 5696,
     "title": "Ο Ήρωας και ο Δολοφόνος",
     "year": 1988,
     "type": "Movie",
@@ -157186,7 +157158,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/9AMtW0LZfKY8smK6yJKM6HvlTlA.jpg"
   },
   {
-    "id": 5698,
+    "id": 5697,
     "title": "Ο Ινδιάνος Δρομέας",
     "year": 1991,
     "type": "Movie",
@@ -157214,7 +157186,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wRq5LjJYRbtDb2k7bEtDvFezCeI.jpg"
   },
   {
-    "id": 5699,
+    "id": 5698,
     "title": "Ο Κυνηγός της Νύχτας",
     "year": 2019,
     "type": "Movie",
@@ -157242,7 +157214,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6rJAeP8xlq0bHUdCNg5epBvrFVa.jpg"
   },
   {
-    "id": 5700,
+    "id": 5699,
     "title": "Ο Νεαρός Ουάσινγκτον",
     "year": 2026,
     "type": "Movie",
@@ -157270,7 +157242,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mj3RFamNUleZB94zMWgGnJkQCAH.jpg"
   },
   {
-    "id": 5701,
+    "id": 5700,
     "title": "Ο Χορός των Καταραμένων",
     "year": 1958,
     "type": "Movie",
@@ -157298,7 +157270,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5E4359lwKUHAi48eybPrFZtW28T.jpg"
   },
   {
-    "id": 5702,
+    "id": 5701,
     "title": "Ο Χωροφύλακας και οι Εξωγήινοι",
     "year": 1979,
     "type": "Movie",
@@ -157326,7 +157298,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zIb0iS1wem45wfmhpdDjQN8vD91.jpg"
   },
   {
-    "id": 5703,
+    "id": 5702,
     "title": "Οι 12 Ορφανοί",
     "year": 2021,
     "type": "Movie",
@@ -157354,7 +157326,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/eg6cyUItUFSBi8ohc9sjehqpJi2.jpg"
   },
   {
-    "id": 5704,
+    "id": 5703,
     "title": "Οι Κολυμβήτριες",
     "year": 2022,
     "type": "Movie",
@@ -157382,7 +157354,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/pQQYGl6JzyUzzd6TxjkVah3H8wq.jpg"
   },
   {
-    "id": 5705,
+    "id": 5704,
     "title": "Οι Μικροί Πρωταθλητές",
     "year": 1992,
     "type": "Movie",
@@ -157410,7 +157382,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5Im6DRMxV9tnrPL5B9OCVP32AkO.jpg"
   },
   {
-    "id": 5706,
+    "id": 5705,
     "title": "Οι Μικροί Πρωταθλητές 2",
     "year": 1994,
     "type": "Movie",
@@ -157438,7 +157410,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qdJL2ckIXn4Hrwre80ZA0hJVLt9.jpg"
   },
   {
-    "id": 5707,
+    "id": 5706,
     "title": "Οι Μικροί Πρωταθλητές 3",
     "year": 1996,
     "type": "Movie",
@@ -157466,7 +157438,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/7vSYjecvEFW0wSUxyBAD5ou5BGj.jpg"
   },
   {
-    "id": 5708,
+    "id": 5707,
     "title": "Οι Μπουρλοτιέρηδες",
     "year": 1986,
     "type": "Movie",
@@ -157494,7 +157466,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/s2479rHYhMekJWDHJxXQXgdFkl6.jpg"
   },
   {
-    "id": 5709,
+    "id": 5708,
     "title": "Οι συνωμότες",
     "year": 1965,
     "type": "Movie",
@@ -157522,7 +157494,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8SI5CN6dhCgaxSGnrqZuJFCnWVA.jpg"
   },
   {
-    "id": 5710,
+    "id": 5709,
     "title": "Παγιδευμένος στην καταιγίδα",
     "year": 2019,
     "type": "Movie",
@@ -157550,7 +157522,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/vGtP84BJCb7Hl9UwocWIeyIPDJP.jpg"
   },
   {
-    "id": 5711,
+    "id": 5710,
     "title": "Παρίσι, Τέξας",
     "year": 1984,
     "type": "Movie",
@@ -157578,7 +157550,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fWrq3u16gaBJ6nYNWcR3XaOhQPq.jpg"
   },
   {
-    "id": 5712,
+    "id": 5711,
     "title": "Περασμένες Ζωές",
     "year": 2023,
     "type": "Movie",
@@ -157606,7 +157578,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/7HR38hMBl23lf38MAN63y4pKsHz.jpg"
   },
   {
-    "id": 5713,
+    "id": 5712,
     "title": "Πορφυρά Ποτάμια",
     "year": 2000,
     "type": "Movie",
@@ -157634,7 +157606,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1Kzrk49o1oX15yqjWVuGPAEnjgd.jpg"
   },
   {
-    "id": 5714,
+    "id": 5713,
     "title": "Πορφυρά Ποτάμια 2: Οι Αγγελοι της Αποκάλυψης",
     "year": 2004,
     "type": "Movie",
@@ -157662,7 +157634,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lgml5hKTsTGNqDKKm6UCtY7EqGM.jpg"
   },
   {
-    "id": 5715,
+    "id": 5714,
     "title": "Σκοτώνουν τ'άλογα όταν γεράσουν",
     "year": 1969,
     "type": "Movie",
@@ -157690,7 +157662,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/aNGoAAVZWxyOLcGRBJb46nXDdDt.jpg"
   },
   {
-    "id": 5716,
+    "id": 5715,
     "title": "Στάλινγκραντ",
     "year": 1993,
     "type": "Movie",
@@ -157718,7 +157690,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mo2O5ESdB7PWnY3OBS9jjvjeskB.jpg"
   },
   {
-    "id": 5717,
+    "id": 5716,
     "title": "Σταλόνε: Η Απόδραση",
     "year": 1989,
     "type": "Movie",
@@ -157746,7 +157718,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ktjvcmg2L2PvKjb6z96rkQg3wTv.jpg"
   },
   {
-    "id": 5718,
+    "id": 5717,
     "title": "Στη Δίνη του Πολέμου",
     "year": 2008,
     "type": "Movie",
@@ -157774,7 +157746,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lP1lJJFCchOWwwqauM1C2ZC63vY.jpg"
   },
   {
-    "id": 5719,
+    "id": 5718,
     "title": "Στους άμμους της Ιβοζίμα",
     "year": 1950,
     "type": "Movie",
@@ -157802,7 +157774,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ovfJX70VfUTXM2o28lvZQchtynG.jpg"
   },
   {
-    "id": 5720,
+    "id": 5719,
     "title": "Σύζυγος κατά Λάθος",
     "year": 2008,
     "type": "Movie",
@@ -157830,7 +157802,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wBxsxb27gCgcMZuNwLl9EoxSt03.jpg"
   },
   {
-    "id": 5721,
+    "id": 5720,
     "title": "Συλλαβίζοντας το όνειρο",
     "year": 2006,
     "type": "Movie",
@@ -157858,7 +157830,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5cQG6wbizKfADPCNp4Tm801VMxH.jpg"
   },
   {
-    "id": 5722,
+    "id": 5721,
     "title": "Τα Βουνά του Φεγγαριού",
     "year": 1990,
     "type": "Movie",
@@ -157886,7 +157858,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xCCqXJQx9Yr1qc2IABO1fwJT2lR.jpg"
   },
   {
-    "id": 5723,
+    "id": 5722,
     "title": "Ταξίδι στην Ελλάδα",
     "year": 2020,
     "type": "Movie",
@@ -157914,7 +157886,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4melAXMgacNtfRhmH3K5XRSpq1u.jpg"
   },
   {
-    "id": 5724,
+    "id": 5723,
     "title": "Τη Νύχτα που Γεννήθηκε ο Τρόμος: Το Εξοχικό Σπίτι του Μυστηρίου",
     "year": 1979,
     "type": "Movie",
@@ -157942,7 +157914,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/gN5OCSeJTJcsYWlQBjJVKwV3zBS.jpg"
   },
   {
-    "id": 5725,
+    "id": 5724,
     "title": "Το ημερολόγιο ενός κατάδικου",
     "year": 1952,
     "type": "Movie",
@@ -157970,7 +157942,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/drPnhMQbM8P7vptzE9yvxbefaMR.jpg"
   },
   {
-    "id": 5726,
+    "id": 5725,
     "title": "Το Καρφί",
     "year": 2006,
     "type": "Movie",
@@ -157998,7 +157970,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/2gnRFFAoL39MKQgp3SXdjYPOSdg.jpg"
   },
   {
-    "id": 5727,
+    "id": 5726,
     "title": "Το Καταραμένο Άσμα",
     "year": 1982,
     "type": "Movie",
@@ -158026,7 +157998,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/onq6lsJLX8ay5iwxEbKX3qJKeO9.jpg"
   },
   {
-    "id": 5728,
+    "id": 5727,
     "title": "Το Μενού",
     "year": 2022,
     "type": "Movie",
@@ -158054,7 +158026,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4vSBj7BYsyuKCx96EJzGyp20WfY.jpg"
   },
   {
-    "id": 5729,
+    "id": 5728,
     "title": "Το Μονοπάτι των Χαμένων Ψυχών",
     "year": 2021,
     "type": "Movie",
@@ -158082,7 +158054,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/g0YNGpmlXsgHfhGnJz3c5uyzZ1B.jpg"
   },
   {
-    "id": 5730,
+    "id": 5729,
     "title": "Το Μούτρο",
     "year": 1972,
     "type": "Movie",
@@ -158110,7 +158082,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/thMdGESFFPyMTt14AACD0qk9v0m.jpg"
   },
   {
-    "id": 5731,
+    "id": 5730,
     "title": "Το μυστικό των Ίνκας",
     "year": 1954,
     "type": "Movie",
@@ -158138,7 +158110,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oXrCYrSk6KmJRVjkjXnaYpBqcuf.jpg"
   },
   {
-    "id": 5732,
+    "id": 5731,
     "title": "Το ποτάμι της οργής",
     "year": 1984,
     "type": "Movie",
@@ -158166,7 +158138,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tEodwsC1kRFFbI4CJCZJopdX0D.jpg"
   },
   {
-    "id": 5733,
+    "id": 5732,
     "title": "Το Συνδικάτο",
     "year": 2022,
     "type": "Movie",
@@ -158194,7 +158166,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/Aqldsq65Nj1KAkQD2MzkZsAk5N5.jpg"
   },
   {
-    "id": 5734,
+    "id": 5733,
     "title": "Το Τελευταίο Σπίτι",
     "year": 2026,
     "type": "Movie",
@@ -158222,7 +158194,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg"
   },
   {
-    "id": 5735,
+    "id": 5734,
     "title": "Τρεις Χιλιάδες Χρόνια Προσμονής",
     "year": 2022,
     "type": "Movie",
@@ -158250,7 +158222,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/90IcDDC47Rck4D2fyZbpZ1rbFZW.jpg"
   },
   {
-    "id": 5736,
+    "id": 5735,
     "title": "Φλας Γκόρντον",
     "year": 1980,
     "type": "Movie",
@@ -158278,7 +158250,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fU92iWyQbysjAQmkfkuFxNlWzz1.jpg"
   },
   {
-    "id": 5737,
+    "id": 5736,
     "title": "Φονικό Καλοκαίρι",
     "year": 1985,
     "type": "Movie",
@@ -158306,7 +158278,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dEkICRuzaFRIrcWhp76Cj8cLKe9.jpg"
   },
   {
-    "id": 5738,
+    "id": 5737,
     "title": "Χωρίς Διέξοδο",
     "year": 2022,
     "type": "Movie",
@@ -158334,7 +158306,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/epE4VnwJkqWEQIYLvWYxBj277W3.jpg"
   },
   {
-    "id": 5739,
+    "id": 5738,
     "title": "A Bell for Adano",
     "year": 1945,
     "type": "Movie",
@@ -158362,7 +158334,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lb9iOvtP3YfJDfoarPhwqZOVvnB.jpg"
   },
   {
-    "id": 5740,
+    "id": 5739,
     "title": "A House in the Hills",
     "year": 1993,
     "type": "Movie",
@@ -158390,7 +158362,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/83hByEoe4uDhQpAU3jOcrcROTbV.jpg"
   },
   {
-    "id": 5741,
+    "id": 5740,
     "title": "A Night at the Roxbury",
     "year": 1998,
     "type": "Movie",
@@ -158418,7 +158390,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ygc5qt7mxtsPljY2W9LAbZWFDGb.jpg"
   },
   {
-    "id": 5742,
+    "id": 5741,
     "title": "Alien Nation",
     "year": 1988,
     "type": "Movie",
@@ -158446,7 +158418,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bsPZIQNhyqRZ5TbQbTGjbaUCdxt.jpg"
   },
   {
-    "id": 5743,
+    "id": 5742,
     "title": "Annie Get Your Gun",
     "year": 1950,
     "type": "Movie",
@@ -158474,7 +158446,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tih6Bfzh08zaZ8MCZdfv2G2Fm6f.jpg"
   },
   {
-    "id": 5744,
+    "id": 5743,
     "title": "Away and Back",
     "year": 2015,
     "type": "Movie",
@@ -158502,7 +158474,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lPOZDDAcwPOurTGquDVqVXreDZL.jpg"
   },
   {
-    "id": 5745,
+    "id": 5744,
     "title": "Firstborn",
     "year": 1984,
     "type": "Movie",
@@ -158530,7 +158502,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5WOfB6oiiiJCSQwBtXKCmwKK9PV.jpg"
   },
   {
-    "id": 5746,
+    "id": 5745,
     "title": "Ηρακλής: Πέρα από το Μύθο",
     "year": 1997,
     "type": "Movie",
@@ -158558,7 +158530,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oG9dcGSSu13fjFp1Uly15ZXjRKV.jpg"
   },
   {
-    "id": 5747,
+    "id": 5746,
     "title": "Kangaroo",
     "year": 2025,
     "type": "Movie",
@@ -158586,7 +158558,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/eRCQlvPGmrm6wciksedf1RDNhwM.jpg"
   },
   {
-    "id": 5748,
+    "id": 5747,
     "title": "La Curée",
     "year": 1966,
     "type": "Movie",
@@ -158614,7 +158586,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ihy700oymuKXqvyd0Io7RlICqcC.jpg"
   },
   {
-    "id": 5749,
+    "id": 5748,
     "title": "La Tour de glace",
     "year": 2025,
     "type": "Movie",
@@ -158642,7 +158614,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/j0Xeb9a4zDpYdkXEEZhfPjz71UN.jpg"
   },
   {
-    "id": 5750,
+    "id": 5749,
     "title": "Night Falls on Manhattan",
     "year": 1997,
     "type": "Movie",
@@ -158670,7 +158642,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mBMlGgX74cd6g6OE2mM7CqrHyxE.jpg"
   },
   {
-    "id": 5751,
+    "id": 5750,
     "title": "Paradies: Hoffnung",
     "year": 2013,
     "type": "Movie",
@@ -158698,7 +158670,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sfM5BRwlE6AFa5C2RyoTFLLnunK.jpg"
   },
   {
-    "id": 5752,
+    "id": 5751,
     "title": "Primo amore",
     "year": 1978,
     "type": "Movie",
@@ -158726,7 +158698,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tTsJMCeB9kW86uCGopWs5VtQYoG.jpg"
   },
   {
-    "id": 5753,
+    "id": 5752,
     "title": "Μαζί μέχρι Θανάτου",
     "year": 2021,
     "type": "Movie",
@@ -158754,7 +158726,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dUbtr5cXaCyFByz41ch806Omyj9.jpg"
   },
   {
-    "id": 5754,
+    "id": 5753,
     "title": "Rio Lobo",
     "year": 1970,
     "type": "Movie",
@@ -158782,7 +158754,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/yxAw8UE3MiYbc6yCN3XhVXdG9yx.jpg"
   },
   {
-    "id": 5755,
+    "id": 5754,
     "title": "Rurouni Kenshin: Η Αρχή",
     "year": 2021,
     "type": "Movie",
@@ -158810,7 +158782,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/iGmfHHa3CSqKrH3yeS9CQVLAVUl.jpg"
   },
   {
-    "id": 5756,
+    "id": 5755,
     "title": "Sara lär sig folkvett",
     "year": 1937,
     "type": "Movie",
@@ -158838,7 +158810,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sPWCuSenb7M5jZjPACHpef3l04D.jpg"
   },
   {
-    "id": 5757,
+    "id": 5756,
     "title": "Son of the South",
     "year": 2021,
     "type": "Movie",
@@ -158866,7 +158838,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/s3tlKP2rFbFpLrviwWd7PIRpsfO.jpg"
   },
   {
-    "id": 5758,
+    "id": 5757,
     "title": "Super Mario Galaxy: Η Ταινία",
     "year": 2026,
     "type": "Movie",
@@ -158894,7 +158866,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/kDOl4pwu6QSqcOD3O7FyxY2p95m.jpg"
   },
   {
-    "id": 5759,
+    "id": 5758,
     "title": "Sweet Girl",
     "year": 2021,
     "type": "Movie",
@@ -158922,7 +158894,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nprqOIEfiMMQx16lgKeLf3rmPrR.jpg"
   },
   {
-    "id": 5760,
+    "id": 5759,
     "title": "The Brink of War",
     "year": 2026,
     "type": "Movie",
@@ -158950,7 +158922,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/E812GNXYQqjJwN0cVPY3icHpaj.jpg"
   },
   {
-    "id": 5761,
+    "id": 5760,
     "title": "The Hound of the Baskervilles",
     "year": 1988,
     "country": "United Kingdom",
@@ -158978,7 +158950,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5762,
+    "id": 5761,
     "title": "The Pillow Book",
     "year": 1995,
     "type": "Movie",
@@ -159006,7 +158978,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/23x8GGvzDuUCZy3YbNLNiQUtx02.jpg"
   },
   {
-    "id": 5763,
+    "id": 5762,
     "title": "The Runner",
     "year": 2026,
     "type": "Movie",
@@ -159034,7 +159006,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jzBWExXacS33rMQ2zLBrqIVweyG.jpg"
   },
   {
-    "id": 5764,
+    "id": 5763,
     "title": "The Tenth Man",
     "year": 1988,
     "type": "Movie",
@@ -159062,7 +159034,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4di5IW8cYOsy1A95d4TEdNdRwOH.jpg"
   },
   {
-    "id": 5765,
+    "id": 5764,
     "title": "Ένας Αγρότης στο Διάστημα",
     "year": 2007,
     "type": "Movie",
@@ -159090,7 +159062,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/l4hWbdxXompHvLIR0bl3m3WromI.jpg"
   },
   {
-    "id": 5766,
+    "id": 5765,
     "title": "Άνοιξε τα Μάτια",
     "year": 1997,
     "type": "Movie",
@@ -159118,7 +159090,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/k6xQZq2jkA7xRpvyy2kLWprFwIN.jpg"
   },
   {
-    "id": 5767,
+    "id": 5766,
     "title": "Άρθουρ 3: Ο Πόλεμος των Δύο Κόσμων",
     "year": 2010,
     "type": "Movie",
@@ -159146,7 +159118,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qA8IqLOzdRFvFxXqg5bV6Fto21f.jpg"
   },
   {
-    "id": 5768,
+    "id": 5767,
     "title": "Zero Effect",
     "year": 1998,
     "type": "Movie",
@@ -159174,7 +159146,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bHOn3rW9jUwWysmrFzeW8Ukrauk.jpg"
   },
   {
-    "id": 5769,
+    "id": 5768,
     "title": "Αλις: Απιστη ή Απατημένη;",
     "year": 1990,
     "type": "Movie",
@@ -159202,7 +159174,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ofIyN1TZJFvoCePNpbJebsg54D4.jpg"
   },
   {
-    "id": 5770,
+    "id": 5769,
     "title": "Βαϊάνα",
     "year": 2026,
     "type": "Movie",
@@ -159230,7 +159202,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dmwb15BCkqjoXA9dXIsoY2Hn10F.jpg"
   },
   {
-    "id": 5771,
+    "id": 5770,
     "title": "Επαναστάτης σαμουράι",
     "year": 1967,
     "type": "Movie",
@@ -159258,7 +159230,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/eE6ysigsKowJfJHgoaSR4GOYJw6.jpg"
   },
   {
-    "id": 5772,
+    "id": 5771,
     "title": "Η Ιστορία των Παιχνιδιών",
     "year": 1995,
     "type": "Movie",
@@ -159286,7 +159258,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg"
   },
   {
-    "id": 5773,
+    "id": 5772,
     "title": "Η Ιστορία των Παιχνιδιών 2",
     "year": 1999,
     "type": "Movie",
@@ -159314,7 +159286,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg"
   },
   {
-    "id": 5774,
+    "id": 5773,
     "title": "Η Ιστορία των Παιχνιδιών 3",
     "year": 2010,
     "type": "Movie",
@@ -159342,7 +159314,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/uAfhsySkr1UzQg1zdg3dZQRz9Fd.jpg"
   },
   {
-    "id": 5775,
+    "id": 5774,
     "title": "Η Μεγάλη Απάτη",
     "year": 2006,
     "type": "Movie",
@@ -159370,7 +159342,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zLJT6nCsTPpo8vKEUwdpqXcSBAB.jpg"
   },
   {
-    "id": 5776,
+    "id": 5775,
     "title": "Η Τρύπα",
     "year": 2001,
     "type": "Movie",
@@ -159398,7 +159370,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/o3PJPcTY40mUkj96P6wwhTIN9Rf.jpg"
   },
   {
-    "id": 5777,
+    "id": 5776,
     "title": "Καθηγητής Βαρέων Βαρών",
     "year": 2012,
     "type": "Movie",
@@ -159426,7 +159398,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5WhsVxBqjy4eg6QkmVcnl11bhv4.jpg"
   },
   {
-    "id": 5778,
+    "id": 5777,
     "title": "Καλάσνικωφ",
     "year": 2020,
     "type": "Movie",
@@ -159454,7 +159426,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dUasP5TGFk1dhTgtNhk5uLRPRx6.jpg"
   },
   {
-    "id": 5779,
+    "id": 5778,
     "title": "Ο Άρθουρ και η Εκδίκηση του Μαλτάζαρ",
     "year": 2009,
     "type": "Movie",
@@ -159482,7 +159454,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fgur8M7AcLoMhB71FkAaOd0xaJt.jpg"
   },
   {
-    "id": 5780,
+    "id": 5779,
     "title": "Ο Άρθουρ και οι Μινιμόι",
     "year": 2006,
     "type": "Movie",
@@ -159510,7 +159482,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zwV8u4kq6ClZ3IDylLGF3DprKDv.jpg"
   },
   {
-    "id": 5781,
+    "id": 5780,
     "title": "Ο Μαύρος Αδελφός",
     "year": 2002,
     "type": "Movie",
@@ -159538,7 +159510,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sxoz5X2wlLrQtY7hSTe1sEnLKfc.jpg"
   },
   {
-    "id": 5782,
+    "id": 5781,
     "title": "Ο Μεγαλοκαρχαρίας",
     "year": 1957,
     "type": "Movie",
@@ -159566,7 +159538,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/8Ag6tzQAFuVspl7znyANSewzDGY.jpg"
   },
   {
-    "id": 5783,
+    "id": 5782,
     "title": "Ο Νόμος του Αίματος",
     "year": 2013,
     "type": "Movie",
@@ -159594,7 +159566,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wFWUOdQH9CI0VzQECZK8qgll3M3.jpg"
   },
   {
-    "id": 5784,
+    "id": 5783,
     "title": "Ο Ψιθυριστής",
     "year": 2026,
     "type": "Movie",
@@ -159622,7 +159594,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xSJJQeAp9GBFmiKusysTRG6jQjt.jpg"
   },
   {
-    "id": 5785,
+    "id": 5784,
     "title": "Οικογένεια",
     "year": 2021,
     "country": "Japan",
@@ -159650,7 +159622,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5786,
+    "id": 5785,
     "title": "Ποκαχόντας",
     "year": 1995,
     "type": "Movie",
@@ -159678,7 +159650,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fDZ2DCKW2D7J0ABNr9EICdD2H1s.jpg"
   },
   {
-    "id": 5787,
+    "id": 5786,
     "title": "Ποκαχόντας 2: Ταξίδι σ' ενα Νέο Κόσμο",
     "year": 1998,
     "type": "Movie",
@@ -159706,7 +159678,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fzAnRGmaKJtm8sZuZ8a1nwSNTd3.jpg"
   },
   {
-    "id": 5788,
+    "id": 5787,
     "title": "Ποπάυ, ο Ναύτης",
     "year": 1980,
     "type": "Movie",
@@ -159734,7 +159706,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/Arb8ZOPXczej8DlMNSgELDFA2dP.jpg"
   },
   {
-    "id": 5789,
+    "id": 5788,
     "title": "Το Γαλάζιο Θαύμα",
     "year": 2021,
     "type": "Movie",
@@ -159762,7 +159734,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/7piVB6weeJdWB6xL0wzJJeHNo6O.jpg"
   },
   {
-    "id": 5790,
+    "id": 5789,
     "title": "Τοτό: Διπλά ή Τίποτα",
     "year": 1956,
     "type": "Movie",
@@ -159790,7 +159762,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/btkOLRGbfhE9K1Qg9gE26qG5MmT.jpg"
   },
   {
-    "id": 5791,
+    "id": 5790,
     "title": "Ψηλά στον Ουρανό",
     "year": 2009,
     "type": "Movie",
@@ -159818,7 +159790,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg"
   },
   {
-    "id": 5792,
+    "id": 5791,
     "title": "Brassed Off",
     "year": 1996,
     "type": "Movie",
@@ -159846,7 +159818,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/c8Ooqu8owDRo2iK7LYCvdZuUaV9.jpg"
   },
   {
-    "id": 5793,
+    "id": 5792,
     "title": "Για μια Νύχτα Μόνο",
     "year": 2026,
     "type": "Movie",
@@ -159874,7 +159846,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg"
   },
   {
-    "id": 5794,
+    "id": 5793,
     "title": "Punchline",
     "year": 1988,
     "type": "Movie",
@@ -159902,7 +159874,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sjeuEHadWkWu7Yyvxhnpdey65fh.jpg"
   },
   {
-    "id": 5795,
+    "id": 5794,
     "title": "Shoot 'Em Up",
     "year": 2007,
     "type": "Movie",
@@ -159930,7 +159902,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1bYY2WUsHyCl66gQAGoF40JIryW.jpg"
   },
   {
-    "id": 5796,
+    "id": 5795,
     "title": "St. Martin's Lane",
     "year": 1938,
     "type": "Movie",
@@ -159958,7 +159930,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5eWhWfZpbMorbAZ7EUOky1yGJ7A.jpg"
   },
   {
-    "id": 5797,
+    "id": 5796,
     "title": "The Baron of Arizona",
     "year": 1950,
     "type": "Movie",
@@ -159986,7 +159958,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/t43qVBaBxlflPU5CrH3T4mABa0j.jpg"
   },
   {
-    "id": 5798,
+    "id": 5797,
     "title": "The Face of Fu Manchu",
     "year": 1965,
     "type": "Movie",
@@ -160014,7 +159986,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nZT9v48vZrIMvKdaDThMW0QbpAq.jpg"
   },
   {
-    "id": 5799,
+    "id": 5798,
     "title": "The Little Prince",
     "year": 1974,
     "type": "Movie",
@@ -160042,7 +160014,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hhxoxYmmx92dKfyibeeBMU2GbC2.jpg"
   },
   {
-    "id": 5800,
+    "id": 5799,
     "title": "The Public Eye",
     "year": 1992,
     "type": "Movie",
@@ -160070,7 +160042,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5SKW1cDYH0xHTdyAAnEvHbFXQmx.jpg"
   },
   {
-    "id": 5801,
+    "id": 5800,
     "title": "Trust",
     "year": 1990,
     "country": "United Kingdom",
@@ -160098,7 +160070,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5802,
+    "id": 5801,
     "title": "Wedding Present",
     "year": 1936,
     "type": "Movie",
@@ -160126,7 +160098,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/k9hBMWd9pPNvUbbfj89MCA96V1m.jpg"
   },
   {
-    "id": 5803,
+    "id": 5802,
     "title": "Η Αριστοκρατία του Εγκλήματος",
     "year": 1975,
     "type": "Movie",
@@ -160154,7 +160126,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/aa7l9RLRlxoZh6qds3ltb8bas5T.jpg"
   },
   {
-    "id": 5804,
+    "id": 5803,
     "title": "Η συμμορία των επτά δολοφόνων",
     "year": 1956,
     "type": "Movie",
@@ -160182,7 +160154,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/srKjwlWBDJs4gb06SSHmS85apYz.jpg"
   },
   {
-    "id": 5805,
+    "id": 5804,
     "title": "Η Χιονάτη και οι Επτά Νάνοι",
     "year": 1938,
     "type": "Movie",
@@ -160210,7 +160182,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4yWayBvwl9gHXaWrDrAslxjL7mh.jpg"
   },
   {
-    "id": 5806,
+    "id": 5805,
     "title": "Ημερολόγιο ενός Σκανδάλου",
     "year": 2006,
     "type": "Movie",
@@ -160238,7 +160210,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cn1AjfcI8B2CxekvYYZWkLf5muE.jpg"
   },
   {
-    "id": 5807,
+    "id": 5806,
     "title": "Μαδαγασκάρη",
     "year": 2005,
     "type": "Movie",
@@ -160266,7 +160238,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/tPaurpIUskVji5vwV0dhy9pq4Vs.jpg"
   },
   {
-    "id": 5808,
+    "id": 5807,
     "title": "Μαδαγασκάρη 2: Απόδραση στην Αφρική",
     "year": 2008,
     "type": "Movie",
@@ -160294,7 +160266,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg"
   },
   {
-    "id": 5809,
+    "id": 5808,
     "title": "Μαδαγασκάρη 3: Οι Φυγάδες της Ευρώπης",
     "year": 2012,
     "type": "Movie",
@@ -160322,7 +160294,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg"
   },
   {
-    "id": 5810,
+    "id": 5809,
     "title": "Με λένε ακόμη Τρινιτά",
     "year": 1971,
     "type": "Movie",
@@ -160350,7 +160322,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/t9PbbwHpArtyVHcdFitvjNahOIx.jpg"
   },
   {
-    "id": 5811,
+    "id": 5810,
     "title": "Οι Καουμπόις",
     "year": 1972,
     "type": "Movie",
@@ -160378,7 +160350,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/pzWkw7Acgn7OyAwMHTlrB6PGnNa.jpg"
   },
   {
-    "id": 5812,
+    "id": 5811,
     "title": "Το Θωρηκτό Ποτέμκιν",
     "year": 1925,
     "type": "Movie",
@@ -160406,7 +160378,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3RH61Z7BP3f215936PJBEG2qQrT.jpg"
   },
   {
-    "id": 5813,
+    "id": 5812,
     "title": "Του Κόσμου τα Νέα",
     "year": 2020,
     "type": "Movie",
@@ -160434,7 +160406,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oyBZyY5GdzZdofVVsDda49QmvFP.jpg"
   },
   {
-    "id": 5814,
+    "id": 5813,
     "title": "Top Dog",
     "year": 1995,
     "type": "Movie",
@@ -160462,7 +160434,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/kfFCe3TFBTMK91LEnDmaBbMIOhJ.jpg"
   },
   {
-    "id": 5815,
+    "id": 5814,
     "title": "Ήρωας με Ματωμένα Χέρια",
     "year": 1955,
     "type": "Movie",
@@ -160490,7 +160462,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qDZrpmU8ow8Q8LEBFYvACxsLYgp.jpg"
   },
   {
-    "id": 5816,
+    "id": 5815,
     "title": "America America",
     "year": 1963,
     "country": "United States of America",
@@ -160518,7 +160490,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5817,
+    "id": 5816,
     "title": "American Heart",
     "year": 1992,
     "type": "Movie",
@@ -160546,7 +160518,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/9dBkwDR3JfBAVdjXFcIOTBangwY.jpg"
   },
   {
-    "id": 5818,
+    "id": 5817,
     "title": "Angel and the Badman",
     "year": 1947,
     "type": "Movie",
@@ -160574,7 +160546,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/z431y0waKviqvo2Je426ci8z3NY.jpg"
   },
   {
-    "id": 5819,
+    "id": 5818,
     "title": "Another Woman",
     "year": 1988,
     "type": "Movie",
@@ -160602,7 +160574,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/2cH8vxci9QjUP9oT2OLW2OHn6U6.jpg"
   },
   {
-    "id": 5820,
+    "id": 5819,
     "title": "Back from Eternity",
     "year": 1956,
     "type": "Movie",
@@ -160630,7 +160602,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/jPqjjOsmmTwoa13ng3jBtxOXfmW.jpg"
   },
   {
-    "id": 5821,
+    "id": 5820,
     "title": "Blue Gate Crossing",
     "year": 2002,
     "type": "Movie",
@@ -160658,7 +160630,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xnJiAxIyYOfB712LqG4yH7HqVt4.jpg"
   },
   {
-    "id": 5822,
+    "id": 5821,
     "title": "Captain Carey, U.S.A.",
     "year": 1950,
     "type": "Movie",
@@ -160686,7 +160658,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nzZJnSbFcuBaKFw1gUqHaK7rFUD.jpg"
   },
   {
-    "id": 5823,
+    "id": 5822,
     "title": "Σταχτοπούτα 3: Στροφή στο Χρόνο",
     "year": 2007,
     "type": "Movie",
@@ -160714,7 +160686,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3mmV3DuOpqc0eTUcrlFGoVl1p9T.jpg"
   },
   {
-    "id": 5824,
+    "id": 5823,
     "title": "Dream Wife",
     "year": 1953,
     "type": "Movie",
@@ -160742,7 +160714,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/gIJysgFRli5w3wIY8SDVgteQ2F5.jpg"
   },
   {
-    "id": 5825,
+    "id": 5824,
     "title": "Lamborghini: The Man Behind the Legend",
     "year": 2022,
     "type": "Movie",
@@ -160770,7 +160742,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lUPz9zW0uf0bHfYsRRID8RtBHEU.jpg"
   },
   {
-    "id": 5826,
+    "id": 5825,
     "title": "Milk Money",
     "year": 1994,
     "type": "Movie",
@@ -160798,7 +160770,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/A0rgmDhySzeYibyjUzC6NjtML7f.jpg"
   },
   {
-    "id": 5827,
+    "id": 5826,
     "title": "My Friend Irma Goes West",
     "year": 1950,
     "type": "Movie",
@@ -160826,7 +160798,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hcHSthDwbRzojtMauWzUDzBjOZ0.jpg"
   },
   {
-    "id": 5828,
+    "id": 5827,
     "title": "Never Take Sweets from a Stranger",
     "year": 1960,
     "type": "Movie",
@@ -160854,7 +160826,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lYwoGA9sZPIw55MrfB5yoRmjvgP.jpg"
   },
   {
-    "id": 5829,
+    "id": 5828,
     "title": "Oh, God!",
     "year": 1977,
     "type": "Movie",
@@ -160882,7 +160854,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wq1N2j3cjscFmpxu01W30S0CIZT.jpg"
   },
   {
-    "id": 5830,
+    "id": 5829,
     "title": "Old Acquaintance",
     "year": 1943,
     "type": "Movie",
@@ -160910,7 +160882,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6uhE8RZeyDYXqnj3GkEhwmn77R4.jpg"
   },
   {
-    "id": 5831,
+    "id": 5830,
     "title": "Our Man Flint",
     "year": 1966,
     "type": "Movie",
@@ -160938,7 +160910,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dQbZRSQLmWlaU3TNVmBj72M1TBg.jpg"
   },
   {
-    "id": 5832,
+    "id": 5831,
     "title": "Penelope",
     "year": 1966,
     "type": "Movie",
@@ -160968,7 +160940,7 @@
     "approvedBy": "Δημ"
   },
   {
-    "id": 5833,
+    "id": 5832,
     "title": "Perfect",
     "year": 1985,
     "country": "United States of America",
@@ -160996,7 +160968,7 @@
     "dubbed": "unknown"
   },
   {
-    "id": 5834,
+    "id": 5833,
     "title": "Pete 'n' Tillie",
     "year": 1972,
     "type": "Movie",
@@ -161024,7 +160996,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/2dJyusaMWzFoEodHgGThQpypoxp.jpg"
   },
   {
-    "id": 5835,
+    "id": 5834,
     "title": "Plymouth Adventure",
     "year": 1952,
     "type": "Movie",
@@ -161052,7 +161024,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/9dRmnUEVqzWx1CGXO49Xcif5MJY.jpg"
   },
   {
-    "id": 5836,
+    "id": 5835,
     "title": "Resting Place",
     "year": 1986,
     "type": "Movie",
@@ -161080,7 +161052,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3Ui0oiDP0gwdivzy02pcmQriHMq.jpg"
   },
   {
-    "id": 5837,
+    "id": 5836,
     "title": "Shaolin Wooden Men",
     "year": 1976,
     "type": "Movie",
@@ -161108,7 +161080,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/40lL2OBpHqpoD7oMXZTg5plk1Cg.jpg"
   },
   {
-    "id": 5838,
+    "id": 5837,
     "title": "Silver River",
     "year": 1948,
     "type": "Movie",
@@ -161136,7 +161108,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zEdxQGQDIQ0Ygs5fCmTz0qw2p4J.jpg"
   },
   {
-    "id": 5839,
+    "id": 5838,
     "title": "Spawn of the North",
     "year": 1938,
     "type": "Movie",
@@ -161164,7 +161136,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/9MP44gCgyGaiDujyoQiIijJfeWz.jpg"
   },
   {
-    "id": 5840,
+    "id": 5839,
     "title": "Stargate: Το Τέλος του Χρόνου",
     "year": 2008,
     "type": "Movie",
@@ -161192,7 +161164,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qW8APNYqbDccHSFJ9r9MMjA1CuF.jpg"
   },
   {
-    "id": 5841,
+    "id": 5840,
     "title": "Sylvia Scarlett",
     "year": 1935,
     "type": "Movie",
@@ -161220,7 +161192,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hyaIizUGbWh096bfxqa6XCwbJz2.jpg"
   },
   {
-    "id": 5842,
+    "id": 5841,
     "title": "Tamango",
     "year": 1958,
     "type": "Movie",
@@ -161248,7 +161220,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1jEe13ja7rSCmkHcbotdZNe0laL.jpg"
   },
   {
-    "id": 5843,
+    "id": 5842,
     "title": "The Ambulance",
     "year": 1990,
     "type": "Movie",
@@ -161276,7 +161248,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sbQKiunr1kHseePuDLI552eTbEG.jpg"
   },
   {
-    "id": 5844,
+    "id": 5843,
     "title": "The Baytown Outlaws",
     "year": 2012,
     "type": "Movie",
@@ -161304,7 +161276,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fynGPtLcobYqBIPTeKIxW8tNvjo.jpg"
   },
   {
-    "id": 5845,
+    "id": 5844,
     "title": "The Colditz Story",
     "year": 1955,
     "type": "Movie",
@@ -161332,7 +161304,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/cxuBWkPCnMPbx6Ja37cxz9s0Azw.jpg"
   },
   {
-    "id": 5846,
+    "id": 5845,
     "title": "The Day of the Locust",
     "year": 1975,
     "type": "Movie",
@@ -161360,7 +161332,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/t6SQPU26qDgiyVhDG54ApZWJ5V3.jpg"
   },
   {
-    "id": 5847,
+    "id": 5846,
     "title": "The Divine Fury",
     "year": 2019,
     "type": "Movie",
@@ -161388,7 +161360,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4MDYpCwqSVO5RcTiZ4GEfePzDdl.jpg"
   },
   {
-    "id": 5848,
+    "id": 5847,
     "title": "The Good Die Young",
     "year": 1954,
     "type": "Movie",
@@ -161416,7 +161388,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/f90EjvaasXq1fH3UhyKC2AuiIHw.jpg"
   },
   {
-    "id": 5849,
+    "id": 5848,
     "title": "The Grey Fox",
     "year": 1982,
     "type": "Movie",
@@ -161444,7 +161416,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5m3iuO5ACGuOE15Gv1TXmNweXRK.jpg"
   },
   {
-    "id": 5850,
+    "id": 5849,
     "title": "The Hunter",
     "year": 1980,
     "type": "Movie",
@@ -161472,7 +161444,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/uJThm2CPZZbnoH3HG9rDRXkZuj6.jpg"
   },
   {
-    "id": 5851,
+    "id": 5850,
     "title": "The Man I Love",
     "year": 1946,
     "type": "Movie",
@@ -161500,7 +161472,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/aayMGUNwFgvQXbalIadcGerklB0.jpg"
   },
   {
-    "id": 5852,
+    "id": 5851,
     "title": "The Night Visitor",
     "year": 1971,
     "type": "Movie",
@@ -161528,7 +161500,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/Afk7j9MnIRPzNhIY2hM3y8E9TLn.jpg"
   },
   {
-    "id": 5853,
+    "id": 5852,
     "title": "The Return of the Musketeers",
     "year": 1989,
     "type": "Movie",
@@ -161556,7 +161528,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/wDPdVRi8li7ElkwGVD2RoTp9ypx.jpg"
   },
   {
-    "id": 5854,
+    "id": 5853,
     "title": "The Texan",
     "year": 1930,
     "type": "Movie",
@@ -161584,7 +161556,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/rDnascPyjYKCeLfPYRNqs6z5DgE.jpg"
   },
   {
-    "id": 5855,
+    "id": 5854,
     "title": "The Unbelievable Truth",
     "year": 1990,
     "type": "Movie",
@@ -161612,7 +161584,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/sKE6dfuO56T0xq88xuiHahuDDNA.jpg"
   },
   {
-    "id": 5856,
+    "id": 5855,
     "title": "There Was a Father",
     "year": 1942,
     "type": "Movie",
@@ -161640,7 +161612,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ubi0BuKxVFEHkrTVmAkeTVxXdih.jpg"
   },
   {
-    "id": 5857,
+    "id": 5856,
     "title": "Thunder on the Hill",
     "year": 1951,
     "type": "Movie",
@@ -161668,7 +161640,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lUt2AzGAvaN95wuQpU1dpiMmvYU.jpg"
   },
   {
-    "id": 5858,
+    "id": 5857,
     "title": "Tommy Boy",
     "year": 1995,
     "type": "Movie",
@@ -161696,7 +161668,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/chJF1c4coUtVkQdv5u1YUn6H1Wm.jpg"
   },
   {
-    "id": 5859,
+    "id": 5858,
     "title": "Town on Trial",
     "year": 1957,
     "type": "Movie",
@@ -161724,7 +161696,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3TSRKQU2N147xn91LqKRClRJMnu.jpg"
   },
   {
-    "id": 5860,
+    "id": 5859,
     "title": "Twenty-Four Eyes",
     "year": 1954,
     "type": "Movie",
@@ -161752,7 +161724,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/or5iuVbEWQqTUP4OyO18ztbP1IW.jpg"
   },
   {
-    "id": 5861,
+    "id": 5860,
     "title": "Una ragione per vivere e una per morire",
     "year": 1972,
     "type": "Movie",
@@ -161780,7 +161752,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/iZlI9cEo0DxMwe3ybgi2bgh8R0m.jpg"
   },
   {
-    "id": 5862,
+    "id": 5861,
     "title": "Under the Flag of the Rising Sun",
     "year": 1972,
     "type": "Movie",
@@ -161808,7 +161780,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hAsQqSqvHtW4Q3f2woE0nMbTp2f.jpg"
   },
   {
-    "id": 5863,
+    "id": 5862,
     "title": "Unhook the Stars",
     "year": 1996,
     "type": "Movie",
@@ -161836,7 +161808,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/srmVuvqEDS1LNobNqGgEZCY9gyI.jpg"
   },
   {
-    "id": 5864,
+    "id": 5863,
     "title": "Wildflower",
     "year": 1991,
     "type": "Movie",
@@ -161864,7 +161836,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/bGDt9bYUx3f0Cr0qpJjDvC2wHZe.jpg"
   },
   {
-    "id": 5865,
+    "id": 5864,
     "title": "Ανελέητη καταδίωξη",
     "year": 1997,
     "type": "Movie",
@@ -161892,7 +161864,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1gKDAWgzHTbBM5OcWzhVBw4H3wt.jpg"
   },
   {
-    "id": 5866,
+    "id": 5865,
     "title": "Βασικός Στόχος",
     "year": 2003,
     "type": "Movie",
@@ -161920,7 +161892,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nbQccqxcpAV1dwofccLeM3c6qzn.jpg"
   },
   {
-    "id": 5867,
+    "id": 5866,
     "title": "Εγκλήματα στο Χρόνο",
     "year": 2007,
     "type": "Movie",
@@ -161948,7 +161920,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/anA2hEvG5SWrYETwcJ1SUPUfKDz.jpg"
   },
   {
-    "id": 5868,
+    "id": 5867,
     "title": "Η κοιλάδα του μίσους",
     "year": 1971,
     "type": "Movie",
@@ -161976,7 +161948,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/kOtcXYpuPl5nyPBUe6y5NL2oF5J.jpg"
   },
   {
-    "id": 5869,
+    "id": 5868,
     "title": "Η Μάσκα του Ζορό",
     "year": 1998,
     "type": "Movie",
@@ -162004,7 +161976,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hthzCwZ1inzSCSjf3SUn9S6C26d.jpg"
   },
   {
-    "id": 5870,
+    "id": 5869,
     "title": "Η Μαύρη Καλλονή",
     "year": 2020,
     "type": "Movie",
@@ -162032,7 +162004,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6wiz1IqKpmMteGIX77hUFvjsd5L.jpg"
   },
   {
-    "id": 5871,
+    "id": 5870,
     "title": "Η μεγάλη κάψα",
     "year": 1953,
     "type": "Movie",
@@ -162060,7 +162032,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/aqZookq6pJmIT9lVIjDsBY2MNpK.jpg"
   },
   {
-    "id": 5872,
+    "id": 5871,
     "title": "Η Χρονιά του Δράκου",
     "year": 1985,
     "type": "Movie",
@@ -162088,7 +162060,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nE7p7AgZtRmQdEu7Z275f4729k2.jpg"
   },
   {
-    "id": 5873,
+    "id": 5872,
     "title": "Κάθ' εμπόδιο για καλό",
     "year": 1958,
     "type": "Movie",
@@ -162116,7 +162088,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/5LbjhywcEzD56IzA13078h8EBGO.jpg"
   },
   {
-    "id": 5874,
+    "id": 5873,
     "title": "Ληστεύοντας τη Μαφία",
     "year": 2005,
     "type": "Movie",
@@ -162144,7 +162116,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/qDEU8UwN07cz689uErkWtMlok0m.jpg"
   },
   {
-    "id": 5875,
+    "id": 5874,
     "title": "Μανόλια",
     "year": 1999,
     "type": "Movie",
@@ -162172,7 +162144,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mFfyE5DPFDqoes4HIcElHc2a15y.jpg"
   },
   {
-    "id": 5876,
+    "id": 5875,
     "title": "Νιαγάρας",
     "year": 1953,
     "type": "Movie",
@@ -162200,7 +162172,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ctUWlPJ0jLYkwyXjvofdQjtRdgu.jpg"
   },
   {
-    "id": 5877,
+    "id": 5876,
     "title": "Ντάμπο το Ελεφαντάκι",
     "year": 1941,
     "type": "Movie",
@@ -162228,7 +162200,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/eEKpOowAkVAF3sKJKqY2h4h12GV.jpg"
   },
   {
-    "id": 5878,
+    "id": 5877,
     "title": "Ξαφνικά... 30",
     "year": 2004,
     "type": "Movie",
@@ -162256,7 +162228,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ld7UTOGzZSxIMbuYsb6eQ6QdN4h.jpg"
   },
   {
-    "id": 5879,
+    "id": 5878,
     "title": "Ο Ηλίθιος",
     "year": 1951,
     "type": "Movie",
@@ -162284,7 +162256,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/i1I90iYpzA49bZUMV89z22gXu4K.jpg"
   },
   {
-    "id": 5880,
+    "id": 5879,
     "title": "Ολική Έκλειψη",
     "year": 1995,
     "type": "Movie",
@@ -162312,7 +162284,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/puWAyIPaujRp1Nvp4Ikzc5nEIb0.jpg"
   },
   {
-    "id": 5881,
+    "id": 5880,
     "title": "Πέντε Βήματα στον Κίνδυνο",
     "year": 1956,
     "type": "Movie",
@@ -162340,7 +162312,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/4OkIGVH6ik9gk5Rjl9c66hzP1HC.jpg"
   },
   {
-    "id": 5882,
+    "id": 5881,
     "title": "Πινόκιο",
     "year": 1940,
     "type": "Movie",
@@ -162368,7 +162340,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ikpwuaK0yzNhXO24OeB7cKulhZE.jpg"
   },
   {
-    "id": 5883,
+    "id": 5882,
     "title": "Σκλαβωμένες Ψυχές",
     "year": 1946,
     "type": "Movie",
@@ -162396,7 +162368,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/1tUsZIldVtVhJNvGNwtdY9vRlRM.jpg"
   },
   {
-    "id": 5884,
+    "id": 5883,
     "title": "Σταχτοπούτα 2: Τα Όνειρα Γίνονται Πραγματικότητα",
     "year": 2002,
     "type": "Movie",
@@ -162424,7 +162396,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/w7H4II0nbwMLAWJjtC6fQ3EwHEm.jpg"
   },
   {
-    "id": 5885,
+    "id": 5884,
     "title": "Το Απόλυτο Μυστήριο",
     "year": 1978,
     "type": "Movie",
@@ -162452,7 +162424,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/fSDx53srDrl05xLL87eL25ld76D.jpg"
   },
   {
-    "id": 5886,
+    "id": 5885,
     "title": "Το Στίγμα Του Κολασμένου",
     "year": 1958,
     "type": "Movie",
@@ -162480,7 +162452,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nC57cswfpk1a3sXQjwp5dwxinMl.jpg"
   },
   {
-    "id": 5887,
+    "id": 5886,
     "title": "Το σπίτι του μυστηρίου",
     "year": 1932,
     "type": "Movie",
@@ -162508,7 +162480,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/Aoknrm6AdGdPdqIIKyXzygvlEzP.jpg"
   },
   {
-    "id": 5888,
+    "id": 5887,
     "title": "Το Τέλος της Οδού Όουκ",
     "year": 2026,
     "type": "Movie",
@@ -162536,7 +162508,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg"
   },
   {
-    "id": 5889,
+    "id": 5888,
     "title": "Το Τηλέφωνο",
     "year": 2020,
     "type": "Movie",
@@ -162564,7 +162536,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/iDw6J49rf7Xlu9QZBWpvmrMqSzI.jpg"
   },
   {
-    "id": 5890,
+    "id": 5889,
     "title": "Το Φορτίο",
     "year": 2026,
     "type": "Movie",
@@ -162592,7 +162564,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/zLeq2fbHU6UdA7mhsYnIULORTgq.jpg"
   },
   {
-    "id": 5891,
+    "id": 5890,
     "title": "Τσακισμένα Λουλούδια",
     "year": 2005,
     "type": "Movie",
@@ -162620,7 +162592,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xTO4x2OyF7TdZ32mVnjzhjslDOd.jpg"
   },
   {
-    "id": 5892,
+    "id": 5891,
     "title": "Φθινοπωρινό Απόγευμα",
     "year": 1962,
     "type": "Movie",
@@ -162648,7 +162620,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/hl3ZJljnYIfjhDRgahVXsUKyVnH.jpg"
   },
   {
-    "id": 5893,
+    "id": 5892,
     "title": "Φραντζέσκα",
     "year": 1991,
     "type": "Movie",
@@ -162676,7 +162648,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/xGhwfRxTsP9VhDSNsfHqBcRvWKY.jpg"
   },
   {
-    "id": 5894,
+    "id": 5893,
     "title": "The Mentalist",
     "year": 2008,
     "type": "Series",
@@ -162704,7 +162676,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg"
   },
   {
-    "id": 5895,
+    "id": 5894,
     "title": "Cape Fear",
     "year": 2026,
     "type": "Series",
@@ -162732,7 +162704,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/maOzDEEudq82nN9lRTumrGo9MvJ.jpg"
   },
   {
-    "id": 5896,
+    "id": 5895,
     "title": "Dutton Ranch",
     "year": 2026,
     "type": "Series",
@@ -162760,7 +162732,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg"
   },
   {
-    "id": 5897,
+    "id": 5896,
     "title": "Escape at Dannemora",
     "year": 2018,
     "type": "Series",
@@ -162788,7 +162760,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/chu6bVjN5viCdfmzBcx5R3xYfTj.jpg"
   },
   {
-    "id": 5898,
+    "id": 5897,
     "title": "Fear the Walking Dead",
     "year": 2015,
     "type": "Series",
@@ -162816,7 +162788,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/dvDkq5Mcv27vpHRvF1ywFGroh03.jpg"
   },
   {
-    "id": 5899,
+    "id": 5898,
     "title": "Jewel in the Palace",
     "year": 2003,
     "type": "Series",
@@ -162844,7 +162816,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/oHZ9e5WlZfuHBbZZsQzfR0baxt2.jpg"
   },
   {
-    "id": 5900,
+    "id": 5899,
     "title": "Lucky",
     "year": 2026,
     "type": "Series",
@@ -162872,7 +162844,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg"
   },
   {
-    "id": 5901,
+    "id": 5900,
     "title": "MINDHUNTER",
     "year": 2017,
     "type": "Series",
@@ -162900,7 +162872,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/lpDVJuIro21gtMj9iXMFKHuroZN.jpg"
   },
   {
-    "id": 5902,
+    "id": 5901,
     "title": "Mousetrap",
     "year": 2026,
     "type": "Series",
@@ -162928,7 +162900,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/3bHz9dYSZ5XDxY0zDaBpYgUOhE2.jpg"
   },
   {
-    "id": 5903,
+    "id": 5902,
     "title": "The Rebel Princess",
     "year": 2021,
     "type": "Series",
@@ -162956,7 +162928,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/6kk4sWEk3qSO9euXlHsfqWdUILV.jpg"
   },
   {
-    "id": 5904,
+    "id": 5903,
     "title": "Pretty Little Liars: Original Sin",
     "year": 2022,
     "type": "Series",

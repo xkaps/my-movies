@@ -258,7 +258,7 @@
                     <button id="modalEditBtn" class="modal-icon-btn" style="display:none;">Επεξεργασια</button>
                     <button id="modalDeleteBtn" class="modal-icon-btn danger" style="display:none;">Διαγραφη</button>
                     <button id="modalAddBtn" class="modal-icon-btn" style="display:none; background:#2ecc71;">Προσθηκη</button>
-                    <button id="modalRequestBtn" class="modal-icon-btn" style="background:#9b59b6;display:none;">Προτεινε Ταινια</button>
+                    
                 </div>
             </div>
             <div class="modal-description" id="modalDesc"></div>
@@ -387,6 +387,12 @@
       <button id="bulkImportAddFavBtn" style="flex:1; background:#e67e22; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s; display:none;">Προσθήκη όλων στα Favorites</button>
       <button id="bulkExportFavBtn" style="flex:1; background:#3498db; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s;">Εξαγωγή Λίστας</button>
       <button id="bulkClearFavBtn" style="flex:1; background:#e74c3c; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s;">Εκκαθάριση Λίστας</button>
+    </div>
+	    <!-- ΝΕΟ: Αποστολή στον διαχειριστή -->
+    <div style="margin-top:20px; padding-top:15px; border-top:1px solid var(--border);">
+        <h3 style="margin:0 0 10px 0; color:var(--text); font-size:15px;">Αποστολή Λίστας στον Διαχειριστή</h3>
+        <textarea id="sendAdminComment" placeholder="Γράψτε εδώ το όνομά σας ή κάποιο σχόλιο (προαιρετικό)..." style="width:100%; min-height:60px; padding:10px; background:var(--input-bg); border:1px solid var(--border); border-radius:8px; color:var(--text); font-family:inherit; font-size:14px; resize:vertical; box-sizing:border-box; margin-bottom:10px;"></textarea>
+        <button id="sendFavToAdminBtn" style="width:100%; background:#8e44ad; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; transition:opacity 0.2s;">Αποστολή Favorites στον Διαχειριστή</button>
     </div>
     <div id="bulkImportResults" style="margin-top:15px;"></div>
   </div>

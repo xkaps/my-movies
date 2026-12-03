@@ -3735,3 +3735,58 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
+// ============ ΑΠΟΣΤΟΛΗ FAVORITES ΣΤΟΝ ΔΙΑΧΕΙΡΙΣΤΗ ============
+async function sendFavoritesToAdmin() {
+    const ids = (userCollections.favorites && userCollections.favorites.movies) ? userCollections.favorites.movies : [];
+    
+    if (ids.length === 0) {
+        showToast('Η λίστα Favorites είναι άδεια', '#e67e22');
+        return;
+    }
+
+    const commentInput = document.getElementById('sendAdminComment');
+    const comment = commentInput ? commentInput.value.trim() : '';
+    
+    const btn = document.getElementById('sendFavToAdminBtn');
+    const originalText = btn.textContent;
+    btn.textContent = 'Αποστολή σε εξέλιξη...';
+    btn.disabled = true;
+
+    // Φτιάχνουμε τη λίστα με τους τίτλους
+    const items = ids.map(id => moviesData.find(m => m.id === id)).filter(m => m);
+    let listStr = items.map((m, i) => `${i + 1}. ${m.title} (${m.year || 'N/A'})`).join('\n');
+
+    const formData = {
+        access_key: '67f6e36b-a2d2-447e-954f-752a0407d237', // Το δικό σου κλειδί
+        subject: 'ΝΕΑ ΛΙΣΤΑ FAVORITES ΑΠΟ ΧΡΗΣΤΗ',
+        message: `Σχόλιο από τον χρήστη:\n${comment || '(Δεν έγραψε σχόλιο)'}\n\n--- ΛΙΣΤΑ FAVORITES (${items.length} ταινίες) ---\n\n${listStr}`
+    };
+
+    try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(formData)
+        });
+        
+        const result = await response.json();
+        
+        if (result.success) {
+            showToast('Η λίστα στάλθηκε με επιτυχία!', '#2ecc71');
+            if (commentInput) commentInput.value = ''; // Καθαρίζουμε το κείμενο
+        } else {
+            showToast('Σφάλμα κατά την αποστολή', '#e50914');
+        }
+    } catch (error) {
+        console.error(error);
+        showToast('Σφάλμα δικτύου. Δοκιμάστε ξανά.', '#e50914');
+    } finally {
+        btn.textContent = originalText;
+        btn.disabled = false;
+    }
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    const sendBtn = document.getElementById('sendFavToAdminBtn');
+    if (sendBtn) sendBtn.addEventListener('click', sendFavoritesToAdmin);
+});

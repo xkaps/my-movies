@@ -162983,5 +162983,33 @@
     "seriesStatus": "",
     "dubbed": "unknown",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
+  },
+  {
+    "id": 5905,
+    "title": "Ένα Μωρό για Τρεις",
+    "year": 1987,
+    "type": "Movie",
+    "quality": "HD",
+    "actors": "Tom Selleck, Steve Guttenberg, Ted Danson, Margaret Colin, Celeste Holm",
+    "link": "https://1024terabox.com/s/1ZsUEeVD6yw5qX2dGwC4BdQ",
+    "dateAdded": "2026-12-10T17:23:50.686Z",
+    "studio": "Touchstone Pictures",
+    "rating": 6.2,
+    "country": "United States",
+    "genre": "Κωμωδία",
+    "director": "Leonard Nimoy",
+    "writer": "Jim Cruickshank",
+    "imdb": "https://www.imdb.com/title/tt0094137",
+    "tmdb": "https://www.themoviedb.org/movie/12154",
+    "desc": "Τρεις εργένηδες βρίσκονται σε δύσκολη θέση όταν πρέπει να αναλάβουν τη φροντίδα ενός μωρού που παρατάει κάποια από τις φιλενάδες ενός από αυτούς.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oYetboAljWR2N5A7MU3i63DvUtd.jpg",
+    "original_title": "3 Men and a Baby",
+    "createdBy": "Δημ",
+    "status": "active",
+    "runtime": "1h 42min",
+    "source": "link",
+    "seriesStatus": "",
+    "dubbed": "unknown",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/rVp4XrInBkLC37n64nk5g5Wpf7F.jpg"
   }
 ]

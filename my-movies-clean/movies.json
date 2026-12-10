@@ -163011,5 +163011,33 @@
     "seriesStatus": "",
     "dubbed": "unknown",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/rVp4XrInBkLC37n64nk5g5Wpf7F.jpg"
+  },
+  {
+    "id": 5906,
+    "title": "Ένας Λυκάνθρωπος στο Λονδίνο",
+    "year": 1981,
+    "type": "Movie",
+    "quality": "HD",
+    "actors": "David Naughton, Griffin Dunne, Jenny Agutter, John Woodvine, Don McKillop",
+    "link": "https://1024terabox.com/s/1iVBT70NlluMQWJEn8jOKCw",
+    "dateAdded": "2026-12-10T17:35:57.911Z",
+    "studio": "Lyncanthrope Films",
+    "rating": 7.4,
+    "country": "United Kingdom",
+    "genre": "Κωμωδία, Τρόμου",
+    "director": "John Landis",
+    "writer": "John Landis",
+    "imdb": "https://www.imdb.com/title/tt0082010",
+    "tmdb": "https://www.themoviedb.org/movie/814",
+    "desc": "Δύο Αμερικανοί φοιτητές κάνουν μία εκδρομή στην Αγγλία όπου τους επιτίθεται ένας Λυκάνθρωπος. Ο ένας φοιτητής σκοτώνεται και ο άλλος τραυματίζεται. Ο Λυκάνθρωπος σκοτώνεται αλλά επανέρχεται στην ανθρώπινή του μορφή οπότε οι κάτοικοι της πόλης αρνούνται την ύπαρξή του. Ο φοιτητής που κατάφερε να επιζήσει αρχίζει και έχει εφιάλτες, αλλά μετά συνειδητοποιεί ότι ο φίλος του και τα υπόλοιπα πρόσφατα θύματα του Λυκάνθρωπου εμφανίζονται μπροστά του, ζητώντας του να βρει τρόπο να τους λυτρώσει από την κατάρα που τους βαραίνει εξ' αιτίας του περίεργου θανάτου τους, έχουν εγκλωβιστεί ανάμεσα σε δύο κόσμους.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+    "original_title": "An American Werewolf in London",
+    "createdBy": "Δημ",
+    "status": "active",
+    "runtime": "1h 37min",
+    "source": "link",
+    "seriesStatus": "",
+    "dubbed": "unknown",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/4js6VLf6qHWUbW42BpXiQKPBP7t.jpg"
   }
 ]

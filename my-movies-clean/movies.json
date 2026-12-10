@@ -162955,5 +162955,33 @@
     "seriesStatus": "",
     "dubbed": "unknown",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ydF3hT1fjrM71AbNAYBZKnq6rtL.jpg"
+  },
+  {
+    "id": 5904,
+    "title": "3 Ώρες Διορία",
+    "year": 2026,
+    "type": "Movie",
+    "quality": "HD",
+    "actors": "Alan Ritchson, Owen Wilson, Rodrigo Santoro, Leila George, Kate Box",
+    "link": "https://1024terabox.com/s/1aiWrO1uA6-_LfRPsKTF_Tg",
+    "dateAdded": "2026-12-10T16:29:35.108Z",
+    "studio": "Broken Road Productions",
+    "rating": 8.1,
+    "country": "United States",
+    "genre": "Δράση, Κωμωδία, Θρίλερ",
+    "director": "Scott Waugh",
+    "writer": "Tommy White",
+    "imdb": "https://www.imdb.com/title/tt31349844",
+    "tmdb": "https://www.themoviedb.org/movie/1377237",
+    "desc": "Ο Χανκ Μαλόουν, ένας διανομέας πολύτιμων αποστολών, έχει στη διάθεσή του μόλις τρεις ώρες για να μεταφέρει ένα όργανο που θα σώσει τη ζωή ενός επτάχρονου κοριτσιού, το οποίο χρειάζεται άμεση μεταμόσχευση. Αυτό που μοιάζει με μια απλή αποστολή μετατρέπεται σε θανάσιμη καταδίωξη, όταν ο αρχηγός μιας διαβόητης εγκληματικής οργάνωσης γίνεται εμμονικός με το να αποκτήσει το πολύτιμο μόσχευμα.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1ysoWJKBkLacmq9P2qKFJpkIgyQ.jpg",
+    "original_title": "Runner",
+    "createdBy": "Δημ",
+    "status": "active",
+    "runtime": "1h 38min",
+    "source": "link",
+    "seriesStatus": "",
+    "dubbed": "unknown",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg"
   }
 ]

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="el">
 <head>
 <meta charset="UTF-8">
@@ -63,10 +63,10 @@
 <header>
     <div class="logo">YIOIO</div>
     <div class="header-controls">
-	<div class="search-wrapper" style="position: relative; width: 220px;">
-    <input type="text" id="movieSearch" placeholder="Αναζητηση...">
-    <button class="clear-search-btn hidden" id="clearSearchBtn">X</button>
-</div>
+        <div class="search-wrapper" style="position: relative; width: 220px;">
+            <input type="text" id="movieSearch" placeholder="Αναζητηση...">
+            <button class="clear-search-btn hidden" id="clearSearchBtn">X</button>
+        </div>
         <button class="theme-btn">Theme</button>
         <button class="filter-type-btn active" data-type="all" id="allMoviesBtn">Ολα</button>
         <button class="filter-type-btn" data-type="Movie">Ταινιες</button>
@@ -81,7 +81,8 @@
         </div>
     </div>
 </header>
-<!-- Φιλτρα (επαναφορα) -->
+
+<!-- Φιλτρα (Μοναδικά IDs - αφαιρέθηκαν τα διπλότυπα) -->
 <div class="filter-group">
     <select id="genreFilter">
         <option value="All">Ολες οι Κατηγοριες</option>
@@ -109,6 +110,7 @@
     <select id="countryFilter"><option value="All">Ολες οι Χωρες</option></select>
     <select id="studioFilter"><option value="All">Ολες οι Πλατφορμες</option></select>
 </div>
+
 <div class="dashboard" id="dashboard" style="display:none;">
     <div class="dashboard-header"><h3>Στατιστικα</h3><button class="close-dash-btn">X</button></div>
     <div class="dashboard-stats">
@@ -135,50 +137,6 @@
         <button class="dash-btn" id="missingPostersBtn" style="background:#e67e22;color:white;">Ελεγχος Poster</button>
         <button class="dash-btn" id="enrichOscarBtn" style="background:#f1c40f;color:#000;font-weight:bold;">ΠΡΟΣΘΗΚΗ OSCAR WINNER</button>
         <button class="dash-btn" id="logoutBtn" style="background:#e74c3c;color:white;display:none;">Αποσυνδεση Διαχειριστη</button>
-    </div>
-</div>
-
-<div class="search-section">
-    <div class="search-wrapper">
-        <input type="text" id="movieSearch" placeholder="Αναζητηση τιτλου, ηθοποιου, σκηνοθετη...">
-        <button class="clear-search-btn hidden" id="clearSearchBtn">X</button>
-    </div>
-    <div class="filter-group">
-        <select id="genreFilter">
-            <option value="All">Ολες οι Κατηγοριες</option>
-            <option value="Biography">Βιογραφικες</option>
-            <option value="Oscar Winner">Νικητες Οσκαρ</option>
-        </select>
-        <select id="sortSelect">
-            <option value="title">Τιτλος (Α-Ω)</option>
-            <option value="idDesc">ID (Νεοτερα πρωτα)</option>
-            <option value="idAsc">ID (Παλαιοτερα πρωτα)</option>
-            <option value="yearDesc">Νεοτερες πρωτα</option>
-            <option value="ratingDesc">Βαθμολογια (Υψηλη-Χαμηλη)</option>
-            <option value="yearAsc">Παλαιοτερες πρωτα</option>
-            <option value="latest" selected>Προσφατες Προσθηκες</option>
-            <option value="qualityHD">Ποιοτητα (HD/4K πρωτα)</option>
-            <option value="qualitySD">Ποιοτητα (SD πρωτα)</option>
-            <option value="pendingOnly">Σε Αναμονη</option>
-            <option value="collection_favorites">Favorites</option>
-            <option value="collection_watchlist">Watchlist</option>
-            <option value="dubbedOnly">Μεταγλωτισμενα</option>
-            <option value="seriesCompleted">Σειρες Ολοκληρωμενες</option>
-            <option value="seriesOngoing">Σειρες Σε Εξελιξη</option>
-        </select>
-        <select id="yearFilter"><option value="All">Ολα τα ετη</option></select>
-        <select id="countryFilter"><option value="All">Ολες οι Χωρες</option></select>
-        <select id="studioFilter">
-            <option value="All">Ολες οι Πλατφορμες</option>
-            <option value="Netflix">Netflix</option>
-            <option value="Disney+">Disney+</option>
-            <option value="HBO Max / Max">HBO Max / Max</option>
-            <option value="Amazon Prime Video">Amazon Prime Video</option>
-            <option value="Apple TV+">Apple TV+</option>
-            <option value="Crunchyroll">Crunchyroll</option>
-            <option value="Rakuten Viki">Rakuten Viki</option>
-            <option value="Αλλες Πλατφορμες">Αλλες Πλατφορμες</option>
-        </select>
     </div>
 </div>
 
@@ -237,14 +195,14 @@
         <div class="modal-info">
             <h2 id="modalTitle"></h2>
             <div class="modal-meta-bar" id="modalMetaBar">
-    <span class="year-badge" id="modalYear"></span>
-    <span class="year-badge" id="modalId" style="background:#555; margin-left:5px; display:none;"></span>
-    <span id="modalRuntime" style="background:#8e44ad; padding:4px 12px; border-radius:20px; font-size:13px; color:white; display:none;"></span>
-    <span id="modalQualityBadge"></span>
-    <span id="modalTypeBadge"></span>
-    <span id="modalCountryBadge"></span>
-    <span id="modalGenreBadge"></span>
-</div>
+                <span class="year-badge" id="modalYear"></span>
+                <span class="year-badge" id="modalId" style="background:#555; margin-left:5px; display:none;"></span>
+                <span id="modalRuntime" style="background:#8e44ad; padding:4px 12px; border-radius:20px; font-size:13px; color:white; display:none;"></span>
+                <span id="modalQualityBadge"></span>
+                <span id="modalTypeBadge"></span>
+                <span id="modalCountryBadge"></span>
+                <span id="modalGenreBadge"></span>
+            </div>
             <div class="rating-section">
                 <div style="display: flex; align-items: center; gap: 10px;">
                     <div class="rating-stars-big" id="modalStarsBig">★★★★★</div>
@@ -255,10 +213,10 @@
                     <button id="modalDownloadBtn" class="download-btn-yts" style="display:none;">ΠΡΟΒΟΛΗ</button>
                     <a id="modalImdb" class="modal-icon-btn" href="#" target="_blank" style="background:#f5c518;color:#000;">IMDB</a>
                     <a id="modalTmdb" class="modal-icon-btn" href="#" target="_blank" style="background:#01b4e4;">TMDB</a>
+                    <button id="modalRequestBtn" class="modal-icon-btn" style="background:#9b59b6;">Αίτημα</button>
                     <button id="modalEditBtn" class="modal-icon-btn" style="display:none;">Επεξεργασια</button>
                     <button id="modalDeleteBtn" class="modal-icon-btn danger" style="display:none;">Διαγραφη</button>
                     <button id="modalAddBtn" class="modal-icon-btn" style="display:none; background:#2ecc71;">Προσθηκη</button>
-                    
                 </div>
             </div>
             <div class="modal-description" id="modalDesc"></div>
@@ -288,7 +246,7 @@
 <!-- Terms of Service Modal -->
 <div id="termsModal" class="legal-modal">
     <div class="legal-modal-content">
-        <span class="legal-close">&times;</span>
+        <span class="legal-close" data-modal="termsModal">&times;</span>
         <h2>Οροι Χρησης</h2>
         <div class="legal-scroll">
             <h3>1. Αποδοχη Ορων</h3>
@@ -307,7 +265,7 @@
 <!-- Privacy Policy Modal -->
 <div id="privacyModal" class="legal-modal">
     <div class="legal-modal-content">
-        <span class="legal-close">&times;</span>
+        <span class="legal-close" data-modal="privacyModal">&times;</span>
         <h2>Πολιτικη Απορρητου (GDPR)</h2>
         <div class="legal-scroll">
             <p>Το YIOIO αποθηκευει τοπικα τις λιστες ταινιων και τις συλλογες σας. Δεν συλλεγουμε προσωπικα δεδομενα.</p>
@@ -319,7 +277,7 @@
 <!-- DMCA / Copyright Modal -->
 <div id="dmcaModal" class="legal-modal">
     <div class="legal-modal-content">
-        <span class="legal-close">&times;</span>
+        <span class="legal-close" data-modal="dmcaModal">&times;</span>
         <h2>Πολιτικη Πνευματικων Δικαιωματων (DMCA)</h2>
         <div class="legal-scroll">
             <p>Για καταγγελιες DMCA, επικοινωνηστε στο yioiorequests@gmail.com</p>
@@ -331,11 +289,12 @@
 <!-- GDPR Data Management Modal -->
 <div id="gdprModal" class="legal-modal">
     <div class="legal-modal-content">
-        <span class="legal-close">&times;</span>
+        <span class="legal-close" data-modal="gdprModal">&times;</span>
         <h2>Διαχειριση Δεδομενων (GDPR)</h2>
         <div class="legal-scroll">
-            <button id="gdprExportBtn" style="background:#2196f3;color:white;padding:12px;border-radius:8px;width:100%;margin-bottom:10px;">Εξαγωγη Δεδομενων</button>
-            <button id="gdprDeleteBtn" style="background:#e74c3c;color:white;padding:12px;border-radius:8px;width:100%;">Διαγραφη Δεδομενων</button>
+            <p style="margin-bottom: 15px;">Μπορείτε να εξάγετε ή να διαγράψετε μόνιμα τις αποθηκευμένες συλλογές και ρυθμίσεις σας από τον browser.</p>
+            <button id="gdprExportBtn" style="background:#2196f3;color:white;border:none;cursor:pointer;font-weight:bold;padding:12px;border-radius:8px;width:100%;margin-bottom:10px;">Εξαγωγη Δεδομενων</button>
+            <button id="gdprDeleteBtn" style="background:#e74c3c;color:white;border:none;cursor:pointer;font-weight:bold;padding:12px;border-radius:8px;width:100%;">Διαγραφη Δεδομενων</button>
         </div>
     </div>
 </div>
@@ -382,13 +341,13 @@
     </div>
     <p style="opacity:0.8; margin-bottom:10px; font-size:14px;">Επικόλλησε τους τίτλους — έναν ανά γραμμή ή χωρισμένους με κόμμα.</p>
     <textarea id="bulkImportTextarea" placeholder="The Godfather&#10;Inception&#10;1883&#10;Breaking Bad" style="width:100%; min-height:200px; padding:12px; background:var(--input-bg); border:1px solid var(--border); border-radius:8px; color:var(--text); font-family:inherit; font-size:14px; resize:vertical; box-sizing:border-box;"></textarea>
-                <div style="display:flex; gap:10px; margin-top:15px; flex-wrap:wrap;">
+    <div style="display:flex; gap:10px; margin-top:15px; flex-wrap:wrap;">
       <button id="bulkImportSearchBtn" style="flex:1; background:#2ecc71; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s;">Αναζήτηση</button>
       <button id="bulkImportAddFavBtn" style="flex:1; background:#e67e22; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s; display:none;">Προσθήκη όλων στα Favorites</button>
       <button id="bulkExportFavBtn" style="flex:1; background:#3498db; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s;">Εξαγωγή Λίστας</button>
       <button id="bulkClearFavBtn" style="flex:1; background:#e74c3c; color:white; border:none; padding:12px 20px; border-radius:8px; cursor:pointer; font-weight:600; font-size:14px; min-width:150px; transition:opacity 0.2s;">Εκκαθάριση Λίστας</button>
     </div>
-	    <!-- ΝΕΟ: Αποστολή στον διαχειριστή -->
+    <!-- Αποστολή στον διαχειριστή -->
     <div style="margin-top:20px; padding-top:15px; border-top:1px solid var(--border);">
         <h3 style="margin:0 0 10px 0; color:var(--text); font-size:15px;">Αποστολή Λίστας στον Διαχειριστή</h3>
         <textarea id="sendAdminComment" placeholder="Γράψτε εδώ το όνομά σας ή κάποιο σχόλιο (προαιρετικό)..." style="width:100%; min-height:60px; padding:10px; background:var(--input-bg); border:1px solid var(--border); border-radius:8px; color:var(--text); font-family:inherit; font-size:14px; resize:vertical; box-sizing:border-box; margin-bottom:10px;"></textarea>

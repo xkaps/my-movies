@@ -1,4 +1,4 @@
-﻿﻿// ============ ΑΡΧΙΚΟΠΟΙΗΣΗ ΑΠΟ CONFIG ============
+// ============ ΑΡΧΙΚΟΠΟΙΗΣΗ ΑΠΟ CONFIG ============
 let CONFIG = null;
 let TMDB_API_KEY = null;
 let GITHUB_CONFIG = null;
@@ -117,14 +117,14 @@ async function showUserLogin() {
         
         showToast(`Καλώς ήρθες ${currentUserName}!`, '#2ecc71');
         
-        const currentVersion = localStorage.getItem('app_version') || '1.0.0';
-        document.getElementById('versionBadge').innerHTML = `Εκδοση: ${currentVersion} `;
+        const currentVersion = localStorage.getItem('app_version') || '2.1.1';
+        document.getElementById('versionBadge').innerHTML = `Έκδοση: ${currentVersion} `;
         
-        showToast('Ελεγχος για links...', '#9b59b6');
+        showToast('Έλεγχος για links...', '#9b59b6');
         setTimeout(() => checkForGitHubUpdates(), 500);
         
         if (document.getElementById('detailModal').style.display === 'flex' && currentMovieLink) {
-            document.getElementById('modalDownloadBtn').style.display = 'block';
+            document.getElementById('modalDownloadBtn').style.display = 'inline-flex';
         }
     } else {
         showToast('Λάθος κωδικός!', '#e50914');
@@ -139,8 +139,8 @@ function logoutUser() {
     document.getElementById('loginUserBtn').style.display = 'inline-block';
     document.getElementById('logoutUserBtn').style.display = 'none';
     document.getElementById('userNameDisplay').innerText = '';
-    const currentVersion = localStorage.getItem('app_version') || '1.0.0';
-    document.getElementById('versionBadge').innerHTML = `Εκδοση: ${currentVersion}`;
+    const currentVersion = localStorage.getItem('app_version') || '2.1.1';
+    document.getElementById('versionBadge').innerHTML = `Έκδοση: ${currentVersion}`;
     showToast('Αποσυνδεθήκατε', '#e67e22');
     document.getElementById('modalDownloadBtn').style.display = 'none';
 }
@@ -152,8 +152,8 @@ function loadUserSession() {
         document.getElementById('loginUserBtn').style.display = 'none';
         document.getElementById('logoutUserBtn').style.display = 'inline-block';
         document.getElementById('userNameDisplay').innerText = ` ${currentUserName}`;
-        const currentVersion = localStorage.getItem('app_version') || '1.0.0';
-        document.getElementById('versionBadge').innerHTML = `Εκδοση: ${currentVersion} `;
+        const currentVersion = localStorage.getItem('app_version') || '2.1.1';
+        document.getElementById('versionBadge').innerHTML = `Έκδοση: ${currentVersion} `;
     }
 }
 
@@ -254,7 +254,7 @@ function updateMainPlatformsDropdown() {
     
     const otherCount = moviesData.filter(m => m.studio && !mainPlatforms.includes(m.studio)).length;
     if (otherCount > 0) {
-        select.add(new Option(`Αλλες (${otherCount})`, 'Αλλες'));
+        select.add(new Option(`Άλλες (${otherCount})`, 'Αλλες'));
     }
 }
 
@@ -273,6 +273,10 @@ function removeGreekAccents(text) {
 }
 
 function initFuseSearch() {
+    if (typeof Fuse === 'undefined') {
+        console.warn('Fuse.js not loaded yet');
+        return;
+    }
     const options = {
         keys: [
             { name: 'title', weight: 0.5 },
@@ -290,11 +294,24 @@ function initFuseSearch() {
     };
     
     fuseSearch = new Fuse(moviesData, options);
+    
+    const bulkFuseOptions = {
+        keys: [
+            { name: 'title', weight: 0.8 },
+            { name: 'year', weight: 0.2 }
+        ],
+        threshold: 0.2,
+        includeScore: true,
+        ignoreLocation: true,
+        ignoreDiacritics: true
+    };
+    window.bulkFuse = new Fuse(moviesData, bulkFuseOptions);
+    
     console.log('Fuse.js initialized with', moviesData.length, 'movies');
 }
 
 function searchMoviesWithFuse(searchTerm) {
-    if (!searchTerm || searchTerm.length < 2) {
+    if (!searchTerm || searchTerm.length < 2 || !fuseSearch) {
         return moviesData;
     }
     
@@ -309,7 +326,52 @@ function searchMoviesWithFuse(searchTerm) {
     return lastSearchResults;
 }
 
-// ============ COLLECTION SYSTEM ==========
+function findBestMovieMatch(line) {
+    const yearMatch = line.match(/(?:\s*\((\d{4})\)|\s+(\d{4}))$/);
+    let searchYear = null;
+    let searchTitle = line.trim();
+
+    if (yearMatch) {
+        searchYear = parseInt(yearMatch[1] || yearMatch[2]);
+        searchTitle = line.replace(yearMatch[0], '').trim();
+    }
+
+    const normalizedSearch = normalizeTitle(searchTitle);
+
+    let exactMatches = moviesData.filter(m => {
+        const t1 = normalizeTitle(m.title);
+        const t2 = normalizeTitle(m.original_title || '');
+        
+        const textMatches = t1 === normalizedSearch || t2 === normalizedSearch 
+            || t1.includes(normalizedSearch) || t2.includes(normalizedSearch)
+            || (normalizedSearch.includes(t1) && t1.length > 3)
+            || (normalizedSearch.includes(t2) && t2.length > 3);
+            
+        if (!textMatches) return false;
+        
+        if (searchYear && m.year) {
+            return Math.abs(m.year - searchYear) <= 1;
+        }
+        return true;
+    });
+
+    if (exactMatches.length > 0) return exactMatches[0];
+
+    if (window.bulkFuse) {
+        let fuseResults = window.bulkFuse.search(searchTitle);
+        
+        if (searchYear) {
+            let yearFiltered = fuseResults.filter(r => r.item.year && Math.abs(r.item.year - searchYear) <= 1);
+            if (yearFiltered.length > 0) return yearFiltered[0].item;
+        } else {
+            if (fuseResults.length > 0 && fuseResults[0].score < 0.25) {
+                return fuseResults[0].item;
+            }
+        }
+    }
+    return null;
+}
+
 let userCollections = {
     favorites: { name: "Favorites", movies: [] },
     watchlist: { name: "Watchlist", movies: [] }
@@ -398,7 +460,7 @@ function renderCollectionButtons(movieId) {
 
 // ============ LOAD MOVIES ============
 function saveToLocalStorage() { 
-    // Δεν αποθηκεύουμε πια τις 5000+ ταινίες στον browser (QuotaExceeded fix)
+    // Δεν αποθηκεύουμε τις 5000+ ταινίες στον browser (QuotaExceeded fix)
 }
 
 let CURRENT_VERSION = "2.1.1";
@@ -407,11 +469,6 @@ async function loadMoviesData() {
     const savedVersion = localStorage.getItem('app_version');
     if (savedVersion) CURRENT_VERSION = savedVersion;
     document.getElementById('versionBadge').innerHTML = `Έκδοση: ${CURRENT_VERSION}${isUserLoggedIn ? ' ' : ''}`;
-    
-    const basePath = window.location.pathname.substring(0, window.location.pathname.lastIndexOf('/') + 1);
-    const jsonUrl = basePath + 'movies.json';
-    
-    console.log('Φόρτωση από:', jsonUrl);
     
     const overlay = document.getElementById('initialLoadingOverlay');
     if (overlay) overlay.style.display = 'flex';
@@ -427,7 +484,7 @@ async function loadMoviesData() {
         
         moviesData = await response.json();
         
-                moviesData.forEach((m, i) => {
+        moviesData.forEach((m, i) => {
             if (!m.id) m.id = i + 1;
             if (!m.status) m.status = 'active';
             if (!m.poster_url) m.poster_url = null;
@@ -448,9 +505,7 @@ async function loadMoviesData() {
         loadCollections();
         
         await applyFilters();
-        (async () => {
-            await loadFeaturedMovie();
-        })();
+        await loadFeaturedMovie();
         
         if (overlay) {
             overlay.style.opacity = '0';
@@ -460,7 +515,6 @@ async function loadMoviesData() {
         }
         
         showToast(`✅ Φορτώθηκαν ${moviesData.length.toLocaleString()} τίτλοι!`, '#2ecc71');
-        
         setTimeout(() => updateMainPlatformsDropdown(), 500);
         
     } catch(error) {
@@ -478,8 +532,7 @@ async function loadMoviesData() {
             if (overlay) overlay.style.display = 'none';
             showToast(`⚠️ Λειτουργία cache: ${moviesData.length} τίτλοι`, '#e67e22');
             updateMainPlatformsDropdown();
-        } 
-        else if (moviesData.length === 0) {
+        } else if (moviesData.length === 0) {
             moviesData = [
                 { "id": 1, "title": "1883", "year": 2021, "country": "United States", "genre": "Δράμα, Γουέστερν", "type": "Series", "quality": "HD", "codec": "", "rating": 8.7, "actors": "Sam Elliott, Tim McGraw, Faith Hill, Isabel May", "director": "Taylor Sheridan", "writer": "Taylor Sheridan", "link": "", "imdb": "", "tmdb": "", "desc": "Η ιστορία της οικογένειας Ντάτον καθώς ταξιδεύουν προς τη Δύση.", "dateAdded": new Date().toISOString(), "studio": "Paramount+", "createdBy": "Διαχειριστής", "status": "active", "poster_url": null, "original_title": "1883", "runtime": "", "source": "link", "seriesStatus": "", "dubbed": "unknown" },
                 { "id": 2, "title": "1899", "year": 2022, "country": "Germany", "genre": "Μυστηρίου, Δράμα", "type": "Series", "quality": "HD", "codec": "", "rating": 7.3, "actors": "Emily Beecham, Andreas Pietschmann", "director": "Baran bo Odar", "writer": "Baran bo Odar", "link": "", "imdb": "", "tmdb": "", "desc": "Μετανάστες ταξιδεύουν από την Ευρώπη στην Αμερική.", "dateAdded": new Date().toISOString(), "studio": "Netflix", "createdBy": "Διαχειριστής", "status": "active", "poster_url": null, "original_title": "1899", "runtime": "", "source": "link", "seriesStatus": "", "dubbed": "unknown" },
@@ -519,11 +572,10 @@ async function checkForGitHubUpdates() {
     }
     
     const baseUrl = `https://raw.githubusercontent.com/${GITHUB_CONFIG.username}/${GITHUB_CONFIG.repo}/${GITHUB_CONFIG.branch}/${GITHUB_CONFIG.path}`;
-    showToast(`Ελεγχος ενημέρωσης...`, '#2196f3');
+    showToast(`Έλεγχος ενημέρωσης...`, '#2196f3');
     
     try {
         const versionUrl = `${baseUrl}/version.json`;
-        console.log('Checking:', versionUrl);
         const versionRes = await fetch(versionUrl);
         if (!versionRes.ok) throw new Error(`HTTP ${versionRes.status}: version.json not found`);
         const remote = await versionRes.json();
@@ -552,7 +604,7 @@ async function checkForGitHubUpdates() {
                 saveToLocalStorage();
                 CURRENT_VERSION = remote.version;
                 localStorage.setItem('app_version', CURRENT_VERSION);
-                document.getElementById('versionBadge').innerHTML = `Εκδοση: ${CURRENT_VERSION}`;
+                document.getElementById('versionBadge').innerHTML = `Έκδοση: ${CURRENT_VERSION}`;
                 updateRecentMoviesList();
                 initFilters();
                 initFuseSearch();
@@ -585,7 +637,6 @@ function initFilters() {
     [...new Set(moviesData.map(m => m.country).filter(c=>c&&c!=='N/A'))].sort().forEach(c => countrySel.add(new Option(c,c)));
     
     let allGenres = [...new Set(moviesData.flatMap(m => m.genre?.split(',').map(g=>g.trim()).filter(g=>g && g!=='N/A' && g!=='Biography' && g!=='Oscar Winner' && g!=='Βιογραφία')))];
-
     
     allGenres = allGenres.map(g => {
         if (g === 'Αστυνομικό') return 'Εγκλήματος';
@@ -664,25 +715,12 @@ function performSearch() {
     const sort = document.getElementById('sortSelect').value;
     
     if (sort === 'pendingOnly') results = results.filter(m => m.status === 'pending');
-    if (sort === 'collection_favorites') results = results.filter(m => isInCollection(m.id, 'favorites'));
+    else if (sort === 'collection_favorites') results = results.filter(m => isInCollection(m.id, 'favorites'));
     else if (sort === 'collection_watchlist') results = results.filter(m => isInCollection(m.id, 'watchlist'));
-	
-    // ΝΕΕΣ ΕΠΙΛΟΓΕΣ ΦΙΛΤΡΑΡΙΣΜΑΤΟΣ
-if (sort === 'dubbedOnly') {
-    results = results.filter(m => m.dubbed === 'dubbed');
-} else if (sort === 'seriesCompleted') {
-    results = results.filter(m => m.type === 'Series' && m.seriesStatus === 'completed');
-} else if (sort === 'seriesOngoing') {
-    results = results.filter(m => m.type === 'Series' && m.seriesStatus === 'running');
-}
-	// ΠΡΟΣΘΗΚΗ: Νέες επιλογές φιλτραρίσματος
-if (sort === 'dubbedOnly') {
-    results = results.filter(m => m.dubbed === 'dubbed');
-} else if (sort === 'seriesCompleted') {
-    results = results.filter(m => m.type === 'Series' && m.seriesStatus === 'completed');
-} else if (sort === 'seriesOngoing') {
-    results = results.filter(m => m.type === 'Series' && m.seriesStatus === 'running');
-}
+    else if (sort === 'dubbedOnly') results = results.filter(m => m.dubbed === 'dubbed');
+    else if (sort === 'seriesCompleted') results = results.filter(m => m.type === 'Series' && m.seriesStatus === 'completed');
+    else if (sort === 'seriesOngoing') results = results.filter(m => m.type === 'Series' && m.seriesStatus === 'running');
+    
     if (sort === 'title') results.sort((a,b) => a.title.localeCompare(b.title));
     else if (sort === 'yearDesc') results.sort((a,b) => b.year - a.year);
     else if (sort === 'ratingDesc') results.sort((a,b) => b.rating - a.rating);
@@ -735,7 +773,6 @@ async function renderMovies() {
         const posterSrc = m.poster_url || generateFallbackPoster(m.title);
         const hasLink = m.link && m.link !== '';
         
-        // Quality tag - ΜΕΣΑ ΣΤΟ WRAPPER
         let qualityTag = '';
         if (isMixedQuality(m.quality)) {
             qualityTag = `<span class="quality-tag mixed">
@@ -745,19 +782,16 @@ async function renderMovies() {
             qualityTag = `<span class="quality-tag ${m.quality === 'SD' ? 'sd-blue' : ''}">${m.quality || 'HD'}</span>`;
         }
 
-        // NEW badge
         let newBadge = '';
         if (isNewMovie(m.dateAdded, m.id)) {
             newBadge = `<span class="new-badge-poster">ΝΕΟ</span>`;
         }
 
-        // PENDING badge
         let pendingBadge = '';
         if (m.status === 'pending') {
             pendingBadge = `<span class="pending-badge">ΣΕ ΑΝΑΜΟΝΗ</span>`;
         }
 
-        // Series Status badge
         let seriesStatusBadge = '';
         if (m.type === 'Series') {
             if (m.seriesStatus === 'completed') {
@@ -767,15 +801,13 @@ async function renderMovies() {
             }
         }
 
-       // Dubbed badge - ΕΛΛΗΝΙΚΑ
-let dubbedBadge = '';
-if (m.dubbed === 'dubbed') {
-    dubbedBadge = `<span class="dubbed-badge">Μεταγλωττισμένο</span>`;
-} else if (m.dubbed === 'subtitled') {
-    dubbedBadge = `<span class="subtitled-badge">Υπότιτλοι</span>`;
-}
+        let dubbedBadge = '';
+        if (m.dubbed === 'dubbed') {
+            dubbedBadge = `<span class="dubbed-badge">Μεταγλωττισμένο</span>`;
+        } else if (m.dubbed === 'subtitled') {
+            dubbedBadge = `<span class="subtitled-badge">Υπότιτλοι</span>`;
+        }
 
-        // ΟΛΑ ΤΑ BADGES ΣΕ ΕΝΑ WRAPPER (συμπεριλαμβανομένου του quality)
         const badgesHtml = `
             <div class="badges-wrapper">
                 ${qualityTag}
@@ -840,13 +872,11 @@ function updateDashboard() {
 // ============ ACTOR IMAGES ============
 const actorImageCache = new Map();
 
-// ============ ΛΙΣΤΑ ΜΕ ΧΕΙΡΟΚΙΝΗΤΕΣ ΦΩΤΟΓΡΑΦΙΕΣ ============
 const ACTOR_IMAGE_OVERRIDES = {
     "Barbara Harris": "https://media.themoviedb.org/t/p/w600_and_h900_face/9gFrDXHT42V8v8rn931ZNsB7DyQ.jpg",
     "Kirk Douglas": "https://media.themoviedb.org/t/p/w600_and_h900_face/t94It9bPI6uBvNuuQlQipyYyURC.jpg",
 };
 
-// ============ ΑΝΑΖΗΤΗΣΗ ΦΩΤΟΓΡΑΦΙΑΣ ΗΘΟΠΟΙΟΥ ============
 async function fetchActorImage(actorName) {
     if (!actorName || actorName === 'N/A') return null;
     
@@ -912,7 +942,7 @@ async function renderActorsWithImages(actorsString, containerId) {
         
         const placeholder = document.createElement('div');
         placeholder.className = 'actor-placeholder';
-        placeholder.textContent = '';
+        placeholder.textContent = '👤';
         
         const nameSpan = document.createElement('span');
         nameSpan.className = 'actor-name';
@@ -1039,7 +1069,6 @@ async function enrichAllPosters() {
         return;
     }
     
-    console.log('Εναρξη enrichment posters...');
     let count = 0;
     let total = moviesData.length;
     
@@ -1055,7 +1084,6 @@ async function enrichAllPosters() {
     }
     
     saveToLocalStorage();
-    console.log(`Ολοκληρώθηκε! ${count} νέα posters προστέθηκαν`);
     showToast(`${count} posters αποθηκεύτηκαν!`, '#2ecc71');
     applyFilters();
 }
@@ -1087,7 +1115,6 @@ async function autoFillAllRuntimes() {
     let noRuntimeCount = 0;
     let total = moviesWithoutRuntime.length;
     let current = 0;
-    let failedMovies = [];
     
     for (const movie of moviesWithoutRuntime) {
         current++;
@@ -1131,23 +1158,17 @@ async function autoFillAllRuntimes() {
                     const minutes = details.runtime % 60;
                     movie.runtime = hours > 0 ? `${hours}h ${minutes}min` : `${minutes}min`;
                     successCount++;
-                    console.log(`✅ ${movie.title} (${movie.year}): ${movie.runtime}`);
                 } else if (details.episode_run_time && details.episode_run_time.length > 0) {
                     const avgRuntime = Math.round(details.episode_run_time.reduce((a,b) => a + b, 0) / details.episode_run_time.length);
                     const hours = Math.floor(avgRuntime / 60);
                     const minutes = avgRuntime % 60;
                     movie.runtime = hours > 0 ? `${hours}h ${minutes}min (ανά επεισόδιο)` : `${minutes}min (ανά επεισόδιο)`;
                     successCount++;
-                    console.log(`✅ ${movie.title} (${movie.year}): ${movie.runtime}`);
                 } else {
                     noRuntimeCount++;
-                    failedMovies.push({ title: movie.title, year: movie.year, reason: 'No runtime in TMDB' });
-                    console.log(`❌ ${movie.title} (${movie.year}): Δεν βρέθηκε διάρκεια στο TMDB`);
                 }
             } else {
                 noTmdbCount++;
-                failedMovies.push({ title: movie.title, year: movie.year, reason: 'No TMDB ID found' });
-                console.log(`❌ ${movie.title} (${movie.year}): Δεν βρέθηκε TMDB ID`);
             }
             
             await new Promise(r => setTimeout(r, 300));
@@ -1158,7 +1179,6 @@ async function autoFillAllRuntimes() {
             
         } catch(e) {
             failCount++;
-            failedMovies.push({ title: movie.title, year: movie.year, reason: 'Error: ' + e.message });
             console.error(`❌ ${movie.title} (${movie.year}):`, e);
         }
     }
@@ -1167,16 +1187,8 @@ async function autoFillAllRuntimes() {
     updateRecentMoviesList();
     applyFilters();
     
-    console.log('========== ΑΝΑΦΟΡΑ ==========');
-    console.log(`✅ Επιτυχίες: ${successCount}`);
-    console.log(`❌ Αποτυχίες: ${failCount}`);
-    console.log(`❌ Χωρίς TMDB ID: ${noTmdbCount}`);
-    console.log(`❌ Χωρίς Runtime: ${noRuntimeCount}`);
-    
     let message = `✅ Ολοκληρώθηκε!\n✅ Επιτυχίες: ${successCount}\n`;
-    message += `❌ Αποτυχίες: ${failCount + noTmdbCount + noRuntimeCount}\n`;
-    message += `   - Χωρίς TMDB ID: ${noTmdbCount}\n`;
-    message += `   - Χωρίς Runtime: ${noRuntimeCount}`;
+    message += `❌ Αποτυχίες: ${failCount + noTmdbCount + noRuntimeCount}`;
     
     showToast(message, successCount > 0 ? '#2ecc71' : '#e67e22');
 }
@@ -1276,7 +1288,6 @@ async function scanFolderForMovies() {
         
         const dirHandle = await window.showDirectoryPicker();
         const movies = [];
-        let count = 0;
         let folderPath = '';
         
         try {
@@ -1296,8 +1307,6 @@ async function scanFolderForMovies() {
                 if (videoExts.includes(ext)) {
                     const cleaned = cleanMovieFileName(name);
                     
-                    console.log(`🧹 Καθαρισμός: ${name} → ${cleaned.title} (${cleaned.year})`);
-                    
                     movies.push({
                         fileName: name,
                         title: cleaned.title,
@@ -1308,7 +1317,6 @@ async function scanFolderForMovies() {
                         handle: entry,
                         folderPath: folderPath
                     });
-                    count++;
                 }
             }
         }
@@ -1433,12 +1441,8 @@ async function scanFolderForMovies() {
                         runtime: runtime
                     };
                     enriched++;
-                    console.log(`✅ ${bestMatch.title} (${bestMatch.release_date ? bestMatch.release_date.substring(0,4) : 'N/A'})`);
-                    console.log(`   Σκηνοθέτης: ${director}`);
-                    console.log(`   Ηθοποιοί: ${actors.substring(0, 50)}...`);
                 } else {
                     failed++;
-                    console.log(`❌ Δεν βρέθηκε: ${movie.title}`);
                 }
                 
                 await new Promise(r => setTimeout(r, 300));
@@ -1693,7 +1697,6 @@ function showLocalMoviePopup(movie) {
     
     let cleanPath = movie.link.replace('file:///', '').replace('file://', '');
     let fileName = cleanPath.substring(cleanPath.lastIndexOf('/') + 1);
-    let folderPath = cleanPath.substring(0, cleanPath.lastIndexOf('/'));
     
     if (movie.link.startsWith('http://') || movie.link.startsWith('https://')) {
         window.open(movie.link, '_blank');
@@ -1722,7 +1725,6 @@ function showLocalMoviePopup(movie) {
         showToast('✅ Φάκελος αποθηκεύτηκε!', '#2ecc71');
     }
     
-    const fullPath = `${baseFolder}/${fileName}`;
     const folderPathDisplay = baseFolder;
     
     const popupHtml = `
@@ -1863,12 +1865,6 @@ function showLocalMoviePopup(movie) {
             popup.remove();
         });
     }
-    
-    popup.addEventListener('click', function(e) {
-        if (e.target === popup) {
-            popup.remove();
-        }
-    });
 }
 
 // ============ ΕΠΕΞΕΡΓΑΣΙΑ LINK ΤΑΙΝΙΑΣ ============
@@ -1882,7 +1878,7 @@ function editMovieLink(movieId) {
     const newLink = prompt(
         `✏️ Αλλαγή Link για: ${movie.title}\n\n` +
         `Τρέχον Link:\n${movie.link || '(κενό)'}\n\n` +
-        `Βάλε το νέο link (π.χ. https://terra-box.com/... ή file:///D:/Movies/...):`,
+        `Βάλε το νέο link (π.χ. https://terabox.com/... ή file:///D:/Movies/...):`,
         movie.link || ''
     );
     
@@ -1942,10 +1938,8 @@ function fixAllLocalPaths() {
             m.source = 'local';
             m.filePath = newPath;
             fixed++;
-            console.log(`✅ ${m.title} → ${newPath}`);
         } else {
             failed++;
-            console.log(`❌ ${m.title}: Δεν βρέθηκε όνομα αρχείου`);
         }
     });
     
@@ -2020,9 +2014,6 @@ function openDetailsById(id) {
     
     document.getElementById('modalStudio').innerHTML = movie.studio || 'Κανάλι';
     document.getElementById('modalQualityBadge').innerHTML = `${movie.quality || 'HD'}`;
-
-   
-    
     document.getElementById('modalTypeBadge').innerHTML = movie.type === 'Series' ? 'Σειρά' : 'Ταινία';
     document.getElementById('modalCountryBadge').innerHTML = movie.country || 'N/A';
     document.getElementById('modalGenreBadge').innerHTML = movie.genre || 'N/A';
@@ -2059,10 +2050,8 @@ function openDetailsById(id) {
     }
     
     const downloadBtn = document.getElementById('modalDownloadBtn');
-    if (isUserLoggedIn) {
-        downloadBtn.style.display = 'block';
-    } else {
-        downloadBtn.style.display = 'none';
+    if (downloadBtn) {
+        downloadBtn.style.display = isUserLoggedIn ? 'inline-flex' : 'none';
     }
     
     const modalImg = document.getElementById('modalImg');
@@ -2077,31 +2066,6 @@ function openDetailsById(id) {
     
     renderCollectionButtons(movie.id);
     renderActorsWithImages(movie.actors, 'modalActorsContainer');
-    
-    const btn1 = document.getElementById('modalDownloadBtn');
-    const btn2 = document.getElementById('modalAddBtn');
-    
-    if (btn1) {
-        btn1.onclick = function(e) {
-            e.preventDefault();
-            e.stopPropagation();
-            if (movie.link && movie.link.startsWith('file://')) {
-                showLocalMoviePopup(movie);
-            } else if (movie.link && (movie.link.startsWith('http://') || movie.link.startsWith('https://'))) {
-                window.open(movie.link, '_blank');
-            } else {
-                showToast('❌ Η ταινία δεν έχει link προβολής', '#e50914');
-            }
-        };
-    }
-    
-    if (btn2) {
-        btn2.onclick = function(e) {
-            e.preventDefault();
-            e.stopPropagation();
-            showAddMovieForm();
-        };
-    }
     
     const modalActions = document.querySelector('.rating-section > div:last-child');
     let editLinkBtn = document.getElementById('modalEditLinkBtn');
@@ -2120,6 +2084,9 @@ function openDetailsById(id) {
             }
         };
         modalActions.appendChild(editLinkBtn);
+    }
+    if (editLinkBtn) {
+        editLinkBtn.style.display = isUserLoggedIn ? 'inline-flex' : 'none';
     }
     
     document.getElementById('detailModal').style.display = 'flex';
@@ -2159,7 +2126,7 @@ async function suggestFreeMovie(movie) {
                 animation: spin 1s linear infinite;"></div>
             <h3 style="color: var(--primary); margin-bottom: 10px;">🔍 Αναζήτηση δωρεάν προβολής...</h3>
             <p style="opacity: 0.8;">Ψάχνουμε για: <strong>${escapeHtml(movie.title)} (${movie.year})</strong></p>
-            <div id="searchProgress" style="margin-top: 15px; font-size: 12px; opacity: 0.7;">Ελέγχος πλατφορμών...</div>
+            <div id="searchProgress" style="margin-top: 15px; font-size: 12px; opacity: 0.7;">Έλεγχος πλατφορμών...</div>
         </div>
     `;
     
@@ -2244,78 +2211,110 @@ function showSuggestionResult(movie, platforms) {
         display: flex; align-items: center; justify-content: center;
     `;
     
-    const hasTerraBoxLink = movie.link && movie.link !== '' && !movie.link.startsWith('file://');
-    const terraBoxLink = hasTerraBoxLink ? movie.link : '';
-    
-    resultModal.innerHTML = `
-        <div style="background: var(--card); border-radius: 20px; padding: 25px; 
+const hasTerraBoxLink = movie.link && movie.link.trim() !== '' && !movie.link.startsWith('file://');
+        
+        // Δημιουργία λίστας με links (υποστηρίζει 1 link ή πολλά χωρισμένα με | )
+        let terraBoxItems = [];
+        if (hasTerraBoxLink) {
+            const parts = movie.link.split('|').map(p => p.trim()).filter(p => p !== '');
+            parts.forEach((part, index) => {
+                // Αν γράψεις π.χ. "Σεζόν 1-3: https://..." χωρίζει την ετικέτα από το link
+                const match = part.match(/^([^:]+):\s*(https?:\/\/.+)$/i);
+                if (match) {
+                    terraBoxItems.push({ label: match[1].trim(), url: match[2].trim() });
+                } else {
+                    terraBoxItems.push({ label: parts.length > 1 ? `Μέρος ${index + 1}` : '', url: part });
+                }
+            });
+        }
+
+        // Κατασκευή του HTML για όλα τα Terra Box links
+        let terraBoxHtml = '';
+        if (terraBoxItems.length > 0) {
+            terraBoxHtml = `<div style="margin: 15px 0;">
+                <div style="background: #1e7e34; color: white; padding: 12px; border-radius: 12px; text-align: center; margin-bottom: 12px; font-weight: bold;">
+                    ✅ ${terraBoxItems.length > 1 ? 'Διαθέσιμο στο Terra Box (' + terraBoxItems.length + ' μέρη)' : 'Η ταινία είναι διαθέσιμη στο Terra Box'}
+                </div>`;
+
+            terraBoxItems.forEach((item, idx) => {
+                const btnText = item.label ? `Μεταφορά στο Terra Box (${escapeHtml(item.label)})` : 'Μεταφορά στο Terra Box';
+                terraBoxHtml += `
+                <div style="margin-bottom: 14px; padding-bottom: 10px; ${idx < terraBoxItems.length - 1 ? 'border-bottom: 1px dashed var(--border);' : ''}">
+                    <a href="${item.url}" target="_blank" style="display: flex; align-items: center;
+                        justify-content: center; gap: 12px; padding: 14px; background: linear-gradient(135deg, #1a472a, #2ecc71);
+                        border-radius: 12px; text-decoration: none; color: white; font-weight: bold;
+                        transition: all 0.2s; border: 2px solid #2ecc71; font-size: 15px;">
+                        <span>${btnText}</span>
+                    </a>
+                    <div style="margin: 8px 0 0 0; padding: 10px; background: var(--input-bg); border-radius: 12px; border: 1px solid var(--border);">
+                        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                            <input type="text" class="terabox-url-input" value="${escapeHtml(item.url)}" readonly style="flex: 3; padding: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 12px;">
+                            <button class="terabox-copy-btn" style="flex: 1; background: #3498db; color: white; border: none; padding: 10px; border-radius: 8px; cursor: pointer; font-weight: bold;">Αντιγραφή</button>
+                        </div>
+                    </div>
+                </div>`;
+            });
+
+            terraBoxHtml += `</div>`;
+        }
+
+        resultModal.innerHTML = `
+            <div style="background: var(--card); border-radius: 20px; padding: 25px;
                     max-width: 500px; width: 90%; max-height: 85vh; overflow-y: auto;
                     border: 2px solid var(--primary);">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-                <h2 style="color: var(--primary); margin: 0;">Δωρεάν Προβολή</h2>
-                <button id="closeResultModalBtn" style="background: #e74c3c; border: none; color: white;
-                    font-size: 20px; cursor: pointer; width: 36px; height: 36px;
-                    border-radius: 50%; font-weight: bold;">✕</button>
-            </div>
-            
-            <div style="text-align: center; margin-bottom: 20px; padding: 15px; background: rgba(0,0,0,0.1);
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h2 style="color: var(--primary); margin: 0;">Δωρεάν Προβολή</h2>
+                    <button id="closeResultModalBtn" style="background: #e74c3c; border: none; color: white;
+                        font-size: 20px; cursor: pointer; width: 36px; height: 36px;
+                        border-radius: 50%; font-weight: bold;">X</button>
+                </div>
+
+                <div style="text-align: center; margin-bottom: 20px; padding: 15px; background: rgba(0,0,0,0.1);
                         border-radius: 12px;">
-                <h3 style="margin: 0 0 5px 0;">${escapeHtml(movie.title)}</h3>
-                <p style="margin: 0; opacity: 0.7;">${movie.year} • ${movie.quality || 'HD'}</p>
-            </div>
-            
-            ${hasTerraBoxLink ? `
-            <div style="margin: 15px 0;">
-                <div style="background: #1e7e34; color: white; padding: 12px; border-radius: 12px; text-align: center; margin-bottom: 10px; font-weight: bold;">✅ Η ταινία είναι διαθέσιμη στο Terra Box</div>
-                <a href="${terraBoxLink}" target="_blank" style="display: flex; align-items: center;
-                    justify-content: center; gap: 12px; padding: 14px; background: linear-gradient(135deg, #1a472a, #2ecc71);
-                    border-radius: 12px; text-decoration: none; color: white; font-weight: bold;
-                    transition: all 0.2s; border: 2px solid #2ecc71; font-size: 16px;">
-                    <span>Μεταφορά στο Terra Box</span>
-                </a>
-                <div style="margin: 10px 0 15px 0; padding: 12px; background: var(--input-bg); border-radius: 12px; border: 1px solid var(--border);">
-                    <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                        <input type="text" id="terraBoxUrlInput" value="${escapeHtml(terraBoxLink)}" readonly style="flex: 3; padding: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 12px; font-family: monospace;">
-                        <button id="copyUrlBtn" style="flex: 1; background: #3498db; color: white; border: none; padding: 10px; border-radius: 8px; cursor: pointer; font-weight: bold;">Αντιγραφή</button>
+                    <h3 style="margin: 0 0 5px 0;">${escapeHtml(movie.title)}</h3>
+                    <p style="margin: 0; opacity: 0.7;">${movie.year} • ${movie.quality || 'HD'}</p>
+                </div>
+
+                ${terraBoxHtml}
+
+                <div style="margin: 10px 0 5px 0;">
+                    <p style="font-size: 14px; font-weight: bold; color: var(--primary); border-left: 3px solid var(--primary); padding-left: 10px;">🎬 Εναλλακτικά, μπορείτε να δείτε δωρεάν την ταινία σε αυτά τα site:</p>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <div style="display: flex; flex-direction: column; gap: 8px;">
+                        ${platformsHtml}
                     </div>
                 </div>
             </div>
-            ` : ''}
-            
-            <div style="margin: 10px 0 5px 0;">
-                <p style="font-size: 14px; font-weight: bold; color: var(--primary); border-left: 3px solid var(--primary); padding-left: 10px;">🎬 Εναλλακτικά, μπορείτε να δείτε δωρεάν την ταινία σε αυτά τα site:</p>
-            </div>
-            
-            <div style="margin-bottom: 20px;">
-                <div style="display: flex; flex-direction: column; gap: 8px;">
-                    ${platformsHtml}
-                </div>
-            </div>
-        </div>
-    `;
-    
-    document.body.appendChild(resultModal);
-    
-    const closeBtn = resultModal.querySelector('#closeResultModalBtn');
-    const copyBtn = resultModal.querySelector('#copyUrlBtn');
-    const urlInput = resultModal.querySelector('#terraBoxUrlInput');
-    
-    if (closeBtn) {
-        closeBtn.onclick = function(e) {
-            e.preventDefault();
-            resultModal.remove();
-        };
-    }
-    
-    if (copyBtn && urlInput) {
-        copyBtn.onclick = function(e) {
-            e.preventDefault();
-            urlInput.select();
-            urlInput.setSelectionRange(0, 99999);
-            document.execCommand('copy');
-            showToast('Το link αντιγράφηκε!', '#2ecc71');
-        };
-    }
+        `;
+
+        document.body.appendChild(resultModal);
+
+        const closeBtn = resultModal.querySelector('#closeResultModalBtn');
+
+        if (closeBtn) {
+            closeBtn.onclick = function(e) {
+                e.preventDefault();
+                resultModal.remove();
+            };
+        }
+
+        // Λειτουργία αντιγραφής για ΚΑΘΕ κουμπί Αντιγραφή ξεχωριστά
+        const copyBtns = resultModal.querySelectorAll('.terabox-copy-btn');
+        const urlInputs = resultModal.querySelectorAll('.terabox-url-input');
+        copyBtns.forEach((btn, idx) => {
+            btn.onclick = function(e) {
+                e.preventDefault();
+                const input = urlInputs[idx];
+                if (input) {
+                    input.select();
+                    input.setSelectionRange(0, 99999);
+                    document.execCommand('copy');
+                    showToast('Το link αντιγράφηκε!', '#2ecc71');
+                }
+            };
+        });
     
     const allLinks = resultModal.querySelectorAll('a');
     allLinks.forEach(link => {
@@ -2346,10 +2345,7 @@ async function getFeaturedMovieId() {
             const data = await response.json();
             cachedFeaturedId = data.featuredMovieId;
             lastFetchDate = today;
-            console.log('Featured movie ID loaded:', cachedFeaturedId);
             return cachedFeaturedId;
-        } else {
-            console.warn('Featured.json not found, using fallback');
         }
     } catch(e) {
         console.error('Error fetching featured.json:', e);
@@ -2468,7 +2464,7 @@ function showAddMovieForm() {
             <div class="form-group"><label>Original Title</label><input type="text" id="newOriginalTitle" placeholder="π.χ. The Godfather"></div>
         </div>
         <div class="form-row">
-            <div class="form-group"><label>Ετος *</label><input type="number" id="newYear" placeholder="π.χ. 2024"></div>
+            <div class="form-group"><label>Έτος *</label><input type="number" id="newYear" placeholder="π.χ. 2024"></div>
             <div class="form-group"><label>Τύπος</label><select id="newType"><option value="Movie">Ταινία</option><option value="Series">Σειρά</option></select></div>
         </div>
         <div class="form-row">
@@ -2872,7 +2868,7 @@ function editCurrentMovie() {
         <h2 style="color:var(--primary);margin-bottom:20px;">Επεξεργασία: ${escapeHtml(movie.title)}</h2>
         <div class="form-row" style="display:grid;grid-template-columns:1fr 1fr;gap:15px;">
             <div class="form-group"><label>Τίτλος</label><input type="text" id="editTitle" value="${escapeHtml(movie.title)}" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;"></div>
-            <div class="form-group"><label>Ετος</label><input type="number" id="editYear" value="${movie.year}" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;"></div>
+            <div class="form-group"><label>Έτος</label><input type="number" id="editYear" value="${movie.year}" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;"></div>
         </div>
         <div class="form-row" style="display:grid;grid-template-columns:1fr 1fr;gap:15px;">
             <div class="form-group"><label>Τύπος</label><select id="editType" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;"><option value="Movie" ${movie.type==='Movie'?'selected':''}>Ταινία</option><option value="Series" ${movie.type==='Series'?'selected':''}>Σειρά</option></select></div>
@@ -2920,7 +2916,7 @@ function editCurrentMovie() {
         <div class="form-group"><label>Μεταγλώττιση</label>
             <select id="editDubbed" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;">
                 <option value="unknown" ${movie.dubbed === 'unknown' ? 'selected' : ''}>Άγνωστο</option>
-                <option value="dubbed" ${movie.dubbed === 'dubbed' ? 'selected' : ''}>Μεταγλωτισμένα</option>
+                <option value="dubbed" ${movie.dubbed === 'dubbed' ? 'selected' : ''}>Μεταγλωττισμένο</option>
                 <option value="subtitled" ${movie.dubbed === 'subtitled' ? 'selected' : ''}>Υπότιτλοι</option>
             </select>
         </div>
@@ -2928,8 +2924,8 @@ function editCurrentMovie() {
         <div class="form-group"><label>Original Title</label><input type="text" id="editOriginalTitle" value="${escapeHtml(movie.original_title || '')}" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;"></div>
         <div class="form-group"><label>Περιγραφή</label><textarea id="editDesc" rows="4" style="width:100%;padding:10px;background:var(--input-bg);border:1px solid var(--border);color:var(--text);border-radius:8px;font-family:inherit;">${escapeHtml(movie.desc || '')}</textarea></div>
         <div class="modal-buttons" style="display:flex;gap:10px;margin-top:20px;">
-            <button id="saveEditBtn" style="background:#2ecc71;color:white;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font-weight:bold;">Αποθηκευση</button>
-            <button id="cancelEditBtn" style="background:#e74c3c;color:white;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font-weight:bold;">Ακυρωση</button>
+            <button id="saveEditBtn" style="background:#2ecc71;color:white;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font-weight:bold;">Αποθήκευση</button>
+            <button id="cancelEditBtn" style="background:#e74c3c;color:white;border:none;padding:12px 24px;border-radius:8px;cursor:pointer;font-weight:bold;">Ακύρωση</button>
         </div>
     </div>`;
     
@@ -3004,6 +3000,7 @@ function saveEditedMovie() {
     showToast('Αποθηκεύτηκε', '#2ecc71');
     setTimeout(() => openDetailsById(moviesData[idx].id), 300);
 }
+
 function deleteMovieById(id) {
     if (!isUserLoggedIn) { showToast('Συνδεθείτε για διαγραφή', '#e50914'); return false; }
     if (!confirm('Μόνιμη διαγραφή;')) return false;
@@ -3137,7 +3134,7 @@ function removeAllLinksAndExport() {
     showToast(`Αφαιρέθηκαν ${removedCount} links!`, '#2ecc71');
 }
 
-function showMissingPostersList() { alert('Λειτουργία ελέγχου poster - Ολα καλά!'); }
+function showMissingPostersList() { alert('Λειτουργία ελέγχου poster - Όλα καλά!'); }
 function searchByID() { const id = prompt('ID:'); const movie = moviesData.find(m => m.id == id); if(movie) openDetailsById(movie.id); else showToast('Δεν βρέθηκε', '#e50914'); }
 function loadDashboardState() { 
     const auth = AdminAuth.isSessionValid(); 
@@ -3213,17 +3210,6 @@ function addEnrichButton() {
         };
         dashboard.appendChild(fixBtn);
     }
-    
-    setTimeout(function() {
-        var bioBtn2 = document.getElementById('enrichBiographiesBtn');
-        if (bioBtn2 && typeof addBiographyTag === 'function') {
-            bioBtn2.onclick = function() {
-                if (!AdminAuth.isSessionValid()) { showToast('Μόνο διαχειριστής!', '#e50914'); return; }
-                addBiographyTag();
-            };
-            console.log('Bio button extra fix applied');
-        }
-    }, 500);
 }
 
 async function addBiographyTag() {
@@ -3242,7 +3228,6 @@ async function addBiographyTag() {
     }
     if (count > 0) { saveToLocalStorage(); initFilters(); applyFilters(); showToast(`✅ Ενημερώθηκαν ${count} βιογραφικές ταινίες!`, '#2ecc71'); }
     else showToast(`⚠️ Δεν βρέθηκαν νέες βιογραφικές ταινίες.`, '#e67e22');
-    console.log(`Biography tag: ${count} ταινίες ενημερώθηκαν`);
 }
 
 async function manualOscar() {
@@ -3265,7 +3250,7 @@ async function manualOscar() {
 }
 
 function showRequestForm(title = '', year = '') {
-    const modalHtml = `<div id="requestModal" style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); z-index:20000; display:flex; align-items:center; justify-content:center;"><div style="background: var(--card); border-radius: 20px; max-width: 600px; width: 90%; padding: 30px; border: 1px solid var(--primary); max-height: 85vh; overflow-y: auto;"><h3 style="color: var(--primary); margin-bottom: 20px;">Αίτημα Προσθήκης Νέας Ταινίας/Σειράς</h3><div class="form-group"><label>Τίτλος *</label><input type="text" id="reqTitle" placeholder="π.χ. Oppenheimer, Poor Things" value="${escapeHtml(title)}"></div><div class="form-group"><label>Ετος *</label><input type="number" id="reqYear" placeholder="π.χ. 2023" value="${year}"></div><button id="fetchFromTmdbBtn" class="btn-tmdb" style="width:100%; margin-bottom:15px;">Αυτόματη Συμπλήρωση από TMDB</button><div id="tmdbPreview" style="display:none; background: var(--input-bg); border-radius: 12px; padding: 15px; margin-bottom: 15px;"><div style="display: flex; gap: 15px;"><img id="previewPoster" src="" style="width: 80px; height: 120px; object-fit: cover; border-radius: 8px;"><div style="flex:1;"><div id="previewTitle" style="font-weight: bold; color: var(--primary);"></div><div id="previewYear" style="font-size: 12px;"></div><div id="previewRating" style="font-size: 12px;"></div><div id="previewGenres" style="font-size: 11px; opacity: 0.7;"></div></div></div></div><div class="form-group"><label>Το όνομα σου (προαιρετικό)</label><input type="text" id="reqRequester" placeholder="π.χ. ${currentUserName || 'Χρήστης'}"></div><div class="form-group"><label>Σημείωση (προαιρετική)</label><textarea id="reqNote" rows="3" placeholder="Πρόσθετες πληροφορίες..."></textarea></div><div class="modal-buttons" style="margin-top: 20px;"><button id="submitRequestBtn" class="btn-save">Υποβολή Αιτήματος</button><button id="cancelRequestBtn" class="btn-cancel">Ακύρωση</button></div></div></div>`;
+    const modalHtml = `<div id="requestModal" style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); z-index:20000; display:flex; align-items:center; justify-content:center;"><div style="background: var(--card); border-radius: 20px; max-width: 600px; width: 90%; padding: 30px; border: 1px solid var(--primary); max-height: 85vh; overflow-y: auto;"><h3 style="color: var(--primary); margin-bottom: 20px;">Αίτημα Προσθήκης Νέας Ταινίας/Σειράς</h3><div class="form-group"><label>Τίτλος *</label><input type="text" id="reqTitle" placeholder="π.χ. Oppenheimer, Poor Things" value="${escapeHtml(title)}"></div><div class="form-group"><label>Έτος *</label><input type="number" id="reqYear" placeholder="π.χ. 2023" value="${year}"></div><button id="fetchFromTmdbBtn" class="btn-tmdb" style="width:100%; margin-bottom:15px;">Αυτόματη Συμπλήρωση από TMDB</button><div id="tmdbPreview" style="display:none; background: var(--input-bg); border-radius: 12px; padding: 15px; margin-bottom: 15px;"><div style="display: flex; gap: 15px;"><img id="previewPoster" src="" style="width: 80px; height: 120px; object-fit: cover; border-radius: 8px;"><div style="flex:1;"><div id="previewTitle" style="font-weight: bold; color: var(--primary);"></div><div id="previewYear" style="font-size: 12px;"></div><div id="previewRating" style="font-size: 12px;"></div><div id="previewGenres" style="font-size: 11px; opacity: 0.7;"></div></div></div></div><div class="form-group"><label>Το όνομα σου (προαιρετικό)</label><input type="text" id="reqRequester" placeholder="π.χ. ${currentUserName || 'Χρήστης'}"></div><div class="form-group"><label>Σημείωση (προαιρετική)</label><textarea id="reqNote" rows="3" placeholder="Πρόσθετες πληροφορίες..."></textarea></div><div class="modal-buttons" style="margin-top: 20px;"><button id="submitRequestBtn" class="btn-save">Υποβολή Αιτήματος</button><button id="cancelRequestBtn" class="btn-cancel">Ακύρωση</button></div></div></div>`;
     const existing = document.getElementById('requestModal');
     if (existing) existing.remove();
     document.body.insertAdjacentHTML('beforeend', modalHtml);
@@ -3316,7 +3301,7 @@ async function submitRequestWithData(tmdbData) {
     const newMovie = { id: newId, title, year, type: 'Movie', quality: 'HD', codec: '', rating: tmdbData?.rating || 0, actors: tmdbData?.actors || 'N/A', director: tmdbData?.director || 'N/A', writer: tmdbData?.director || 'N/A', country: tmdbData?.country || 'N/A', genre: tmdbData?.genres || 'N/A', studio: tmdbData?.studio || 'N/A', link: '', imdb: '', tmdb: tmdbData?.tmdbId ? `https://www.themoviedb.org/movie/${tmdbData.tmdbId}` : '', desc: tmdbData?.overview || 'Δεν υπάρχει περιγραφή.', dateAdded: new Date().toISOString(), createdBy: requester, poster_url: tmdbData?.poster || null, original_title: tmdbData?.title || title, status: 'pending', requestedBy: requester, requestDate: new Date().toISOString().split('T')[0], requestNote: note, runtime: tmdbData?.runtime || '', source: 'link', seriesStatus: '', dubbed: 'unknown' };
     moviesData.push(newMovie);
     saveToLocalStorage();
-    try { await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ access_key: '67f6e36b-a2d2-447e-954f-752a0407d237', subject: `ΝΕΟ ΑΙΤΗΜΑ ΤΑΙΝΙΑΣ: ${title}`, from_name: requester, message: `ΝΕΟ ΑΙΤΗΜΑ ΤΑΙΝΙΑΣ!\n\nΤίτλος: ${title}\nΕτος: ${year}\nΖήτησε: ${requester}\nΣημείωση: ${note || 'Κανένα'}\nΗμερομηνία: ${new Date().toLocaleString('el-GR')}`, replyto: "no-reply@yioio.com" }) }); showToast(`Το αίτημα για "${title}" εστάλη!`, '#2ecc71'); } catch (error) { showToast(`Το αίτημα αποθηκεύτηκε (χωρίς email)`, '#e67e22'); }
+    try { await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify({ access_key: '67f6e36b-a2d2-447e-954f-752a0407d237', subject: `ΝΕΟ ΑΙΤΗΜΑ ΤΑΙΝΙΑΣ: ${title}`, from_name: requester, message: `ΝΕΟ ΑΙΤΗΜΑ ΤΑΙΝΙΑΣ!\n\nΤίτλος: ${title}\nΈτος: ${year}\nΖήτησε: ${requester}\nΣημείωση: ${note || 'Κανένα'}\nΗμερομηνία: ${new Date().toLocaleString('el-GR')}`, replyto: "no-reply@yioio.com" }) }); showToast(`Το αίτημα για "${title}" εστάλη!`, '#2ecc71'); } catch (error) { showToast(`Το αίτημα αποθηκεύτηκε (χωρίς email)`, '#e67e22'); }
     updateRecentMoviesList(); initFilters(); initFuseSearch(); applyFilters(); document.getElementById('requestModal').remove();
 }
 
@@ -3338,7 +3323,7 @@ function showRequestsPanel() {
 function renderPendingRequestsTable(requests) {
     if (requests.length === 0) return '<div style="text-align:center; padding:40px;">Δεν υπάρχουν εκκρεμή αιτήματα</div>';
     let html = '<div style="display: grid; gap: 20px;">';
-    for (const req of requests) { html += `<div style="border: 1px solid var(--border); border-radius: 12px; padding: 15px; background: var(--input-bg);"><div style="display: flex; gap: 20px; flex-wrap: wrap;"><div style="flex:1;"><h3 style="color: var(--primary); margin: 0 0 5px 0;">${escapeHtml(req.title)} (${req.year})</h3><div>Από: ${escapeHtml(req.requester)} | ${req.dateRequested}</div>${req.note ? `<div>Σημείωση: ${escapeHtml(req.note)}</div>` : ''}</div><div style="display: flex; flex-direction: column; gap: 8px;"><button onclick="approveExistingMovie(${req.id})" style="background:#2ecc71; color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer;">Εγκριση</button><button onclick="rejectAndDeleteMovie(${req.id})" style="background:#e74c3c; color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer;">Απόρριψη & Διαγραφή</button></div></div></div>`; }
+    for (const req of requests) { html += `<div style="border: 1px solid var(--border); border-radius: 12px; padding: 15px; background: var(--input-bg);"><div style="display: flex; gap: 20px; flex-wrap: wrap;"><div style="flex:1;"><h3 style="color: var(--primary); margin: 0 0 5px 0;">${escapeHtml(req.title)} (${req.year})</h3><div>Από: ${escapeHtml(req.requester)} | ${req.dateRequested}</div>${req.note ? `<div>Σημείωση: ${escapeHtml(req.note)}</div>` : ''}</div><div style="display: flex; flex-direction: column; gap: 8px;"><button onclick="approveExistingMovie(${req.id})" style="background:#2ecc71; color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer;">Έγκριση</button><button onclick="rejectAndDeleteMovie(${req.id})" style="background:#e74c3c; color:white; border:none; padding:8px 12px; border-radius:8px; cursor:pointer;">Απόρριψη & Διαγραφή</button></div></div></div>`; }
     html += '</div>'; return html;
 }
 function renderApprovedRequestsTable(requests) {
@@ -3372,15 +3357,97 @@ function rejectAndDeleteMovie(requestId) {
 
 let movieRequests = [];
 function saveRequestsToLocalStorage() { localStorage.setItem('yioio_movie_requests', JSON.stringify(movieRequests)); }
-function loadRequestsFromLocalStorage() { const saved = localStorage.getItem('yioio_movie_requests'); if (saved) { try { movieRequests = JSON.parse(saved); console.log('Φορτώθηκαν αιτήματα:', movieRequests.length); } catch(e) { movieRequests = []; } } else { movieRequests = []; } }
-function handleDownloadClick() { if (currentModalMovieId) { const movie = moviesData.find(m => m.id === currentModalMovieId); if (movie) { if (movie.link && movie.link.startsWith('file://')) { showLocalMoviePopup(movie); } else { suggestFreeMovie(movie); } } else showToast('Σφάλμα: Δεν βρέθηκε η ταινία', '#e50914'); } }
-function initLegalModals() { /* ... */ }
-function exportUserData() { /* ... */ }
-function deleteAllUserData() { /* ... */ }
-function showLegalModal(modalId) { /* ... */ }
-function closeLegalModal(modalId) { /* ... */ }
+function loadRequestsFromLocalStorage() { const saved = localStorage.getItem('yioio_movie_requests'); if (saved) { try { movieRequests = JSON.parse(saved); } catch(e) { movieRequests = []; } } else { movieRequests = []; } }
 
-// EVENT LISTENERS
+function handleDownloadClick() { 
+    if (currentModalMovieId) { 
+        const movie = moviesData.find(m => m.id === currentModalMovieId); 
+        if (movie) { 
+            if (movie.link && movie.link.startsWith('file://')) { 
+                showLocalMoviePopup(movie); 
+            } else { 
+                suggestFreeMovie(movie); 
+            } 
+        } else {
+            showToast('Σφάλμα: Δεν βρέθηκε η ταινία', '#e50914'); 
+        }
+    } 
+}
+
+// ============ ΝΟΜΙΚΑ MODALS & GDPR ============
+function showLegalModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (modal) modal.style.display = 'flex';
+}
+
+function closeLegalModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if (modal) modal.style.display = 'none';
+}
+
+function exportUserData() {
+    const userData = {
+        exportDate: new Date().toISOString(),
+        collections: userCollections,
+        theme: localStorage.getItem('theme') || 'dark',
+        baseFolder: localStorage.getItem('userMoviesFolder') || null
+    };
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(userData, null, 2)], { type: 'application/json' }));
+    a.download = `yioio_user_data_${new Date().toISOString().split('T')[0]}.json`;
+    a.click();
+    showToast('✅ Τα προσωπικά σας δεδομένα εξήχθησαν!', '#2ecc71');
+}
+
+function deleteAllUserData() {
+    if (!confirm('ΠΡΟΣΟΧΗ! Θα διαγραφούν όλα τα αποθηκευμένα δεδομένα σας (Favorites, Watchlist, Ρυθμίσεις) από τον browser.\n\nΣυνέχεια;')) return;
+    localStorage.removeItem('yioio_collections');
+    localStorage.removeItem('theme');
+    localStorage.removeItem('userMoviesFolder');
+    localStorage.removeItem('moviesBaseFolder');
+    localStorage.removeItem('teraboxBannerClosed');
+    userCollections = {
+        favorites: { name: "Favorites", movies: [] },
+        watchlist: { name: "Watchlist", movies: [] }
+    };
+    showToast('🗑️ Όλα τα τοπικά δεδομένα διαγράφηκαν.', '#e74c3c');
+    closeLegalModal('gdprModal');
+}
+
+function initLegalModals() {
+    const linksMap = {
+        'termsLink': 'termsModal',
+        'privacyLink': 'privacyModal',
+        'dmcaLink': 'dmcaModal',
+        'gdprLink': 'gdprModal'
+    };
+    Object.entries(linksMap).forEach(([linkId, modalId]) => {
+        const link = document.getElementById(linkId);
+        if (link) {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                showLegalModal(modalId);
+            });
+        }
+    });
+    document.querySelectorAll('.legal-close').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const modalId = btn.getAttribute('data-modal');
+            if (modalId) closeLegalModal(modalId);
+        });
+    });
+    document.querySelectorAll('.legal-modal').forEach(modal => {
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) modal.style.display = 'none';
+        });
+    });
+    const gdprExportBtn = document.getElementById('gdprExportBtn');
+    if (gdprExportBtn) gdprExportBtn.addEventListener('click', exportUserData);
+    const gdprDeleteBtn = document.getElementById('gdprDeleteBtn');
+    if (gdprDeleteBtn) gdprDeleteBtn.addEventListener('click', deleteAllUserData);
+}
+
+// ============ EVENT LISTENERS ============
 function attachEventListeners() {
     const logo = document.querySelector('.logo'); if (logo) logo.addEventListener('click', () => resetAllFilters());
     const themeBtn = document.querySelector('.theme-btn'); if (themeBtn) themeBtn.addEventListener('click', () => toggleTheme());
@@ -3399,7 +3466,7 @@ function attachEventListeners() {
     const missingPostersBtn = document.getElementById('missingPostersBtn'); if (missingPostersBtn) missingPostersBtn.addEventListener('click', () => showMissingPostersList());
     const logoutAdminBtn = document.getElementById('logoutBtn'); if (logoutAdminBtn) logoutAdminBtn.addEventListener('click', () => logoutAdmin());
     const viewRequestsBtn = document.getElementById('viewRequestsBtn'); if (viewRequestsBtn) viewRequestsBtn.addEventListener('click', () => showRequestsPanel());
-    const quickAddBtn = document.getElementById('quickAddBtn'); if (quickAddBtn) quickAddBtn.addEventListener('click', () => { const title = prompt('Τίτλος ταινίας:'); if (!title) return; const year = prompt('Ετος:'); if (!year) return; const requester = prompt('Από ποιον;') || 'Από email'; movieRequests.push({ id: Date.now(), title, year: parseInt(year), requester, dateRequested: new Date().toISOString().split('T')[0], status: 'pending' }); saveRequestsToLocalStorage(); showToast(`Προστέθηκε: ${title}`, '#2ecc71'); const panel = document.getElementById('requestsPanel'); if (panel) { panel.remove(); showRequestsPanel(); } });
+    const quickAddBtn = document.getElementById('quickAddBtn'); if (quickAddBtn) quickAddBtn.addEventListener('click', () => { const title = prompt('Τίτλος ταινίας:'); if (!title) return; const year = prompt('Έτος:'); if (!year) return; const requester = prompt('Από ποιον;') || 'Από email'; movieRequests.push({ id: Date.now(), title, year: parseInt(year), requester, dateRequested: new Date().toISOString().split('T')[0], status: 'pending' }); saveRequestsToLocalStorage(); showToast(`Προστέθηκε: ${title}`, '#2ecc71'); const panel = document.getElementById('requestsPanel'); if (panel) { panel.remove(); showRequestsPanel(); } });
     const clearSearchBtn = document.getElementById('clearSearchBtn'); if (clearSearchBtn) clearSearchBtn.addEventListener('click', () => clearSearch());
     const loadMoreBtn = document.getElementById('loadMoreBtn'); if (loadMoreBtn) loadMoreBtn.addEventListener('click', () => loadNextPage());
     const backToTopBtn = document.getElementById('backToTop'); if (backToTopBtn) backToTopBtn.addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
@@ -3412,14 +3479,26 @@ function attachEventListeners() {
     const yearFilter = document.getElementById('yearFilter'); if (yearFilter) yearFilter.addEventListener('change', () => applyFilters());
     const countryFilter = document.getElementById('countryFilter'); if (countryFilter) countryFilter.addEventListener('change', () => applyFilters());
     const studioFilter = document.getElementById('studioFilter'); if (studioFilter) studioFilter.addEventListener('change', () => applyFilters());
-    const modalDownloadBtn = document.getElementById('modalDownloadBtn'); if (modalDownloadBtn) modalDownloadBtn.addEventListener('click', () => handleDownloadClick());
+    
+    const modalDownloadBtn = document.getElementById('modalDownloadBtn'); 
+    if (modalDownloadBtn) {
+        modalDownloadBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            handleDownloadClick();
+        });
+    }
+    
     const modalEditBtn = document.getElementById('modalEditBtn'); if (modalEditBtn) modalEditBtn.addEventListener('click', () => editCurrentMovie());
     const modalDeleteBtn = document.getElementById('modalDeleteBtn'); if (modalDeleteBtn) modalDeleteBtn.addEventListener('click', () => deleteMovieFromModal());
     const modalAddBtn = document.getElementById('modalAddBtn'); if (modalAddBtn) modalAddBtn.addEventListener('click', () => showAddMovieForm());
     const modalDirector = document.getElementById('modalDirector'); if (modalDirector) modalDirector.addEventListener('click', (e) => { const value = e.target.innerText; if (value && value !== '-') searchMoviesByDirectorOrWriter(value, 'director'); });
     const modalWriter = document.getElementById('modalWriter'); if (modalWriter) modalWriter.addEventListener('click', (e) => { const value = e.target.innerText; if (value && value !== '-') searchMoviesByDirectorOrWriter(value, 'writer'); });
-    addEnrichButton(); initLegalModals();
-    window.approveExistingMovie = approveExistingMovie; window.rejectAndDeleteMovie = rejectAndDeleteMovie;
+    
+    addEnrichButton(); 
+    initLegalModals();
+    window.approveExistingMovie = approveExistingMovie; 
+    window.rejectAndDeleteMovie = rejectAndDeleteMovie;
 }
 
 window.addEventListener('DOMContentLoaded', async () => {
@@ -3427,80 +3506,12 @@ window.addEventListener('DOMContentLoaded', async () => {
     loadTheme(); loadRequestsFromLocalStorage();
     await loadMoviesData();
     loadDashboardState(); loadUserSession(); attachEventListeners();
-    if (moviesData.length === 0) { console.log('No data loaded, retrying...'); setTimeout(async () => { if (moviesData.length === 0) { await loadMoviesData(); } }, 2000); }
+    if (moviesData.length === 0) { setTimeout(async () => { if (moviesData.length === 0) { await loadMoviesData(); } }, 2000); }
     setTimeout(() => checkForGitHubUpdates(), 5000);
     const backBtn = document.getElementById('backToTop'); window.addEventListener('scroll', () => { backBtn.style.display = window.scrollY > 300 ? 'block' : 'none'; });
     document.addEventListener('keydown', e => { if(e.key === 'Escape') closeDetails(); });
 });
 
-// ΠΑΓΚΟΣΜΙΑ ΕΝΕΡΓΟΠΟΙΗΣΗ ΚΟΥΜΠΙΟΥ ΠΡΟΒΟΛΗΣ
-(function globalButtonFix() {
-    console.log('Ενεργοποίηση κουμπιού Προβολής...');
-    
-    const observer = new MutationObserver(function(mutations) {
-        const btn = document.getElementById('modalDownloadBtn');
-        if (btn && !btn.hasAttribute('data-fixed')) {
-            btn.setAttribute('data-fixed', 'true');
-            btn.onclick = function(e) {
-                e.preventDefault();
-                e.stopPropagation();
-                console.log('Κλικ στο κουμπί Προβολής');
-                if (currentModalMovieId) {
-                    const movie = moviesData.find(m => m.id === currentModalMovieId);
-                    if (movie) {
-                        if (movie.link && movie.link.startsWith('file://')) {
-                            showLocalMoviePopup(movie);
-                        } else {
-                            suggestFreeMovie(movie);
-                        }
-                    } else {
-                        showToast('Σφάλμα: Δεν βρέθηκε η ταινία', '#e50914');
-                    }
-                }
-                return false;
-            };
-            console.log('✅ Κουμπί Προβολής ενεργοποιήθηκε');
-        }
-    });
-    
-    observer.observe(document.body, { childList: true, subtree: true });
-    
-    setInterval(function() {
-        const btn = document.getElementById('modalDownloadBtn');
-        if (btn && !btn.hasAttribute('data-fixed')) {
-            btn.setAttribute('data-fixed', 'true');
-            btn.onclick = function(e) {
-                e.preventDefault();
-                e.stopPropagation();
-                if (currentModalMovieId) {
-                    const movie = moviesData.find(m => m.id === currentModalMovieId);
-                    if (movie) {
-                        if (movie.link && movie.link.startsWith('file://')) {
-                            showLocalMoviePopup(movie);
-                        } else {
-                            suggestFreeMovie(movie);
-                        }
-                    }
-                }
-                return false;
-            };
-            console.log('✅ Κουμπί Προβολής ενεργοποιήθηκε (interval)');
-        }
-    }, 2000);
-    
-    function fixOscarButtonPermanently() {
-        const btn = document.getElementById('enrichOscarBtn');
-        if (btn && !btn.hasAttribute('data-fixed-oscar')) {
-            btn.setAttribute('data-fixed-oscar', 'true');
-            btn.onclick = function(e) {
-                e.preventDefault();
-                manualOscar();
-            };
-        }
-    }
-    fixOscarButtonPermanently();
-    setInterval(fixOscarButtonPermanently, 2000);
-})();
 // ============ BULK IMPORT ΛΙΣΤΑΣ ============
 let _bulkImportFoundMovies = [];
 
@@ -3546,27 +3557,13 @@ function bulkImportSearch() {
     const notFound = [];
     
     for (const title of titles) {
-        const normalizedSearch = normalizeTitle(title);
-        if (!normalizedSearch) continue;
+        const match = findBestMovieMatch(title);
         
-        let match = moviesData.find(m => {
-            const t1 = normalizeTitle(m.title);
-            const t2 = normalizeTitle(m.original_title || '');
-            return t1 === normalizedSearch || t2 === normalizedSearch 
-                || t1.includes(normalizedSearch) || t2.includes(normalizedSearch)
-                || (normalizedSearch.includes(t1) && t1.length > 3)
-                || (normalizedSearch.includes(t2) && t2.length > 3);
-        });
-        
-        if (!match) {
-            const results = fuseSearch.search(title);
-            if (results.length > 0 && results[0].score < 0.5) {
-                match = results[0].item;
-            }
+        if (match) {
+            found.set(match.id, match);
+        } else {
+            notFound.push(title);
         }
-        
-        if (match) found.set(match.id, match);
-        else notFound.push(title);
     }
     
     const foundArray = Array.from(found.values());
@@ -3625,18 +3622,19 @@ document.addEventListener('DOMContentLoaded', function() {
     const addFavBtn = document.getElementById('bulkImportAddFavBtn');
     if (addFavBtn) addFavBtn.addEventListener('click', bulkImportAddAllToFavorites);
 });
+
 // ============ ΕΞΑΓΩΓΗ FAVORITES ============
 function exportFavoritesToFile() {
     const ids = (userCollections.favorites && userCollections.favorites.movies) ? userCollections.favorites.movies : [];
     if (ids.length === 0) {
-        showToast('Η λιστα Favorites ειναι αδεια', '#e67e22');
+        showToast('Η λίστα Favorites είναι άδεια', '#e67e22');
         return;
     }
     
     const items = ids.map(id => moviesData.find(m => m.id === id)).filter(m => m);
     const date = new Date().toLocaleDateString('el-GR');
     
-    let content = `Favorites - ${items.length} τιτλοι (${date})\n`;
+    let content = `Favorites - ${items.length} τίτλοι (${date})\n`;
     content += '='.repeat(50) + '\n\n';
     
     items.forEach((m, i) => {
@@ -3647,7 +3645,7 @@ function exportFavoritesToFile() {
     });
     
     content += '\n' + '='.repeat(50) + '\n';
-    content += '\n--- ΛΙΣΤΑ ΓΙΑ ΕΙΣΑΓΩΓΗ (αντιγραψε απο εδω και κατω) ---\n\n';
+    content += '\n--- ΛΙΣΤΑ ΓΙΑ ΕΙΣΑΓΩΓΗ (αντίγραψε από εδώ και κάτω) ---\n\n';
     items.forEach(m => {
         const year = m.year ? ` (${m.year})` : '';
         content += `${m.title}${year}\n`;
@@ -3663,22 +3661,22 @@ function exportFavoritesToFile() {
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
     
-    showToast(`Εξηγθησαν ${items.length} τιτλοι`, '#2ecc71');
+    showToast(`Εξήχθησαν ${items.length} τίτλοι`, '#2ecc71');
 }
 
 function clearFavoritesList() {
     const ids = (userCollections.favorites && userCollections.favorites.movies) ? userCollections.favorites.movies : [];
     if (ids.length === 0) {
-        showToast('Η λιστα Favorites ειναι ηδη αδεια', '#e67e22');
+        showToast('Η λίστα Favorites είναι ήδη άδεια', '#e67e22');
         return;
     }
     
-    const confirmed = confirm(`Θελεις σιγουρα να σβησεις ΟΛΕΣ τις ${ids.length} ταινιες απο τα Favorites;\n\nΗ ενεργεια δεν αναιρειται.`);
+    const confirmed = confirm(`Θέλεις σίγουρα να σβήσεις ΟΛΕΣ τις ${ids.length} ταινίες από τα Favorites;\n\nΗ ενέργεια δεν αναιρείται.`);
     if (!confirmed) return;
     
     userCollections.favorites.movies = [];
     saveCollections();
-    showToast(`Διαγραφηκαν ${ids.length} ταινιες απο τα Favorites`, '#2ecc71');
+    showToast(`Διαγράφηκαν ${ids.length} ταινίες από τα Favorites`, '#2ecc71');
 }
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -3688,53 +3686,45 @@ document.addEventListener('DOMContentLoaded', function() {
     const clearBtn = document.getElementById('bulkClearFavBtn');
     if (clearBtn) clearBtn.addEventListener('click', clearFavoritesList);
 });
+
 // ============ BANNER TERABOX ============
 document.addEventListener('DOMContentLoaded', function() {
     const banner = document.getElementById('teraboxBanner');
     const closeBtn = document.getElementById('teraboxCloseBtn');
     if (!banner || !closeBtn) return;
-    
-    const lastClosed = localStorage.getItem('teraboxBannerClosed');
-    const daysToWait = 0;
-    
-    if (lastClosed) {
-        const daysPassed = (Date.now() - parseInt(lastClosed)) / (1000 * 60 * 60 * 24);
-        if (daysPassed < daysToWait) return;
-    }
-    
-    setTimeout(() => {
-        banner.style.display = 'block';
-    }, 3000);
-    
+
+    // Εμφανίζεται πάντα με το άνοιγμα της σελίδας
+    banner.style.display = 'block';
+
+    // Κλείνει μόνο όταν πατηθεί το Χ
     closeBtn.addEventListener('click', function() {
         banner.style.display = 'none';
-        localStorage.setItem('teraboxBannerClosed', Date.now().toString());
     });
-    
-    // ΝΕΟ: Άνοιγμα οδηγού Terabox
+
     const learnBtn = document.getElementById('teraboxLearnBtn');
     const guideModal = document.getElementById('teraboxGuideModal');
     const guideCloseBtn = document.getElementById('teraboxGuideCloseBtn');
-    
+
     if (learnBtn && guideModal) {
         learnBtn.addEventListener('click', function() {
             guideModal.style.display = 'flex';
             banner.style.display = 'none';
         });
     }
-    
+
     if (guideCloseBtn && guideModal) {
         guideCloseBtn.addEventListener('click', function() {
             guideModal.style.display = 'none';
         });
     }
-    
+
     if (guideModal) {
         guideModal.addEventListener('click', function(e) {
             if (e.target === guideModal) guideModal.style.display = 'none';
         });
     }
 });
+
 // ============ ΑΠΟΣΤΟΛΗ FAVORITES ΣΤΟΝ ΔΙΑΧΕΙΡΙΣΤΗ ============
 async function sendFavoritesToAdmin() {
     const ids = (userCollections.favorites && userCollections.favorites.movies) ? userCollections.favorites.movies : [];
@@ -3752,12 +3742,11 @@ async function sendFavoritesToAdmin() {
     btn.textContent = 'Αποστολή σε εξέλιξη...';
     btn.disabled = true;
 
-    // Φτιάχνουμε τη λίστα με τους τίτλους
     const items = ids.map(id => moviesData.find(m => m.id === id)).filter(m => m);
     let listStr = items.map((m, i) => `${i + 1}. ${m.title} (${m.year || 'N/A'})`).join('\n');
 
     const formData = {
-        access_key: '67f6e36b-a2d2-447e-954f-752a0407d237', // Το δικό σου κλειδί
+        access_key: '67f6e36b-a2d2-447e-954f-752a0407d237',
         subject: 'ΝΕΑ ΛΙΣΤΑ FAVORITES ΑΠΟ ΧΡΗΣΤΗ',
         message: `Σχόλιο από τον χρήστη:\n${comment || '(Δεν έγραψε σχόλιο)'}\n\n--- ΛΙΣΤΑ FAVORITES (${items.length} ταινίες) ---\n\n${listStr}`
     };
@@ -3773,7 +3762,7 @@ async function sendFavoritesToAdmin() {
         
         if (result.success) {
             showToast('Η λίστα στάλθηκε με επιτυχία!', '#2ecc71');
-            if (commentInput) commentInput.value = ''; // Καθαρίζουμε το κείμενο
+            if (commentInput) commentInput.value = '';
         } else {
             showToast('Σφάλμα κατά την αποστολή', '#e50914');
         }

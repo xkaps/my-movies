@@ -169711,5 +169711,33 @@
     "seriesStatus": "",
     "dubbed": "unknown",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/mdFrkufYmXcoohvFxvoALidSqJ1.jpg"
+  },
+  {
+    "id": 6145,
+    "title": "Μπερδέματα για δύο",
+    "year": 1995,
+    "type": "Movie",
+    "quality": "HD",
+    "actors": "Kirstie Alley, Steve Guttenberg, Mary-Kate Olsen, Ashley Olsen, Philip Bosco",
+    "link": "https://1024terabox.com/s/1arcH7Su_b2a20MZz333Y-Q",
+    "dateAdded": "2026-12-15T05:33:03.026Z",
+    "studio": "Dualstar Productions",
+    "rating": 6.5,
+    "country": "United States",
+    "genre": "Κωμωδία, Οικογενειακή, Ρομαντική",
+    "director": "Andy Tennant",
+    "writer": "Deborah Dean Davis",
+    "imdb": "https://www.imdb.com/title/tt0113442",
+    "tmdb": "https://www.themoviedb.org/movie/33689",
+    "desc": "Η Αμάντα είναι ένα ορφανό που πρόκειται να υιοθετηθεί από μια κακόβουλη οικογένεια. Η γυναίκα που έχει αναλάβει την υπόθεση της, η Νταϊάν, θέλει πολύ να την υιοθετήσει η ίδια, αλλά δεν έχει ούτε σύζυγο ούτε χρήματα για να εκπληρώσει τις προϋποθέσεις. Την ίδια στιγμή, η μικρή Αλίσα, η κόρη του πάμπλουτου Ρότζερ, δραπετεύει από το σπίτι της, αντίθετη με την μητριά που πάει να της φορτωθεί, και πέφτει πάνω στην Αμάντα, με την οποία είναι σαν δυο στάλες νερό. Τα δυο κορίτσια θα συνωμοτήσουν ώστε να ενώσουν τον Ρότζερ με την Νταϊάν.",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4CptjFLiIJXtjc3dykS7vkEHMbw.jpg",
+    "original_title": "It Takes Two",
+    "createdBy": "Δημ",
+    "status": "active",
+    "runtime": "1h 41min",
+    "source": "link",
+    "seriesStatus": "",
+    "dubbed": "unknown",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/yS3E5LOcFsk3eWGh3oWGnsfV1M8.jpg"
   }
 ]

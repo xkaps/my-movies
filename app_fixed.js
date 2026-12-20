@@ -483,6 +483,7 @@ async function loadMoviesData() {
         }
         
         moviesData = await response.json();
+		ensureStableMovieIds();
         
         moviesData.forEach((m, i) => {
             if (!m.id) m.id = i + 1;
@@ -503,6 +504,7 @@ async function loadMoviesData() {
         initFilters();
         initFuseSearch();
         loadCollections();
+		migrateCollectionsToCurrentMovies();
         
         await applyFilters();
         await loadFeaturedMovie();
@@ -591,6 +593,7 @@ async function checkForGitHubUpdates() {
                 if (!Array.isArray(newData)) throw new Error('Invalid JSON format');
                 
                 moviesData = newData;
+				ensureStableMovieIds();
                 moviesData.forEach((m, i) => {
                     if (!m.id) m.id = i + 1;
                     if (!m.status) m.status = 'active';
@@ -609,6 +612,7 @@ async function checkForGitHubUpdates() {
                 initFilters();
                 initFuseSearch();
                 loadCollections();
+				migrateCollectionsToCurrentMovies();
                 applyFilters();
                 updateMainPlatformsDropdown();
                 showToast(`Ενημέρωση! ${moviesData.length} τίτλοι`, '#2ecc71');
@@ -725,8 +729,8 @@ function performSearch() {
     else if (sort === 'yearDesc') results.sort((a,b) => b.year - a.year);
     else if (sort === 'ratingDesc') results.sort((a,b) => b.rating - a.rating);
     else if (sort === 'latest') results.sort((a,b) => new Date(b.dateAdded) - new Date(a.dateAdded));
-    else if (sort === 'idDesc') results.sort((a,b) => b.id - a.id);
-    else if (sort === 'idAsc') results.sort((a,b) => a.id - b.id);
+    else if (sort === 'idDesc') results.sort((a,b) => String(b.id).localeCompare(String(a.id), undefined, { numeric: true }));
+    else if (sort === 'idAsc') results.sort((a,b) => String(a.id).localeCompare(String(b.id), undefined, { numeric: true }));
     else if (sort === 'yearAsc') results.sort((a,b) => a.year - b.year);
     else if (sort === 'qualityHD') results.sort((a,b) => { const order = { '4K': 1, 'HD': 2, 'HD/SD': 3, 'SD': 4 }; return (order[a.quality] || 99) - (order[b.quality] || 99); });
     else if (sort === 'qualitySD') results.sort((a,b) => { const order = { 'SD': 1, 'HD/SD': 2, 'HD': 3, '4K': 4 }; return (order[a.quality] || 99) - (order[b.quality] || 99); });
@@ -1555,7 +1559,7 @@ function addScannedMovie(index) {
     const fileName = movie.fileName;
     const fullPath = `${folder}/${fileName}`;
     
-    const newId = moviesData.length ? Math.max(...moviesData.map(m => m.id)) + 1 : 1;
+    const newId = getNextMovieId();
     
     const newMovie = {
         id: newId,
@@ -1635,7 +1639,7 @@ function addAllScannedMovies() {
     let added = 0;
     for (const movie of validMovies) {
         const data = movie.tmdbData;
-        const newId = moviesData.length ? Math.max(...moviesData.map(m => m.id)) + 1 : 1;
+        const newId = getNextMovieId();
         
         const fileName = movie.fileName;
         const fullPath = `${folder}/${fileName}`;
@@ -1869,7 +1873,7 @@ function showLocalMoviePopup(movie) {
 
 // ============ ΕΠΕΞΕΡΓΑΣΙΑ LINK ΤΑΙΝΙΑΣ ============
 function editMovieLink(movieId) {
-    const movie = moviesData.find(m => m.id === movieId);
+    const movie = moviesData.find(m => String(m.id) === String(movieId));
     if (!movie) {
         showToast('❌ Δεν βρέθηκε η ταινία', '#e50914');
         return;
@@ -2363,7 +2367,7 @@ async function loadFeaturedMovie() {
     const movieId = await getFeaturedMovieId();
     if (!movieId) return;
     
-    const movie = moviesData.find(m => m.id === movieId);
+    const movie = moviesData.find(m => String(m.id) === String(movieId));
     if (!movie) return;
     
     currentFeaturedMovieId = movie.id;
@@ -2780,7 +2784,7 @@ async function saveNewMovie() {
     if (isDuplicateMovie(title, year)) { showToast('Υπάρχει ήδη!', '#e50914'); return; }
     
     const linkValue = document.getElementById('newLink').value || '';
-    const newId = moviesData.length ? Math.max(...moviesData.map(m => m.id)) + 1 : 4;
+    const newId = getNextMovieId();
     const mediaType = document.getElementById('newType').value === 'Series' ? 'tv' : 'movie';
     
     const newMovie = { 
@@ -3001,13 +3005,64 @@ function saveEditedMovie() {
     setTimeout(() => openDetailsById(moviesData[idx].id), 300);
 }
 
+function ensureStableMovieIds() {
+    const usedIds = new Set();
+
+    moviesData.forEach((m, i) => {
+        const rawId = m.id ?? m.uid ?? m.tmdb_id;
+        let idStr = rawId !== undefined && rawId !== null ? String(rawId).trim() : '';
+
+        if (!idStr || usedIds.has(idStr)) {
+            const tmdbMatch = typeof m.tmdb === 'string' ? m.tmdb.match(/\/(movie|tv)\/(\d+)/) : null;
+            const candidate = m.tmdb_id
+                ? `tmdb-${m.tmdb_id}`
+                : tmdbMatch
+                    ? `tmdb-${tmdbMatch[1]}-${tmdbMatch[2]}`
+                    : (crypto?.randomUUID ? crypto.randomUUID() : `mov_${Date.now()}_${i}`);
+
+            idStr = usedIds.has(candidate) ? `${candidate}_${i}` : candidate;
+        }
+
+        m.id = idStr;
+        usedIds.add(idStr);
+    });
+}
+
+function migrateCollectionsToCurrentMovies() {
+    const validIds = new Set(moviesData.map(m => String(m.id)));
+    ['favorites', 'watchlist'].forEach(key => {
+        const list = userCollections?.[key]?.movies;
+        if (Array.isArray(list)) {
+            userCollections[key].movies = [...new Set(list.map(String).filter(id => validIds.has(id)))];
+        }
+    });
+    saveCollections();
+}
+function getNextMovieId() {
+    const maxNumericId = moviesData.reduce((max, m) => {
+        const num = Number(m.id);
+        return Number.isFinite(num) && num > max ? num : max;
+    }, 3);
+    return maxNumericId + 1;
+}
+
 function deleteMovieById(id) {
     if (!isUserLoggedIn) { showToast('Συνδεθείτε για διαγραφή', '#e50914'); return false; }
     if (!confirm('Μόνιμη διαγραφή;')) return false;
-    
-    const title = moviesData.find(m => m.id === id)?.title;
-    moviesData = moviesData.filter(m => m.id !== id);
-    moviesData.forEach((m, i) => m.id = i + 1);
+
+    const targetId = String(id);
+    const targetMovie = moviesData.find(m => String(m.id) === targetId);
+    const title = targetMovie?.title;
+
+    moviesData = moviesData.filter(m => String(m.id) !== targetId);
+
+    ['favorites', 'watchlist'].forEach(key => {
+        if (userCollections?.[key]?.movies) {
+            userCollections[key].movies = userCollections[key].movies.filter(mid => String(mid) !== targetId);
+        }
+    });
+    saveCollections();
+
     saveToLocalStorage();
     updateRecentMoviesList();
     initFilters();
@@ -3069,7 +3124,7 @@ function addMovieByTMDBId() {
                 if (writerObj) writer = writerObj.name;
             }
             if (data.credits && data.credits.cast && data.credits.cast.length > 0) actors = data.credits.cast.slice(0, 5).map(a => a.name).join(', ');
-            const newId = moviesData.length ? Math.max(...moviesData.map(m => m.id)) + 1 : 4;
+            const newId = getNextMovieId();
             const runtime = data.runtime ? `${Math.floor(data.runtime/60)}h ${data.runtime%60}min` : '';
             const newMovie = { id: newId, title, year: parseInt(year) || new Date().getFullYear(), country: data.production_countries?.[0]?.name || 'N/A', genre: data.genres?.map(g => g.name).join(', ') || 'N/A', type: mediaType === 'tv' ? 'Series' : 'Movie', quality: 'HD', codec: '', rating: data.vote_average || 0, actors, director, writer, link: '', imdb: data.imdb_id ? `https://www.imdb.com/title/${data.imdb_id}` : '', tmdb: tmdbUrl, desc: data.overview || 'Δεν υπάρχει περιγραφή.', dateAdded: new Date().toISOString(), studio: data.production_companies?.[0]?.name || 'N/A', createdBy: currentUserName || 'Χρήστης', status: 'active', poster_url: data.poster_path ? `https://image.tmdb.org/t/p/w500${data.poster_path}` : null, original_title: data.original_title || title, runtime: runtime, source: 'link', seriesStatus: '', dubbed: 'unknown' };
             moviesData.push(newMovie);
@@ -3099,6 +3154,7 @@ function importFromJSON(event) {
     reader.onload = e => {
         try { 
             moviesData = JSON.parse(e.target.result); 
+			ensureStableMovieIds();
             moviesData.forEach(m => { 
                 if (!m.status) m.status = 'active'; 
                 if (!m.poster_url) m.poster_url = null; 
@@ -3113,6 +3169,7 @@ function importFromJSON(event) {
             initFilters(); 
             initFuseSearch();
             loadCollections();
+			migrateCollectionsToCurrentMovies();
             applyFilters(); 
             alert(`Εισήχθησαν ${moviesData.length} τίτλοι`); 
         } catch(err) { alert('Λάθος αρχείο'); }
@@ -3297,7 +3354,7 @@ async function submitRequestWithData(tmdbData) {
     if (!title || !year || isNaN(year)) { showToast('Παρακαλώ συμπληρώστε τίτλο και έτος', '#e50914'); return; }
     const existingMovie = moviesData.find(m => m.title.toLowerCase() === title.toLowerCase() && m.year === year);
     if (existingMovie) { showToast(`Η ταινία "${title}" (${year}) υπάρχει ήδη!`, '#e67e22'); return; }
-    const newId = moviesData.length ? Math.max(...moviesData.map(m => m.id)) + 1 : 1;
+    const newId = getNextMovieId();
     const newMovie = { id: newId, title, year, type: 'Movie', quality: 'HD', codec: '', rating: tmdbData?.rating || 0, actors: tmdbData?.actors || 'N/A', director: tmdbData?.director || 'N/A', writer: tmdbData?.director || 'N/A', country: tmdbData?.country || 'N/A', genre: tmdbData?.genres || 'N/A', studio: tmdbData?.studio || 'N/A', link: '', imdb: '', tmdb: tmdbData?.tmdbId ? `https://www.themoviedb.org/movie/${tmdbData.tmdbId}` : '', desc: tmdbData?.overview || 'Δεν υπάρχει περιγραφή.', dateAdded: new Date().toISOString(), createdBy: requester, poster_url: tmdbData?.poster || null, original_title: tmdbData?.title || title, status: 'pending', requestedBy: requester, requestDate: new Date().toISOString().split('T')[0], requestNote: note, runtime: tmdbData?.runtime || '', source: 'link', seriesStatus: '', dubbed: 'unknown' };
     moviesData.push(newMovie);
     saveToLocalStorage();
@@ -3350,9 +3407,34 @@ function rejectAndDeleteMovie(requestId) {
     const request = movieRequests.find(r => r.id === requestId);
     if (!request) { showToast('Δεν βρέθηκε το αίτημα', '#e50914'); return; }
     if (!confirm(`Σίγουρα θέλεις να ΑΠΟΡΡΙΨΕΙΣ και να ΔΙΑΓΡΑΨΕΙΣ την ταινία "${request.title}" (${request.year});`)) return;
-    const movieIndex = moviesData.findIndex(m => m.title === request.title && m.year === request.year);
-    if (movieIndex !== -1) { moviesData.splice(movieIndex, 1); moviesData.forEach((m, i) => m.id = i + 1); saveToLocalStorage(); showToast(`Η ταινία "${request.title}" διαγράφηκε`, '#e74c3c'); }
-    movieRequests = movieRequests.filter(r => r.id !== requestId); saveRequestsToLocalStorage(); updateRecentMoviesList(); initFilters(); initFuseSearch(); applyFilters(); const panel = document.getElementById('requestsPanel'); if (panel) panel.remove(); showRequestsPanel(); showToast(`Το αίτημα απορρίφθηκε και η ταινία διαγράφηκε`, '#2ecc71');
+
+    const removedMovies = moviesData.filter(m => m.title === request.title && m.year === request.year);
+    if (removedMovies.length > 0) {
+        const removedIds = new Set(removedMovies.map(m => String(m.id)));
+        moviesData = moviesData.filter(m => !removedIds.has(String(m.id)));
+
+        ['favorites', 'watchlist'].forEach(key => {
+            if (userCollections?.[key]?.movies) {
+                userCollections[key].movies = userCollections[key].movies.filter(mid => !removedIds.has(String(mid)));
+            }
+        });
+        saveCollections();
+
+        saveToLocalStorage();
+        showToast(`Η ταινία "${request.title}" διαγράφηκε`, '#e74c3c');
+    }
+
+    movieRequests = movieRequests.filter(r => r.id !== requestId);
+    saveRequestsToLocalStorage();
+    updateRecentMoviesList();
+    initFilters();
+    initFuseSearch();
+    applyFilters();
+
+    const panel = document.getElementById('requestsPanel');
+    if (panel) panel.remove();
+    showRequestsPanel();
+    showToast(`Το αίτημα απορρίφθηκε και η ταινία διαγράφηκε`, '#2ecc71');
 }
 
 let movieRequests = [];
